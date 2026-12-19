@@ -4,12 +4,13 @@
 
 ## Download
 
-**[Download Route7.apk](https://github.com/20Kingz20/route7/raw/main/Route7.apk)** (build 8481, 94 MB)
+**[Download Route7.apk](https://github.com/20Kingz20/route7/raw/main/Route7.apk)** (build 8482, 94 MB)
 
 This is always the newest build: each update replaces it.
 
-### What's new in 8481
+### What's new in 8482
 
+- Fixed: signing in a moment after joining a server now counts (admin tools, OWNER badge)
 - The game's owner wears a gold OWNER badge over their name (admins get ADMIN)
 - ROUTE7 Online accounts: the game signs you in automatically (your PLAYER ID is on PROFILE, and your progress is saved to the cloud)
 - New clips always show up in MY CLIPS: when your list is full, your worst clip makes room (it used to throw away the new one)
