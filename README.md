@@ -4,12 +4,13 @@
 
 ## Download
 
-**[Download Route7.apk](https://github.com/20Kingz20/route7/raw/main/Route7.apk)** (build 8479, 94 MB)
+**[Download Route7.apk](https://github.com/20Kingz20/route7/raw/main/Route7.apk)** (build 8480, 94 MB)
 
 This is always the newest build: each update replaces it.
 
-### What's new in 8479
+### What's new in 8480
 
+- ROUTE7 Online accounts: the game signs you in automatically (your PLAYER ID is on PROFILE, and your progress is saved to the cloud)
 - New clips always show up in MY CLIPS: when your list is full, your worst clip makes room (it used to throw away the new one)
 - Text coaches back: I'M INTERESTED, THANKS COACH or NOT INTERESTED (interested schools need a lower recruit score to offer)
 - Coaches DM you after good games with real players, not just posted clips
