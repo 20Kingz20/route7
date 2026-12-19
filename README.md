@@ -4,9 +4,15 @@
 
 ## Download
 
-**[Download the latest Route7.apk](https://github.com/20Kingz20/route7/releases/latest/download/Route7.apk)**
+**[Download Route7.apk](https://github.com/20Kingz20/route7/raw/main/Route7.apk)** (build 8477, 94 MB)
 
-Or open the [Releases page](https://github.com/20Kingz20/route7/releases/latest) to see what's new in the current build.
+This is always the newest build: each update replaces it.
+
+### What's new in 8477
+
+- Quick Match fills one server before starting another
+- 7v7 caps on the locker shelves, a turntable for your character display, school logos on coach DMs
+- Admin tools for server admins
 
 ## Install on your Quest
 
