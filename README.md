@@ -4,12 +4,14 @@
 
 ## Download
 
-**[Download Route7.apk](https://github.com/20Kingz20/route7/raw/main/Route7.apk)** (build 8477, 94 MB)
+**[Download Route7.apk](https://github.com/20Kingz20/route7/raw/main/Route7.apk)** (build 8478, 94 MB)
 
 This is always the newest build: each update replaces it.
 
-### What's new in 8477
+### What's new in 8478
 
-- Quick Match fills one server before starting another
-- 7v7 caps on the locker shelves, a turntable for your character display, school logos on coach DMs
-- Admin tools for server admins
+- Text coaches back: I'M INTERESTED, THANKS COACH or NOT INTERESTED (interested schools need a lower recruit score to offer)
+- Coaches DM you after good games with real players, not just posted clips
+- RECRUITING shows how many ranked games until your next offer
+- Your PLAYER ID is on the PROFILE page
+- A pass caught out of bounds (by either team) is now incomplete
