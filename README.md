@@ -8,6 +8,11 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8497
+- Defense catches no longer count as offensive catches: bot receivers' catches are now timed too, so a defender on another headset who got there first wins; a defender holding the ball after a pass is always an interception, and the receiver's catch is taken back
+- HYPE: the crowd now likes and comments on your posts (likes, comments and @comments shown on your clips)
+- Recruiting: every player gets their own offers - different schools, different order, different timing
+
 ### What's new in 8496
 - Hands no longer get stuck under the floor when you spawn (locker room or anywhere), even if your real hands are lower than the game's floor
 - A pass that hits the ground is incomplete, even if someone scoops it up fast on their headset
