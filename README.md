@@ -8,6 +8,11 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8493
+- Hanging lights, bowls, lamp shades and plant pots in the lounge no longer look half see-through from some angles (they now have an inside)
+- Far-away palm trees always face you, so they don't turn into thin slivers when you look from the side
+- The lounge couches are clean: the piping lines along the cushions and arms are gone
+
 ### What's new in 8492
 
 - Lounge: normal throwing and catching between players - throw your ball to someone and they catch it like any other ball (same grab, timing, sound and buzz). No pop-up message, and no ball appears in your hand when they catch it - press A whenever you want a ball back
