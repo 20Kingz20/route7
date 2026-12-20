@@ -8,6 +8,10 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8491
+
+- Fixed: hands stuck under the floor (or missing) after spawning in the locker room - after any teleport your hands now land where your real hands are, and a hand left out of reach snaps back
+
 ### What's new in 8490
 
 - The GOTHIC CROSS set is now called RELIC (RELIC CROSS, RELIC BLOOD, RELIC ROYAL...) - gloves, towels, jerseys and caps. Anything you bought before the rename is still yours
