@@ -8,6 +8,11 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8485
+
+- New GOTHIC CROSS printed receiver gloves in the SHOP: raised cross patches on the back, ROUTE / SEVEN down the fingers, starbursts, wrist panels and a tonal pattern
+- 12 colourways: Cross, Bone, Blood, Crimson, Royal, Gold, Ice, Volt, Rose, Violet, Smoke, Miami
+
 ### What's new in 8484
 
 - Everyone plays matches in their own gear (what they have on in the locker) - a red or blue dot over each player shows their team
