@@ -8,8 +8,10 @@
 
 This is always the newest build: each update replaces it.
 
-### What's new in 8482
+### What's new in 8484
 
+- Everyone plays matches in their own gear (what they have on in the locker) - a red or blue dot over each player shows their team
+- The lounge: everyone has their own ball now (you see everyone else's, nobody can take yours)
 - Fixed: signing in a moment after joining a server now counts (admin tools, OWNER badge)
 - The game's owner wears a gold OWNER badge over their name (admins get ADMIN)
 - ROUTE7 Online accounts: the game signs you in automatically (your PLAYER ID is on PROFILE, and your progress is saved to the cloud)
