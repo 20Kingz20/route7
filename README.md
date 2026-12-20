@@ -8,6 +8,10 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8489
+
+- Fixed: a defender who catches a contested pass first now gets the interception, even if his headset's message reaches the referee a moment after the receiver's (it used to count as an offensive catch)
+
 ### What's new in 8488
 
 - Lounge: you can catch other players' balls now - squeeze when their throw reaches your hand. Their ball goes back to them, so everyone still has one each
