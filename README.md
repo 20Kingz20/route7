@@ -8,6 +8,10 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8492
+
+- Lounge: normal throwing and catching between players - throw your ball to someone and they catch it like any other ball (same grab, timing, sound and buzz). No pop-up message, and no ball appears in your hand when they catch it - press A whenever you want a ball back
+
 ### What's new in 8491
 
 - Fixed: hands stuck under the floor (or missing) after spawning in the locker room - after any teleport your hands now land where your real hands are, and a hand left out of reach snaps back
