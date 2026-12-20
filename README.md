@@ -8,6 +8,11 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8488
+
+- Lounge: you can catch other players' balls now - squeeze when their throw reaches your hand. Their ball goes back to them, so everyone still has one each
+- Fixed: other players now see the GOTHIC CROSS towels on you (newer towels didn't come through before)
+
 ### What's new in 8487
 
 - GOTHIC CROSS jerseys (ROUTE / SEVEN down the front, the cross patch, starred yoke and side stripes) and GOTHIC CROSS caps (cross crest, tonal stars) in the SHOP
