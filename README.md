@@ -8,6 +8,11 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8496
+- Hands no longer get stuck under the floor when you spawn (locker room or anywhere), even if your real hands are lower than the game's floor
+- A pass that hits the ground is incomplete, even if someone scoops it up fast on their headset
+- Fixed followers snowballing into the billions; counts hit by the bug are rebuilt from your clips
+
 ### What's new in 8495
 - RELIC numbers now use Old English digits that match the ROUTE / SEVEN lettering
 - New RELIC SPECTRUM set: all black with the big cross everywhere in random red, blue, yellow, purple and green, on the jersey, cap, gloves and towel
