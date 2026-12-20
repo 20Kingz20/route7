@@ -8,6 +8,10 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8494
+- New RELIC jerseys: ROUTE / SEVEN across the chest in the RELIC gothic lettering, and one big cross scattered all over the jersey at random angles (no more cluttered cross cluster or side lettering)
+- New RELIC caps: the same big cross scattered all over the cap, with a bigger one on the front
+
 ### What's new in 8493
 - Hanging lights, bowls, lamp shades and plant pots in the lounge no longer look half see-through from some angles (they now have an inside)
 - Far-away palm trees always face you, so they don't turn into thin slivers when you look from the side
