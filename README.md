@@ -8,6 +8,11 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8486
+
+- GOTHIC CROSS streamer towels in the SHOP: ROUTE / SEVEN down the towel, the cross patches, starbursts, edge stripes and the wrist-panel triangle at the bottom
+- The same 12 colourways as the gloves, so they match
+
 ### What's new in 8485
 
 - New GOTHIC CROSS printed receiver gloves in the SHOP: raised cross patches on the back, ROUTE / SEVEN down the fingers, starbursts, wrist panels and a tonal pattern
