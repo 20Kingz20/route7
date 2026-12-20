@@ -8,6 +8,10 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8495
+- RELIC numbers now use Old English digits that match the ROUTE / SEVEN lettering
+- New RELIC SPECTRUM set: all black with the big cross everywhere in random red, blue, yellow, purple and green, on the jersey, cap, gloves and towel
+
 ### What's new in 8494
 - New RELIC jerseys: ROUTE / SEVEN across the chest in the RELIC gothic lettering, and one big cross scattered all over the jersey at random angles (no more cluttered cross cluster or side lettering)
 - New RELIC caps: the same big cross scattered all over the cap, with a bigger one on the front
