@@ -8,6 +8,10 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8490
+
+- The GOTHIC CROSS set is now called RELIC (RELIC CROSS, RELIC BLOOD, RELIC ROYAL...) - gloves, towels, jerseys and caps. Anything you bought before the rename is still yours
+
 ### What's new in 8489
 
 - Fixed: a defender who catches a contested pass first now gets the interception, even if his headset's message reaches the referee a moment after the receiver's (it used to count as an offensive catch)
@@ -29,7 +33,7 @@ This is always the newest build: each update replaces it.
 
 ### What's new in 8485
 
-- New GOTHIC CROSS printed receiver gloves in the SHOP: raised cross patches on the back, ROUTE / SEVEN down the fingers, starbursts, wrist panels and a tonal pattern
+- New RELIC printed receiver gloves (first called GOTHIC CROSS) in the SHOP: raised cross patches on the back, ROUTE / SEVEN down the fingers, starbursts, wrist panels and a tonal pattern
 - 12 colourways: Cross, Bone, Blood, Crimson, Royal, Gold, Ice, Volt, Rose, Violet, Smoke, Miami
 
 ### What's new in 8484
