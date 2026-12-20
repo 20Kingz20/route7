@@ -8,6 +8,11 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8487
+
+- GOTHIC CROSS jerseys (ROUTE / SEVEN down the front, the cross patch, starred yoke and side stripes) and GOTHIC CROSS caps (cross crest, tonal stars) in the SHOP
+- 12 colourways each, matching the gloves and towels - wear the full set
+
 ### What's new in 8486
 
 - GOTHIC CROSS streamer towels in the SHOP: ROUTE / SEVEN down the towel, the cross patches, starbursts, edge stripes and the wrist-panel triangle at the bottom
