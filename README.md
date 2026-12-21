@@ -8,6 +8,9 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8500
+- **Realistic first-down markers.** The sideline markers are now modelled on a real chain crew's: an aluminium pole with a steel ground spike and rubber foot, a black foam safety sleeve with a reflective band, and on top either the padded orange paddle (line to gain) or the flip box with the down in big black numbers (line of scrimmage).
+
 ### What's new in 8499
 - **Spin the ball like a top.** Holding the ball, hold **B** (right hand) or **Y** (left hand): your hand goes into a claw over the ball and it hangs point-down. Twist your wrist to wind it up, then let go of the button and it spins on its point, wobbles, and tips over. Everyone in the lounge or the game sees it.
 - You can spin it any time except during a live play (so yes, after a touchdown).
