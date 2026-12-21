@@ -8,6 +8,14 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8503
+- **Joining a game in progress fixed.** Players who joined while a game was on got stuck outside the stadium (nobody's game knew they'd joined). Now every headset adds them, they wait on their team's sideline, and they're lined up from the next play. A late joiner can also no longer accidentally start a second copy of the game.
+- **You can't leave the field area during a game** (the field, its sidelines, and behind the end zones).
+- **Report a problem:** Settings > CONTROLS > Report a problem. Saves what the referee saw over the last plays (and sends it to the server when online) so bugs can be tracked down.
+- **Version check (on updated servers):** an old version is told to update before joining a game. Lounges still let everyone in.
+- **Venue, first pass:** calmer sideline wall (navy padding, fewer repeated ads), darker mowing stripes, fewer palms crowding the stadium.
+- Controls page updated for the spin grip buttons.
+
 ### What's new in 8502
 - **New spin controls.** Holding the ball, tap **B** (right hand) or **Y** (left hand) to switch to the spin grip - it stays on after you let go of the button. Twist your wrist to wind it up (you feel it ticking in your hand, faster as it speeds up), then let go of the **grip** to drop it spinning on its point. Tap B / Y again to go back to your normal grip.
 - **Online catch fixes:**
