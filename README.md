@@ -8,6 +8,10 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8514
+- **The hoop moved onto the foam pit:** its post stands on the pit's black back padding and the rim reaches out over the back of the pit - run in from the end zone, jump, dunk, land in the foam.
+- **New hoop look:** smoked-glass backboard in an aluminium frame with a white shooter's square and a volt LED strip, gloss-black post with twin arms, black padding with volt piping to match the pit, a thicker net and a breakaway-style rim.
+
 ### What's new in 8513
 - **Basketball hoop** over the back edge of the foam pit: dunk the football through it (swish, rim snap, crowd cheers, "DUNK!") and drop into the foam. Hang on the rim - it bends under your weight and springs back with a wobble and a clang.
 - **Touchdown show:** smoke cannons in the end zone fire the scoring team's colour, and a goal horn sounds on every touchdown (for everyone in online games).
