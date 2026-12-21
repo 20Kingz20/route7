@@ -8,6 +8,13 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8513
+- **Basketball hoop** over the back edge of the foam pit: dunk the football through it (swish, rim snap, crowd cheers, "DUNK!") and drop into the foam. Hang on the rim - it bends under your weight and springs back with a wobble and a clang.
+- **Touchdown show:** smoke cannons in the end zone fire the scoring team's colour, and a goal horn sounds on every touchdown (for everyone in online games).
+- **Instant replay** on the scoreboard after touchdowns, interceptions and big catches.
+- **A busier stadium:** bleachers with fans on both sides, people standing along the walls and behind both ends, teammates at the tents, more sideline gear, colourful sponsor feather flags and an inflatable arch at the players' entrance.
+- The colourful sponsor boards are back on the walls.
+
 ### What's new in 8511
 - The red running track is gone: the sides are back to the rubber flooring and the ends are green turf again. (Black end zone, midfield band, team tents and the tree line stay.)
 
