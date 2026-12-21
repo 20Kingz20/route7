@@ -8,6 +8,10 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8517
+- **Leaderboards are live:** GLOBAL ranks everyone and FRIENDS ranks you against your friends list, on 6 boards (catch streak, TDs in a game, longest completion, career TDs, catch accuracy, level). Use the arrows to switch boards. Your rank shows at the bottom even if you're not in the top 8. (Needs the updated matchmaker on the server.)
+- **Crowd murmur:** the stands now chat quietly in the background between plays, with the odd clap, "woo!" or whistle. It dips when the crowd roars and goes quiet when you're away from the stadium.
+
 ### What's new in 8516
 - **Dunk for real:** carry the ball up to the rim and your hand lets go of it, so it drops through the hoop. Keep squeezing the grip and you grab the rim and hang. Let go of the grip to drop into the foam.
 - **No more wall in the foam pit:** during a game you can now jump all the way into the pit and reach the hoop (the play area used to stop in the middle of the pit).
