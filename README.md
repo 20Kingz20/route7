@@ -8,6 +8,9 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8511
+- The red running track is gone: the sides are back to the rubber flooring and the ends are green turf again. (Black end zone, midfield band, team tents and the tree line stay.)
+
 ### What's new in 8504
 - **New stadium look** (modelled on a real 7v7 tour stop):
   - Black end zone with a big volt ROUTE7, and a black band across midfield with the R7 ring in the middle.
