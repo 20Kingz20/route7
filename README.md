@@ -8,6 +8,13 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8504
+- **New stadium look** (modelled on a real 7v7 tour stop):
+  - Black end zone with a big volt ROUTE7, and a black band across midfield with the R7 ring in the middle.
+  - A red running track with white lanes around the field.
+  - Team tents in team colours on white floor mats along BOTH sidelines.
+  - The skyscrapers that crowded right up behind the walls are gone: a low tree line and small buildings now, the city only far off on the horizon.
+
 ### What's new in 8503
 - **Joining a game in progress fixed.** Players who joined while a game was on got stuck outside the stadium (nobody's game knew they'd joined). Now every headset adds them, they wait on their team's sideline, and they're lined up from the next play. A late joiner can also no longer accidentally start a second copy of the game.
 - **You can't leave the field area during a game** (the field, its sidelines, and behind the end zones).
