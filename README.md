@@ -8,6 +8,12 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8499
+- **Spin the ball like a top.** Holding the ball, hold **B** (right hand) or **Y** (left hand): your hand goes into a claw over the ball and it hangs point-down. Twist your wrist to wind it up, then let go of the button and it spins on its point, wobbles, and tips over. Everyone in the lounge or the game sees it.
+- You can spin it any time except during a live play (so yes, after a touchdown).
+- With the ball in your left hand, Y spins it instead of recalibrating your height (an empty left hand still recalibrates).
+- Fix: recruiting offers could stall below D2/D1 for some players. They climb normally again.
+
 ### What's new in 8498
 - HYPE is rebuilt as a social timeline: HOME, TRENDING, ALERTS, MESSAGES and PROFILE on the left, post cards with avatars, @handles, replies, reposts, likes and views in the middle, the open post with its video and replies on the right
 - The HYPE crowd posts through the day, quotes your clips, likes and replies; you can like their posts and follow them
