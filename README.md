@@ -8,6 +8,10 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8516
+- **Dunk for real:** carry the ball up to the rim and your hand lets go of it, so it drops through the hoop. Keep squeezing the grip and you grab the rim and hang. Let go of the grip to drop into the foam.
+- **No more wall in the foam pit:** during a game you can now jump all the way into the pit and reach the hoop (the play area used to stop in the middle of the pit).
+
 ### What's new in 8515
 - **Hang on the rim:** squeeze the grip near the rim and you grab on and hang (the rim bends under you). Let go of the grip to drop into the foam.
 - **Lower hoop:** the rim is now 2.4 m up, easy to dunk on from the pit edge.
