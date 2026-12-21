@@ -8,6 +8,10 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8501
+- **Chain crew.** The sideline markers are now like the real ones: two chain rods (a tall red pennant with black and white chevrons and a round target on top) - one where the series started, one at the line to gain - and the down box with a big red number. An official in a black-and-white striped shirt and black cap holds each one, built like the players.
+- **Photographers** along both sidelines and behind the end zone. They always turn their cameras to the ball and fire off bursts while a pass is in the air or someone's running with it (with a quiet shutter click). The sideline ones walk along with the play.
+
 ### What's new in 8500
 - **Realistic first-down markers.** The sideline markers are now modelled on a real chain crew's: an aluminium pole with a steel ground spike and rubber foot, a black foam safety sleeve with a reflective band, and on top either the padded orange paddle (line to gain) or the flip box with the down in big black numbers (line of scrimmage).
 
