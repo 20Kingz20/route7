@@ -8,6 +8,10 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8518
+- **Bot QB in VS BOTS:** on the PLAY page, the new QB button next to VS BOTS switches between "QB: YOU" and "QB: BOT". With the bot at QB you run a route, and when you pull the TRIGGER during the play he throws it straight to you. If you don't call for it, he throws to an open bot. It changes from the next play.
+- **New passing machine:** the catch drill's machine is now a two-wheel thrower on a blue tripod, with cream foam wheels that spin up when it fires, a ball cradle, hoses and a power cord.
+
 ### What's new in 8517
 - **Leaderboards are live:** GLOBAL ranks everyone and FRIENDS ranks you against your friends list, on 6 boards (catch streak, TDs in a game, longest completion, career TDs, catch accuracy, level). Use the arrows to switch boards. Your rank shows at the bottom even if you're not in the top 8. (Needs the updated matchmaker on the server.)
 - **Crowd murmur:** the stands now chat quietly in the background between plays, with the odd clap, "woo!" or whistle. It dips when the crowd roars and goes quiet when you're away from the stadium.
