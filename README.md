@@ -8,6 +8,14 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8515
+- **Hang on the rim:** squeeze the grip near the rim and you grab on and hang (the rim bends under you). Let go of the grip to drop into the foam.
+- **Lower hoop:** the rim is now 2.4 m up, easy to dunk on from the pit edge.
+- **Hoop fixed up:** the arms and braces bolt onto clamps on the pole, and the green band sits flush on the pad.
+- **Cleaner field:** the dark "seam" lines down the turf are gone, the yard lines are a little wider, and smoothing is on 4x by default so far lines don't flicker.
+- **City clean-up:** no more floating chunks of buildings behind the end zones.
+- **Better-looking fans:** proper heads with drawn faces that blink, hair, hats, numbered jerseys, phones, foam fingers, and fans who stand up and cheer on big plays.
+
 ### What's new in 8514
 - **The hoop moved onto the foam pit:** its post stands on the pit's black back padding and the rim reaches out over the back of the pit - run in from the end zone, jump, dunk, land in the foam.
 - **New hoop look:** smoked-glass backboard in an aluminium frame with a white shooter's square and a volt LED strip, gloss-black post with twin arms, black padding with volt piping to match the pit, a thicker net and a breakaway-style rim.
