@@ -8,6 +8,12 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8498
+- HYPE is rebuilt as a social timeline: HOME, TRENDING, ALERTS, MESSAGES and PROFILE on the left, post cards with avatars, @handles, replies, reposts, likes and views in the middle, the open post with its video and replies on the right
+- The HYPE crowd posts through the day, quotes your clips, likes and replies; you can like their posts and follow them
+- Everyone's followers were reset to 0 (one time)
+- Pre-snap rules test updated (VR players are held at the line before the snap, so they can't go offside)
+
 ### What's new in 8497
 - Defense catches no longer count as offensive catches: bot receivers' catches are now timed too, so a defender on another headset who got there first wins; a defender holding the ball after a pass is always an interception, and the receiver's catch is taken back
 - HYPE: the crowd now likes and comments on your posts (likes, comments and @comments shown on your clips)
