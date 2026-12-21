@@ -8,6 +8,13 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8502
+- **New spin controls.** Holding the ball, tap **B** (right hand) or **Y** (left hand) to switch to the spin grip - it stays on after you let go of the button. Twist your wrist to wind it up (you feel it ticking in your hand, faster as it speeds up), then let go of the **grip** to drop it spinning on its point. Tap B / Y again to go back to your normal grip.
+- **Online catch fixes:**
+  - A catch made on another player's headset after the ball had already landed (by the referee's timing of the throw) is now incomplete, even if that player's headset never saw it hit the ground.
+  - A pass that touches the turf during a play is dead on every headset right away, so nobody can grab it off the ground or bobble it back up.
+  - Contested catches: a defender who got to the ball first now still gets the interception when his headset's message arrives up to 1.2 seconds late (was 0.6). And when a defender playing on another headset is right at the ball, the play waits 0.8 seconds before a tag, touchdown or sideline can end it, so his claim can arrive.
+
 ### What's new in 8501
 - **Chain crew.** The sideline markers are now like the real ones: two chain rods (a tall red pennant with black and white chevrons and a round target on top) - one where the series started, one at the line to gain - and the down box with a big red number. An official in a black-and-white striped shirt and black cap holds each one, built like the players.
 - **Photographers** along both sidelines and behind the end zone. They always turn their cameras to the ball and fire off bursts while a pass is in the air or someone's running with it (with a quiet shutter click). The sideline ones walk along with the play.
