@@ -1,0 +1,31 @@
+{
+ "build": "8524",
+ "size": 101524721,
+ "sha256": "74e549d8d0f9a1f1160a1575296a1ddb0a2f2278667e7083fdb04afb5aa7e3c1",
+ "parts": [
+  {
+   "file": "parts/8524-00.bin",
+   "size": 41943040,
+   "sha256": "1b141d62dbbca3c0ef78ae177281fe3bffe95db28be6027aecf6ac942f48e7d7"
+  },
+  {
+   "file": "parts/8524-01.bin",
+   "size": 41943040,
+   "sha256": "02deda274c088a018e3d0db1bb667c9ed3f750887ca7613008c75094dbf3b9dd"
+  },
+  {
+   "file": "parts/8524-02.bin",
+   "size": 17638641,
+   "sha256": "43ae936dc5814847c9f6f901f9cd78e114b2cfb67f0e02ec04bf8f01cdd3a0d2"
+  }
+ ],
+ "new": [
+  "Games only start when everyone has pressed READY (no more timer; needs the new server)",
+  "Join mid-game: you float high over the foam pit and watch, then you're put on a team when the play ends",
+  "No more offside flags on players who just joined",
+  "3-second rush: the defense stays 8 ft back until it's up, or until the ball is thrown",
+  "The QB can only run once he's being rushed (a QB with no teammates can always run)",
+  "VS BOTS: one bot now rushes the QB after 3 seconds",
+  "\"Kick-off\" is now \"Game start\""
+ ]
+}

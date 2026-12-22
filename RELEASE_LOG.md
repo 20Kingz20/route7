@@ -17,3 +17,4 @@ App: 101,524,721 bytes. Server: Builds/ServerZips/Route7Server_8524.zip
 
 - Dec 21, 2026: release 8524 published on GitHub by 20Kingz20 (by hand). Claude checked it: the file matches the build exactly.
 - Dec 21, 2026: the download page points at https://github.com/20Kingz20/route7/raw/main/Route7.apk again. Claude updates that file by itself with every build (works while the app is under 100 MB). Claude can't publish GitHub releases; GitHub's large-file storage was tried and can't be reached from Claude's side.
+- Dec 22, 2026: added a download page (docs folder). The app is stored in pieces and joined back into one Route7.apk by the page, so it can be bigger than 100 MB. Tested in Chrome with the real app and with a 170 MB test file: both came out identical to the original. Waiting on GitHub Pages to be turned on.

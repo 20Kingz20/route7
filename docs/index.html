@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Download ROUTE7</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:#0b0c0d;color:#fff;font:17px/1.5 system-ui,"Segoe UI",Roboto,sans-serif;display:flex;justify-content:center;padding:32px 18px}
+main{width:100%;max-width:560px}h1{font-size:clamp(52px,16vw,92px);line-height:.95;margin:18px 0 6px;font-style:italic;font-weight:900;letter-spacing:-.03em}h1 b{color:#cffb12}
+.sub{color:#a9b0b8;margin:0 0 26px}button{width:100%;padding:20px;border:0;background:#cffb12;color:#0b0c0d;font:900 24px system-ui,sans-serif;cursor:pointer;clip-path:polygon(14px 0,100% 0,100% calc(100% - 14px),calc(100% - 14px) 100%,0 100%,0 14px)}
+button:hover{background:#ddff5c}button:focus-visible{outline:3px solid #fff;outline-offset:-6px}button:disabled{background:#2a2e33;color:#a9b0b8;cursor:default}
+.bar{height:10px;background:#1d2024;margin:16px 0 8px;visibility:hidden}.bar i{display:block;height:100%;width:0;background:#cffb12}#msg{min-height:26px;color:#d8dce2}
+h2{font-size:19px;margin:30px 0 8px}ul,ol{margin:0;padding-left:22px;color:#d8dce2}li{margin:5px 0}
+</style></head><body><main>
+<h1>ROUTE<b>7</b></h1><p class="sub" id="info">7v7 VR football for Meta Quest</p>
+<button id="go" disabled>Loading...</button><div class="bar" id="bar"><i id="fill"></i></div><div id="msg" role="status"></div>
+<h2>What's new</h2><ul id="new"></ul>
+<h2>How to install</h2><ol><li>Download Route7.apk here on a computer.</li><li>Plug in your Quest and open SideQuest.</li><li>Drag Route7.apk into SideQuest.</li></ol>
+<noscript>This page needs JavaScript to download the game.</noscript>
+</main><script>
+const $=i=>document.getElementById(i);let L=null,url=null;const MB=n=>(n/1048576).toFixed(0)+" MB";
+async function hex(b){return [...new Uint8Array(await crypto.subtle.digest("SHA-256",b))].map(x=>x.toString(16).padStart(2,"0")).join("")}
+async function piece(p,on){for(let t=1;;t++){try{const r=await fetch(p.file);if(!r.ok)throw Error("HTTP "+r.status);const rd=r.body.getReader(),c=[];let n=0;for(;;){const{done,value}=await rd.read();if(done)break;c.push(value);n+=value.length;on(Math.min(n,p.size))}
+const b=await new Blob(c).arrayBuffer();if(b.byteLength!==p.size||await hex(b)!==p.sha256)throw Error("damaged piece");return new Blob([b])}catch(e){on(0);if(t>=3)throw e;await new Promise(r=>setTimeout(r,1500*t))}}}
+function save(){const a=document.createElement("a");a.href=url;a.download="Route7.apk";document.body.append(a);a.click();a.remove()}
+$("go").onclick=async()=>{if(url){save();return}$("go").disabled=true;$("go").textContent="Downloading...";$("bar").style.visibility="visible";const got=[];let base=0;
+const show=n=>{const k=(base+n)/L.size;$("fill").style.width=k*100+"%";$("msg").textContent=MB(base+n)+" of "+MB(L.size)};
+try{for(const p of L.parts){got.push(await piece(p,show));base+=p.size;show(0)}url=URL.createObjectURL(new Blob(got,{type:"application/vnd.android.package-archive"}));save();$("msg").textContent="Done! Route7.apk is in your downloads.";$("go").textContent="Save it again"}
+catch(e){$("msg").textContent="The download stopped. Check your internet, then try again.";$("go").textContent="Try again"}$("go").disabled=false};
+fetch("latest.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{L=j;$("info").textContent="7v7 VR football for Meta Quest. Build "+j.build+", "+MB(j.size);$("go").textContent="Download Route7.apk";$("go").disabled=false;for(const t of j.new){const l=document.createElement("li");l.textContent=t;$("new").append(l)}}).catch(()=>{$("go").textContent="Page didn't load, refresh it"});
+</script></body></html>
