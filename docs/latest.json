@@ -1,32 +1,36 @@
 {
- "build": "8525",
- "size": 104759629,
- "sha256": "6fedb8c65077750e2b0040398731860848d1eb33ab1899e39f32f94bf7b99a72",
+ "build": "8527",
+ "size": 108386145,
+ "sha256": "40e41fbf06f5a90ae5599a5d054951f00aba0ae2fe1e0928afbabf75269d4245",
  "parts": [
   {
-   "file": "parts/8525-00.bin",
+   "file": "parts/8527-00.bin",
    "size": 41943040,
-   "sha256": "c349ced9ac81dde33aa198df4464f7ee74fd7ea3c70d225c6af38a2c7a27af31"
+   "sha256": "b5f6e0fa4071efe6ef2a2d5f7bade5e443f433bb2a090dade06a8fae473939fd"
   },
   {
-   "file": "parts/8525-01.bin",
+   "file": "parts/8527-01.bin",
    "size": 41943040,
-   "sha256": "1b2c4cdf1de4b7f829eeb599af2a152fc65b84c68f3d32022fac839c1b7e0ec7"
+   "sha256": "9d2b1ef1ad35739accde349d661d5e4e558ef8855c082bbc13e3524fc577ed06"
   },
   {
-   "file": "parts/8525-02.bin",
-   "size": 20873549,
-   "sha256": "5024999ddae971f44d1c5da41ce166ecf93ff01a653b9ef097c32a8007c5c906"
+   "file": "parts/8527-02.bin",
+   "size": 24500065,
+   "sha256": "2e953adc70d0c45ae3c710b34eceb271369d96491fac7528c04e1b5a26e732c4"
   }
  ],
  "new": [
-  "The older lounge and locker room pictures are packed back into the app",
-  "Games only start when everyone has pressed READY (no more timer; needs the new server)",
-  "Join mid-game: you float high over the foam pit and watch, then you're put on a team when the play ends",
-  "No more offside flags on players who just joined",
-  "3-second rush: the defense stays 8 ft back until it's up, or until the ball is thrown",
-  "The QB can only run once he's being rushed (a QB with no teammates can always run)",
-  "VS BOTS: one bot now rushes the QB after 3 seconds",
-  "\"Kick-off\" is now \"Game start\""
+  "New lounge: black and volt with hexagon ceiling lights, a big CLIPS OF THE WEEK wall right where you spawn, stadium seats, a jersey hall, a play zone and a bigger bar",
+  "New pro shop room: real items on the walls, a Drop of the Day, prices you can press, a new screen with a big preview",
+  "8 new kits (jersey, cap, gloves, towel): City Dye, Chrome Flame, Ink Burst, Teardrop, Dust Volt, Daybreak, High Score, Storm Tiger",
+  "Spinning the ball feels real now: flick harder and it spins faster and longer",
+  "Quick Play: one press keeps trying until you're in (works best with the new server)",
+  "Touchdown celebrations: spike it, dance, dunk it, point at the crowd",
+  "New smoke cannons with real rolling smoke",
+  "Replays and clips play much smoother",
+  "Shadows and light: tents, stands, props and far away players have shadows now, and the sun no longer shines through the roofs",
+  "New match-up board in the locker room",
+  "Lots of online fixes: players leaving or joining mid-play, late catches and interceptions, bad connections, stuck lobbies",
+  "Popups: the line on the side is gone"
  ]
 }

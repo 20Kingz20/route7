@@ -28,3 +28,15 @@ What Claude did:
 Checks: it compiles and the app built with 0 errors. The full game checks were not run again, because only the pictures changed.
 App: 104,759,629 bytes. Server: no change, use Route7Server_8524.zip
 Published by Claude on the download page.
+
+## Build 8527 (Dec 22, 2026)
+What Claude did (with a team of helper agents):
+- New lounge with the CLIPS OF THE WEEK wall, new bar, new pro shop with real items, 8 new kits
+- Ball spin rewritten (your best flick in the last moment counts), popups without the side line, new match-up board
+- Quick Play retries by itself; many online fixes (leaving and joining mid-play, late catches and picks, bad connections, lobby)
+- Touchdown celebrations, new smoke cannons, smoother replays and clips
+- Shadows for tents, stands, props and far players; the sun stays out of the rooms
+
+Checks: 1338 game checks and 63 rules checks passed. Not tried on a real headset or with real players by Claude.
+App: 108,386,145 bytes (now over 100 MB, so the single Route7.apk file is gone from the repo: use the download page).
+Some online fixes need the new server: Route7Server_8527.zip

@@ -8,6 +8,20 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8527
+- New lounge: black and volt with hexagon ceiling lights, a big CLIPS OF THE WEEK wall right where you spawn, stadium seats, a jersey hall, a play zone and a bigger bar
+- New pro shop room: real items on the walls, a Drop of the Day, prices you can press, a new screen with a big preview
+- 8 new kits (jersey, cap, gloves, towel): City Dye, Chrome Flame, Ink Burst, Teardrop, Dust Volt, Daybreak, High Score, Storm Tiger
+- Spinning the ball feels real now: flick harder and it spins faster and longer
+- Quick Play: one press keeps trying until you're in (works best with the new server)
+- Touchdown celebrations: spike it, dance, dunk it, point at the crowd
+- New smoke cannons with real rolling smoke
+- Replays and clips play much smoother
+- Shadows and light: tents, stands, props and far away players have shadows now, and the sun no longer shines through the roofs
+- New match-up board in the locker room
+- Lots of online fixes: players leaving or joining mid-play, late catches and interceptions, bad connections, stuck lobbies
+- Popups: the line on the side is gone
+
 ### What's new in 8525
 - The older lounge and locker room pictures are packed back into the app
 - Same gameplay as 8524
