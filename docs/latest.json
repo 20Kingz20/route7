@@ -1,31 +1,38 @@
 {
- "build": "8537",
- "size": 118045679,
- "sha256": "eec69ac45ec9f8cecab445668a861fe94c19284bc6ab0216b4dedfbe3cc7778a",
+ "build": "8539",
+ "size": 133261579,
+ "sha256": "13db48eecbf1aef6736eebdba5f152b835428a47f6e2590f14487d490af0cf30",
  "parts": [
   {
-   "file": "parts/8537-00.bin",
+   "file": "parts/8539-00.bin",
    "size": 41943040,
-   "sha256": "094eadd51e6568842e5e62e50e454472e3cc65dda371f8fbbcefcb64d4dbf350"
+   "sha256": "d9b75ebbb218f81e6d2eb3582994d9ffb032b7097e357b463a6cd04015c577b0"
   },
   {
-   "file": "parts/8537-01.bin",
+   "file": "parts/8539-01.bin",
    "size": 41943040,
-   "sha256": "d23f0eaeb855c72f0b8780ccd94b12f7d35030cf80632edbb9898d8e13aded82"
+   "sha256": "389ff1fe5b2c7cc8413987e1c2efce0130bf3d6cd11a16e72619ba16e8ee0780"
   },
   {
-   "file": "parts/8537-02.bin",
-   "size": 34159599,
-   "sha256": "cdd324b940a6012e7f3e367cc4bde82f6a67d75feda122f57bea3a0d993abcba"
+   "file": "parts/8539-02.bin",
+   "size": 41943040,
+   "sha256": "2712bdab916f945e5614a43a7ccdaad269514c19d193ba97e04f1660a80764e8"
+  },
+  {
+   "file": "parts/8539-03.bin",
+   "size": 7432459,
+   "sha256": "69ce9e7c9679c57c1064cab5455524acda78dc5d988b843c02a116e6d5c053e0"
   }
  ],
  "new": [
-  "VOTE KICK: if someone isn't READY for 30 seconds while others are waiting, a KICK button shows next to their name on the locker room board",
-  "You can also vote any time, even mid-game: MENU > LOBBY > VOTE TO KICK",
-  "It takes more than half of the other players (at least 2 votes). Votes run out after a minute",
-  "Voted-out players can't come back to that server for 5 minutes",
-  "With only 2 players you can only kick someone who's away",
-  "Nobody can remove players alone on online servers any more",
-  "Fixed: the READY button's \"TAP TO UNDO\" was cut off"
+  "16 new sets (jersey, cap, gloves, towel). LOUD PACK: Wall Burner, Koi Pond, Supercell, Liquid Gold, Panel Riot, Old Ink, Neon Jungle, Bad Signal. FAR OUT: Ugly Sweater, Peekaboo, Shell Suit, Event Horizon, Syrup Drip, Victory Lap, Letter Day, City Limits",
+  "New LOCKER page: your player big and turning, what you own first, 8 saved outfits, SHUFFLE, number keypad, faces and skin with pictures",
+  "New HYPE page: a video feed, MY PLAYS, TOP THIS WEEK, your PROFILE, and an INBOX for alerts and coaches",
+  "Ping pong you can play: new table in the lounge. Grip the paddle and beat the robot, first to 7",
+  "Fixed: hats that didn't show up after EQUIP, and bought hats that came off after a restart",
+  "Fixed: the black line that bounced up and down when you moved",
+  "Fixed: fuzzy, warped clips on the TVs. New clips are filmed bigger and sharper",
+  "Every shop asks FOR SURE? before it spends your coins",
+  "Fixed: your jersey spinning when you look straight down, and grey numbers that should be black"
  ]
 }

@@ -59,3 +59,18 @@ What Claude did:
 
 Checks: all vote kick checks passed, also against a real test server. Full run: 1484 passed, 4 failed (hat settling, replay frame count, a clip download wait, scripted arm-running: timing in the test runs, none of that code changed in this build). Rules: 61 passed, 2 failed because a bot picked off a test pass; the test was fixed after. Not tried with real players by Claude.
 App: 118,045,679 bytes. Server: Route7Server_8537.zip (needed for vote kick)
+
+## Build 8539 (Dec 22, 2026)
+What Claude did (with a team of helper agents):
+- 16 new sets (jersey, cap, gloves, towel). LOUD PACK: Wall Burner, Koi Pond, Supercell, Liquid Gold, Panel Riot, Old Ink, Neon Jungle, Bad Signal. FAR OUT: Ugly Sweater, Peekaboo, Shell Suit, Event Horizon, Syrup Drip, Victory Lap, Letter Day, City Limits
+- New LOCKER page: your player big and turning, what you own first, 8 saved outfits, SHUFFLE, number keypad, faces and skin with pictures
+- New HYPE page: a video feed, MY PLAYS, TOP THIS WEEK, your PROFILE, and an INBOX for alerts and coaches
+- Ping pong you can play: new table in the lounge. Grip the paddle and beat the robot, first to 7
+- Fixed: hats that didn't show up after EQUIP, and bought hats that came off after a restart
+- Fixed: the black line that bounced up and down when you moved
+- Fixed: fuzzy, warped clips on the TVs. New clips are filmed bigger and sharper
+- Every shop asks FOR SURE? before it spends your coins
+- Fixed: your jersey spinning when you look straight down, and grey numbers that should be black
+
+Checks: last full run 1768 game checks passed, 2 failed (replay frame count: timing in the test run; scripted arm-running: the test's arms bounce off the ground on some runs, the movement code did not change). Rules: 63 of 63. Build: 0 errors. Not tried on a real headset or with real players by Claude. The black line's cause was found by reading the code; the tests show your shadow stays on the floor.
+App: 133,261,579 bytes. No new server needed (clips fit the current server's limit; an older server gets a smaller copy).

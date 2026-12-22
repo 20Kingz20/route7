@@ -8,6 +8,17 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8539
+- 16 new sets (jersey, cap, gloves, towel). LOUD PACK: Wall Burner, Koi Pond, Supercell, Liquid Gold, Panel Riot, Old Ink, Neon Jungle, Bad Signal. FAR OUT: Ugly Sweater, Peekaboo, Shell Suit, Event Horizon, Syrup Drip, Victory Lap, Letter Day, City Limits
+- New LOCKER page: your player big and turning, what you own first, 8 saved outfits, SHUFFLE, number keypad, faces and skin with pictures
+- New HYPE page: a video feed, MY PLAYS, TOP THIS WEEK, your PROFILE, and an INBOX for alerts and coaches
+- Ping pong you can play: new table in the lounge. Grip the paddle and beat the robot, first to 7
+- Fixed: hats that didn't show up after EQUIP, and bought hats that came off after a restart
+- Fixed: the black line that bounced up and down when you moved
+- Fixed: fuzzy, warped clips on the TVs. New clips are filmed bigger and sharper
+- Every shop asks FOR SURE? before it spends your coins
+- Fixed: your jersey spinning when you look straight down, and grey numbers that should be black
+
 ### What's new in 8537
 - VOTE KICK: if someone isn't READY for 30 seconds while others are waiting, a KICK button shows next to their name on the locker room board
 - You can also vote any time, even mid-game: MENU > LOBBY > VOTE TO KICK
