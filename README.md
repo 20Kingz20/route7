@@ -8,6 +8,15 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8524
+- Games only start when everyone has pressed READY (no more timer; needs the new server)
+- Join mid-game: you float high over the foam pit and watch, then you're put on a team when the play ends
+- No more offside flags on players who just joined
+- 3-second rush: the defense stays 8 ft back until it's up, or until the ball is thrown
+- The QB can only run once he's being rushed (a QB with no teammates can always run)
+- VS BOTS: one bot now rushes the QB after 3 seconds
+- "Kick-off" is now "Game start"
+
 ### What's new in 8523
 - New menu: bigger, black and volt, with real pictures of the game on PLAY and PRACTICE
 - New locker room: hexagon lights, white stalls with 7v7 gear, a big LED wall with the teams and the board
