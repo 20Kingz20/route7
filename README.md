@@ -8,6 +8,16 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8523
+- New menu: bigger, black and volt, with real pictures of the game on PLAY and PRACTICE
+- New locker room: hexagon lights, white stalls with 7v7 gear, a big LED wall with the teams and the board
+- New Pro Shop screen and level-up banner
+- New logos for all 21 colleges (on caps, jerseys, name tags and coach messages)
+- New sponsor logos on every board, banner, tent and flag
+- New entrance gate between the fieldhouse and the field
+- New lounge chairs, stools, tables, plants, framed jerseys and cubbies
+- Field: the black stripes are gone, the black strip across the 50 is back
+
 ### What's new in 8521
 - Every sideline prop remodeled: benches, water coolers, ice chests, bottle carriers, duffels, cases, tables, chairs, cones, footballs, TV cameras, speakers, bins, cable ramps
 - Speaker towers now stand on real road cases, and the feather flags have ROUTE7 printed on them
