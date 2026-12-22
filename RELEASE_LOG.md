@@ -74,3 +74,11 @@ What Claude did (with a team of helper agents):
 
 Checks: last full run 1768 game checks passed, 2 failed (replay frame count: timing in the test run; scripted arm-running: the test's arms bounce off the ground on some runs, the movement code did not change). Rules: 63 of 63. Build: 0 errors. Not tried on a real headset or with real players by Claude. The black line's cause was found by reading the code; the tests show your shadow stays on the floor.
 App: 133,261,579 bytes. No new server needed (clips fit the current server's limit; an older server gets a smaller copy).
+
+## Build 8541 (Dec 22, 2026)
+What Claude did:
+- 6 new TOUR sets (jersey, cap, gloves, towel): Live Wire, Cold Snap, Red Mist, Gold Fracture, Splinter, Heatwave. First row in the SHOP. Live Wire and Red Mist are open at level 1
+- The ping pong table is gone: the lounge's games corner is open floor now
+
+Checks: 1762 game checks passed, 1 failed (replay camera frame count: timing in the test run). Rules: 63 of 63 on the build before; the rules did not change. Build: 0 errors. Not tried on a real headset by Claude.
+App: 137,451,119 bytes. No new server needed.

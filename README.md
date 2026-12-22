@@ -8,6 +8,10 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8541
+- 6 new TOUR sets (jersey, cap, gloves, towel): Live Wire, Cold Snap, Red Mist, Gold Fracture, Splinter, Heatwave. First row in the SHOP. Live Wire and Red Mist are open at level 1
+- The ping pong table is gone: the lounge's games corner is open floor now
+
 ### What's new in 8539
 - 16 new sets (jersey, cap, gloves, towel). LOUD PACK: Wall Burner, Koi Pond, Supercell, Liquid Gold, Panel Riot, Old Ink, Neon Jungle, Bad Signal. FAR OUT: Ugly Sweater, Peekaboo, Shell Suit, Event Horizon, Syrup Drip, Victory Lap, Letter Day, City Limits
 - New LOCKER page: your player big and turning, what you own first, 8 saved outfits, SHUFFLE, number keypad, faces and skin with pictures

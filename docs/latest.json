@@ -1,38 +1,31 @@
 {
- "build": "8539",
- "size": 133261579,
- "sha256": "13db48eecbf1aef6736eebdba5f152b835428a47f6e2590f14487d490af0cf30",
+ "build": "8541",
+ "size": 137451119,
+ "sha256": "16dc20b58ece0c93b2d654cbc3eca2a90c216ac31b20a4f766c6cd1770c39ca5",
  "parts": [
   {
-   "file": "parts/8539-00.bin",
+   "file": "parts/8541-00.bin",
    "size": 41943040,
-   "sha256": "d9b75ebbb218f81e6d2eb3582994d9ffb032b7097e357b463a6cd04015c577b0"
+   "sha256": "0102bddbbc4fc57de0ad3fe058a4a0a805d4a5de5b9dee09e204d56e13be1541"
   },
   {
-   "file": "parts/8539-01.bin",
+   "file": "parts/8541-01.bin",
    "size": 41943040,
-   "sha256": "389ff1fe5b2c7cc8413987e1c2efce0130bf3d6cd11a16e72619ba16e8ee0780"
+   "sha256": "11414ccbefdf752a7c662157b01c36c2d4d839ccd28e3e981933d400dd0408ff"
   },
   {
-   "file": "parts/8539-02.bin",
+   "file": "parts/8541-02.bin",
    "size": 41943040,
-   "sha256": "2712bdab916f945e5614a43a7ccdaad269514c19d193ba97e04f1660a80764e8"
+   "sha256": "67635fd9f1cd608755ab3c8d58fd702794ee1a5e585bc83300408ce76e083c23"
   },
   {
-   "file": "parts/8539-03.bin",
-   "size": 7432459,
-   "sha256": "69ce9e7c9679c57c1064cab5455524acda78dc5d988b843c02a116e6d5c053e0"
+   "file": "parts/8541-03.bin",
+   "size": 11621999,
+   "sha256": "b148f0c0582761290c1b6ffab7747bfd4ab0293e0a0b25f15fb077ec703a8520"
   }
  ],
  "new": [
-  "16 new sets (jersey, cap, gloves, towel). LOUD PACK: Wall Burner, Koi Pond, Supercell, Liquid Gold, Panel Riot, Old Ink, Neon Jungle, Bad Signal. FAR OUT: Ugly Sweater, Peekaboo, Shell Suit, Event Horizon, Syrup Drip, Victory Lap, Letter Day, City Limits",
-  "New LOCKER page: your player big and turning, what you own first, 8 saved outfits, SHUFFLE, number keypad, faces and skin with pictures",
-  "New HYPE page: a video feed, MY PLAYS, TOP THIS WEEK, your PROFILE, and an INBOX for alerts and coaches",
-  "Ping pong you can play: new table in the lounge. Grip the paddle and beat the robot, first to 7",
-  "Fixed: hats that didn't show up after EQUIP, and bought hats that came off after a restart",
-  "Fixed: the black line that bounced up and down when you moved",
-  "Fixed: fuzzy, warped clips on the TVs. New clips are filmed bigger and sharper",
-  "Every shop asks FOR SURE? before it spends your coins",
-  "Fixed: your jersey spinning when you look straight down, and grey numbers that should be black"
+  "6 new TOUR sets (jersey, cap, gloves, towel): Live Wire, Cold Snap, Red Mist, Gold Fracture, Splinter, Heatwave. First row in the SHOP. Live Wire and Red Mist are open at level 1",
+  "The ping pong table is gone: the lounge's games corner is open floor now"
  ]
 }
