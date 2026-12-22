@@ -4,7 +4,7 @@
 
 ## Download
 
-**[Download Route7.apk](https://github.com/20Kingz20/route7/releases/latest/download/Route7.apk)** (always the newest build)
+**[Download Route7.apk](https://github.com/20Kingz20/route7/raw/main/Route7.apk)** (always the newest build)
 
 This is always the newest build: each update replaces it.
 

@@ -16,3 +16,4 @@ Checks: 1127 game checks and 63 rules checks passed. Not tried on a real headset
 App: 101,524,721 bytes. Server: Builds/ServerZips/Route7Server_8524.zip
 
 - Dec 21, 2026: release 8524 published on GitHub by 20Kingz20 (by hand). Claude checked it: the file matches the build exactly.
+- Dec 21, 2026: the download page points at https://github.com/20Kingz20/route7/raw/main/Route7.apk again. Claude updates that file by itself with every build (works while the app is under 100 MB). Claude can't publish GitHub releases; GitHub's large-file storage was tried and can't be reached from Claude's side.
