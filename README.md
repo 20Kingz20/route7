@@ -8,6 +8,15 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8537
+- VOTE KICK: if someone isn't READY for 30 seconds while others are waiting, a KICK button shows next to their name on the locker room board
+- You can also vote any time, even mid-game: MENU > LOBBY > VOTE TO KICK
+- It takes more than half of the other players (at least 2 votes). Votes run out after a minute
+- Voted-out players can't come back to that server for 5 minutes
+- With only 2 players you can only kick someone who's away
+- Nobody can remove players alone on online servers any more
+- Fixed: the READY button's "TAP TO UNDO" was cut off
+
 ### What's new in 8529
 - Whole new lounge: a turf field runs down the middle to the CLIPS OF THE WEEK wall, with a den and fireplace, the bar, a hall of jerseys and the PLAY 7v7 court
 - A PRO SHOP inside the lounge: real jerseys, hats, gloves and towels, the drop of the day and a working shop screen

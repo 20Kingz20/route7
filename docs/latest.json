@@ -1,32 +1,31 @@
 {
- "build": "8529",
- "size": 118032199,
- "sha256": "ef5bb2791b3a3662004549f0e86f90e3b77839a326d28824a04e867c7695d72e",
+ "build": "8537",
+ "size": 118045679,
+ "sha256": "eec69ac45ec9f8cecab445668a861fe94c19284bc6ab0216b4dedfbe3cc7778a",
  "parts": [
   {
-   "file": "parts/8529-00.bin",
+   "file": "parts/8537-00.bin",
    "size": 41943040,
-   "sha256": "a8913236d3297f8befafd9bda7583becb52100d630aa509eb68795bb2854cacb"
+   "sha256": "094eadd51e6568842e5e62e50e454472e3cc65dda371f8fbbcefcb64d4dbf350"
   },
   {
-   "file": "parts/8529-01.bin",
+   "file": "parts/8537-01.bin",
    "size": 41943040,
-   "sha256": "c69bea0452e398bdef3631d89af60dd12c5aec342c1231c3bc6870047196a50a"
+   "sha256": "d23f0eaeb855c72f0b8780ccd94b12f7d35030cf80632edbb9898d8e13aded82"
   },
   {
-   "file": "parts/8529-02.bin",
-   "size": 34146119,
-   "sha256": "38dc2c8cd65d566c6d691eb638377c5267500aeef88525581943dc1055a61749"
+   "file": "parts/8537-02.bin",
+   "size": 34159599,
+   "sha256": "cdd324b940a6012e7f3e367cc4bde82f6a67d75feda122f57bea3a0d993abcba"
   }
  ],
  "new": [
-  "Whole new lounge: a turf field runs down the middle to the CLIPS OF THE WEEK wall, with a den and fireplace, the bar, a hall of jerseys and the PLAY 7v7 court",
-  "A PRO SHOP inside the lounge: real jerseys, hats, gloves and towels, the drop of the day and a working shop screen",
-  "Lounge games: TARGET THROW, MINI HOOP and REACTION WALL, with best scores",
-  "New menu SHOP: drop of the day, sets you can buy together, bigger pictures, try things on, equip after you buy",
-  "12 new kits (jersey, cap, gloves, towel). Y2K: Bubble Gloss, Silver Thorn, Dial Up, Prism Foil, Pit Lane, Rhinestone. NIGHT SHIFT: Sun Bite, Sleepy Planet, Ember Crack, Night Moth, Patch Job, Red Dusk",
-  "19 costume hats: banana, taco, shark, chicken, frog, tube guy, jester, wizard, cowboy, pizza, traffic cone and more",
-  "Beanies, bucket hats and headbands remade, and they flop, bob and swing when you move",
-  "Other players' heads now nod and tilt for real"
+  "VOTE KICK: if someone isn't READY for 30 seconds while others are waiting, a KICK button shows next to their name on the locker room board",
+  "You can also vote any time, even mid-game: MENU > LOBBY > VOTE TO KICK",
+  "It takes more than half of the other players (at least 2 votes). Votes run out after a minute",
+  "Voted-out players can't come back to that server for 5 minutes",
+  "With only 2 players you can only kick someone who's away",
+  "Nobody can remove players alone on online servers any more",
+  "Fixed: the READY button's \"TAP TO UNDO\" was cut off"
  ]
 }

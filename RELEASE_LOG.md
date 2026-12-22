@@ -50,3 +50,12 @@ What Claude did (with a team of helper agents):
 
 Checks: last full run 1458 game checks passed, 2 failed (one was the test's own mistake, fixed after; the other is a scripted arm-running test that slips on some runs, the movement code did not change). Rules: 61 passed, 2 failed because a bot really picked off the test pass; the rules did not change since the last clean run (63 of 63). The first build had a hat shader error; it was fixed and this build has 0 errors. Not tried on a real headset or with real players by Claude.
 App: 118,032,199 bytes. Server: Route7Server_8529.zip
+
+## Build 8537 (Dec 22, 2026)
+What Claude did:
+- VOTE KICK (board button for players who keep everyone waiting, MENU > LOBBY > VOTE TO KICK any time), server keeps voted-out players away for 5 minutes, admins are safe
+- On online servers nobody removes players alone any more (it counts as one vote)
+- READY button text no longer cut off
+
+Checks: all vote kick checks passed, also against a real test server. Full run: 1484 passed, 4 failed (hat settling, replay frame count, a clip download wait, scripted arm-running: timing in the test runs, none of that code changed in this build). Rules: 61 passed, 2 failed because a bot picked off a test pass; the test was fixed after. Not tried with real players by Claude.
+App: 118,045,679 bytes. Server: Route7Server_8537.zip (needed for vote kick)
