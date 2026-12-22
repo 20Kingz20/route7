@@ -8,6 +8,10 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8525
+- The older lounge and locker room pictures are packed back into the app
+- Same gameplay as 8524
+
 ### What's new in 8524
 - Games only start when everyone has pressed READY (no more timer; needs the new server)
 - Join mid-game: you float high over the foam pit and watch, then you're put on a team when the play ends

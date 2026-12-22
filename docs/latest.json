@@ -1,25 +1,26 @@
 {
- "build": "8524",
- "size": 101524721,
- "sha256": "74e549d8d0f9a1f1160a1575296a1ddb0a2f2278667e7083fdb04afb5aa7e3c1",
+ "build": "8525",
+ "size": 104759629,
+ "sha256": "6fedb8c65077750e2b0040398731860848d1eb33ab1899e39f32f94bf7b99a72",
  "parts": [
   {
-   "file": "parts/8524-00.bin",
+   "file": "parts/8525-00.bin",
    "size": 41943040,
-   "sha256": "1b141d62dbbca3c0ef78ae177281fe3bffe95db28be6027aecf6ac942f48e7d7"
+   "sha256": "c349ced9ac81dde33aa198df4464f7ee74fd7ea3c70d225c6af38a2c7a27af31"
   },
   {
-   "file": "parts/8524-01.bin",
+   "file": "parts/8525-01.bin",
    "size": 41943040,
-   "sha256": "02deda274c088a018e3d0db1bb667c9ed3f750887ca7613008c75094dbf3b9dd"
+   "sha256": "1b2c4cdf1de4b7f829eeb599af2a152fc65b84c68f3d32022fac839c1b7e0ec7"
   },
   {
-   "file": "parts/8524-02.bin",
-   "size": 17638641,
-   "sha256": "43ae936dc5814847c9f6f901f9cd78e114b2cfb67f0e02ec04bf8f01cdd3a0d2"
+   "file": "parts/8525-02.bin",
+   "size": 20873549,
+   "sha256": "5024999ddae971f44d1c5da41ce166ecf93ff01a653b9ef097c32a8007c5c906"
   }
  ],
  "new": [
+  "The older lounge and locker room pictures are packed back into the app",
   "Games only start when everyone has pressed READY (no more timer; needs the new server)",
   "Join mid-game: you float high over the foam pit and watch, then you're put on a team when the play ends",
   "No more offside flags on players who just joined",
