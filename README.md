@@ -8,6 +8,16 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8529
+- Whole new lounge: a turf field runs down the middle to the CLIPS OF THE WEEK wall, with a den and fireplace, the bar, a hall of jerseys and the PLAY 7v7 court
+- A PRO SHOP inside the lounge: real jerseys, hats, gloves and towels, the drop of the day and a working shop screen
+- Lounge games: TARGET THROW, MINI HOOP and REACTION WALL, with best scores
+- New menu SHOP: drop of the day, sets you can buy together, bigger pictures, try things on, equip after you buy
+- 12 new kits (jersey, cap, gloves, towel). Y2K: Bubble Gloss, Silver Thorn, Dial Up, Prism Foil, Pit Lane, Rhinestone. NIGHT SHIFT: Sun Bite, Sleepy Planet, Ember Crack, Night Moth, Patch Job, Red Dusk
+- 19 costume hats: banana, taco, shark, chicken, frog, tube guy, jester, wizard, cowboy, pizza, traffic cone and more
+- Beanies, bucket hats and headbands remade, and they flop, bob and swing when you move
+- Other players' heads now nod and tilt for real
+
 ### What's new in 8527
 - New lounge: black and volt with hexagon ceiling lights, a big CLIPS OF THE WEEK wall right where you spawn, stadium seats, a jersey hall, a play zone and a bigger bar
 - New pro shop room: real items on the walls, a Drop of the Day, prices you can press, a new screen with a big preview

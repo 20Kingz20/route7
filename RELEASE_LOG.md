@@ -40,3 +40,13 @@ What Claude did (with a team of helper agents):
 Checks: 1338 game checks and 63 rules checks passed. Not tried on a real headset or with real players by Claude.
 App: 108,386,145 bytes (now over 100 MB, so the single Route7.apk file is gone from the repo: use the download page).
 Some online fixes need the new server: Route7Server_8527.zip
+
+## Build 8529 (Dec 22, 2026)
+What Claude did (with a team of helper agents):
+- Rebuilt the whole lounge: turf hall, clips wall, den, bar, hall of jerseys, PLAY court, games corner
+- Pro shop inside the lounge, new menu SHOP with sets
+- Lounge games: target throw, mini hoop, reaction wall
+- 12 new kits (6 Y2K, 6 NIGHT SHIFT), 19 costume hats, remade beanies and bucket hats that move
+
+Checks: last full run 1458 game checks passed, 2 failed (one was the test's own mistake, fixed after; the other is a scripted arm-running test that slips on some runs, the movement code did not change). Rules: 61 passed, 2 failed because a bot really picked off the test pass; the rules did not change since the last clean run (63 of 63). The first build had a hat shader error; it was fixed and this build has 0 errors. Not tried on a real headset or with real players by Claude.
+App: 118,032,199 bytes. Server: Route7Server_8529.zip

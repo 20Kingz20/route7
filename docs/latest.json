@@ -1,36 +1,32 @@
 {
- "build": "8527",
- "size": 108386145,
- "sha256": "40e41fbf06f5a90ae5599a5d054951f00aba0ae2fe1e0928afbabf75269d4245",
+ "build": "8529",
+ "size": 118032199,
+ "sha256": "ef5bb2791b3a3662004549f0e86f90e3b77839a326d28824a04e867c7695d72e",
  "parts": [
   {
-   "file": "parts/8527-00.bin",
+   "file": "parts/8529-00.bin",
    "size": 41943040,
-   "sha256": "b5f6e0fa4071efe6ef2a2d5f7bade5e443f433bb2a090dade06a8fae473939fd"
+   "sha256": "a8913236d3297f8befafd9bda7583becb52100d630aa509eb68795bb2854cacb"
   },
   {
-   "file": "parts/8527-01.bin",
+   "file": "parts/8529-01.bin",
    "size": 41943040,
-   "sha256": "9d2b1ef1ad35739accde349d661d5e4e558ef8855c082bbc13e3524fc577ed06"
+   "sha256": "c69bea0452e398bdef3631d89af60dd12c5aec342c1231c3bc6870047196a50a"
   },
   {
-   "file": "parts/8527-02.bin",
-   "size": 24500065,
-   "sha256": "2e953adc70d0c45ae3c710b34eceb271369d96491fac7528c04e1b5a26e732c4"
+   "file": "parts/8529-02.bin",
+   "size": 34146119,
+   "sha256": "38dc2c8cd65d566c6d691eb638377c5267500aeef88525581943dc1055a61749"
   }
  ],
  "new": [
-  "New lounge: black and volt with hexagon ceiling lights, a big CLIPS OF THE WEEK wall right where you spawn, stadium seats, a jersey hall, a play zone and a bigger bar",
-  "New pro shop room: real items on the walls, a Drop of the Day, prices you can press, a new screen with a big preview",
-  "8 new kits (jersey, cap, gloves, towel): City Dye, Chrome Flame, Ink Burst, Teardrop, Dust Volt, Daybreak, High Score, Storm Tiger",
-  "Spinning the ball feels real now: flick harder and it spins faster and longer",
-  "Quick Play: one press keeps trying until you're in (works best with the new server)",
-  "Touchdown celebrations: spike it, dance, dunk it, point at the crowd",
-  "New smoke cannons with real rolling smoke",
-  "Replays and clips play much smoother",
-  "Shadows and light: tents, stands, props and far away players have shadows now, and the sun no longer shines through the roofs",
-  "New match-up board in the locker room",
-  "Lots of online fixes: players leaving or joining mid-play, late catches and interceptions, bad connections, stuck lobbies",
-  "Popups: the line on the side is gone"
+  "Whole new lounge: a turf field runs down the middle to the CLIPS OF THE WEEK wall, with a den and fireplace, the bar, a hall of jerseys and the PLAY 7v7 court",
+  "A PRO SHOP inside the lounge: real jerseys, hats, gloves and towels, the drop of the day and a working shop screen",
+  "Lounge games: TARGET THROW, MINI HOOP and REACTION WALL, with best scores",
+  "New menu SHOP: drop of the day, sets you can buy together, bigger pictures, try things on, equip after you buy",
+  "12 new kits (jersey, cap, gloves, towel). Y2K: Bubble Gloss, Silver Thorn, Dial Up, Prism Foil, Pit Lane, Rhinestone. NIGHT SHIFT: Sun Bite, Sleepy Planet, Ember Crack, Night Moth, Patch Job, Red Dusk",
+  "19 costume hats: banana, taco, shark, chicken, frog, tube guy, jester, wizard, cowboy, pizza, traffic cone and more",
+  "Beanies, bucket hats and headbands remade, and they flop, bob and swing when you move",
+  "Other players' heads now nod and tilt for real"
  ]
 }
