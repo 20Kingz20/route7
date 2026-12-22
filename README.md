@@ -8,6 +8,12 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8521
+- Every sideline prop remodeled: benches, water coolers, ice chests, bottle carriers, duffels, cases, tables, chairs, cones, footballs, TV cameras, speakers, bins, cable ramps
+- Speaker towers now stand on real road cases, and the feather flags have ROUTE7 printed on them
+- Sponsor boards, pads, banners and warning signs redrawn: nothing is printed over the words any more
+- Props far away use a lighter version, to keep it smooth on the Quest
+
 ### What's new in 8520
 **The stadium is a real tour stop now**
 - New field: giant ROUTE7 block letters filling the black end zone, black stripes down the field through the yard numbers, a thick white border, and a big R7 mark at midfield.
