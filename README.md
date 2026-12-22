@@ -8,6 +8,25 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8520
+**The stadium is a real tour stop now**
+- New field: giant ROUTE7 block letters filling the black end zone, black stripes down the field through the yard numbers, a thick white border, and a big R7 mark at midfield.
+- Two video walls behind the end zone. They go to TOUCHDOWN in the scoring team's color.
+- Black speaker towers on both sidelines, two-tone ROUTE7 team tents, and a new banner over the foam pit.
+- Fans have proper arms and legs instead of pinched joints.
+
+**Bugs fixed**
+- A catch behind the end line (in the foam pit) counted as a touchdown. It's incomplete now.
+- Online: a sideline catch out of bounds could count as a completion.
+- The ball could get placed behind the back wall after losing enough yards.
+- After a game, you could get pulled back to the lounge up to 45 seconds after you'd started something else.
+- The CROWD volume setting did nothing.
+- Clicking a menu button during a play also called for the ball from the bot QB.
+- A bot QB whose play was called off mid-throw still threw the ball.
+- Turning while hanging on the rim swung you around. You can also squeeze a little early now and still catch the rim.
+- The hoop covered the words on the banner behind it.
+- Server: leaderboard records from the last few seconds were lost when it shut down.
+
 ### What's new in 8518
 - **Bot QB in VS BOTS:** on the PLAY page, the new QB button next to VS BOTS switches between "QB: YOU" and "QB: BOT". With the bot at QB you run a route, and when you pull the TRIGGER during the play he throws it straight to you. If you don't call for it, he throws to an open bot. It changes from the next play.
 - **New passing machine:** the catch drill's machine is now a two-wheel thrower on a blue tripod, with cream foam wheels that spin up when it fires, a ball cradle, hoses and a power cord.
