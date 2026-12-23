@@ -145,3 +145,13 @@ What Claude did (with one helper agent):
 
 Checks: 1957 game checks passed, 1 failed (replay camera frame count). Rules: 63 of 63 on build 8544; the rules did not change. Build: 0 errors. Not tried on a real headset by Claude.
 App: 146,907,757 bytes. No new server needed.
+
+## Build 8559 (Dec 23, 2026)
+What Claude did:
+- NEW TWO-HAND CATCH: one hand on each side of the ball, fingers up over it, thumbs underneath. Every finger really touches the leather
+- Your hands give a little when a hard pass lands in them, and other players hold the ball the same way now
+- NEW CATCH EFFECT: a shock ring, speed lines, dust off the ball and sparks. Two hands gets a bigger one, a perfect catch is gold with sparkles
+- New two-hand catch sound: both gloves smack the ball
+
+Checks: 1974 game checks passed, 1 failed (replay camera frame count in the test run). Rules: 63 of 63 on build 8544; the rules did not change. Build: 0 errors. Not tried on a real headset by Claude.
+App: 146,952,991 bytes. No new server needed.

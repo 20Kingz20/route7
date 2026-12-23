@@ -1,31 +1,33 @@
 {
- "build": "8552",
- "size": 146907757,
- "sha256": "cb6d67c1b6e6188d117c028c45b5db0cc117c0861123da8d882fad9d1dd64caf",
+ "build": "8559",
+ "size": 146952991,
+ "sha256": "53ac7f666223d19cc167f4484bfe8499cd3f7d8a8587cae264b41c136a9d0354",
  "parts": [
   {
-   "file": "parts/8552-00.bin",
+   "file": "parts/8559-00.bin",
    "size": 41943040,
-   "sha256": "e7bec972154f763d1f537b99e50c2b35e6549eb4819a8ff444e92728473d4c2c"
+   "sha256": "99c73eddbff56d6cc6120cdd672e8a0f48ba3a20dfbb9520b779e588ba3d4db8"
   },
   {
-   "file": "parts/8552-01.bin",
+   "file": "parts/8559-01.bin",
    "size": 41943040,
-   "sha256": "97955606ddbdb15faee3411ea96463acfdb4601cb2ea5ccce4b8f7611f727ccf"
+   "sha256": "90aa7ab74ad3460bf485874f2a826bef731d4829f026ba5347fe57d8c5c85b42"
   },
   {
-   "file": "parts/8552-02.bin",
+   "file": "parts/8559-02.bin",
    "size": 41943040,
-   "sha256": "8397715360d32c9cbf6469497c7c357ec3cfa843a69ec09461a4f02b182a99fd"
+   "sha256": "ddc52fb717c24af71a9fb895fbfa2ac694b4705bb6e982b69001f69ffcd28777"
   },
   {
-   "file": "parts/8552-03.bin",
-   "size": 21078637,
-   "sha256": "3242e9121f5984a9193bcffc9e1b4544babd44eba278abd515fd788f3d811759"
+   "file": "parts/8559-03.bin",
+   "size": 21123871,
+   "sha256": "b3b8dbb511c14de2dca2560365d2a8505c8733b9fcdfed3cb15074e9cdf2ec9c"
   }
  ],
  "new": [
-  "All the PALM TREES are remade: full round tops, bending leaves, old brown leaves hanging down, and curved trunks with rings",
-  "Every palm is a little different now: its own green, height and width"
+  "NEW TWO-HAND CATCH: one hand on each side of the ball, fingers up over it, thumbs underneath. Every finger really touches the leather",
+  "Your hands give a little when a hard pass lands in them, and other players hold the ball the same way now",
+  "NEW CATCH EFFECT: a shock ring, speed lines, dust off the ball and sparks. Two hands gets a bigger one, a perfect catch is gold with sparkles",
+  "New two-hand catch sound: both gloves smack the ball"
  ]
 }

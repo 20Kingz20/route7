@@ -8,6 +8,12 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8559
+- NEW TWO-HAND CATCH: one hand on each side of the ball, fingers up over it, thumbs underneath. Every finger really touches the leather
+- Your hands give a little when a hard pass lands in them, and other players hold the ball the same way now
+- NEW CATCH EFFECT: a shock ring, speed lines, dust off the ball and sparks. Two hands gets a bigger one, a perfect catch is gold with sparkles
+- New two-hand catch sound: both gloves smack the ball
+
 ### What's new in 8552
 - All the PALM TREES are remade: full round tops, bending leaves, old brown leaves hanging down, and curved trunks with rings
 - Every palm is a little different now: its own green, height and width
