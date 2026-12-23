@@ -177,3 +177,16 @@ What Claude did:
 
 Checks: the full game check was skipped for this build because the owner asked for it right away. Quick checks only: cap part 119 passed, 1 failed (a limit set for the old smoother cap; it was changed and not run again); empty-server part 126 passed, 0 failed. Rules: 63 of 63 on build 8544; the rules did not change. Build: 0 errors. Not tried on a real headset by Claude.
 App: 169,779,669 bytes. The 10-minute shutdown needs the new server; the app does not.
+
+## Build 8564 (Dec 23, 2026)
+What Claude did:
+- NEW OPENING: a football flies past you, draws a neon 7 and blasts into the ROUTE 7 logo, all around you, with its own sound. The loading bar is a football field: the ball runs from 0 to 100 yards
+- TAGS WORK BETTER: if you touch the runner on your screen, it counts, even when the internet is slow. A hand anywhere from the head to the waist counts now
+- XP FOR TAGS: 15 XP for every tag in games with real players
+- CLIPS START FRESH: all the old clips are gone from your page and HYPE, so only new sharp ones show up
+- LESS LAG: the game doesn't make clips in the middle of a play any more, and it films less when your headset is working hard
+- The game is now built piece by piece behind the opening instead of in one long freeze
+- Old clips are put away in a folder (film_old on the headset, old_feed on the server), not erased
+
+Checks: the full game check was not run for this build. Parts that were: tags, clips fresh start, filming and online play 147 passed, 0 failed; HYPE feed and replay 189 passed, 0 failed; the real game start on the PC (everything built, no errors, in the lounge). Rules: 63 of 63 on build 8544; the tag rule changed since. Build: 0 errors. The new opening and the lag changes have not been measured on a real headset by Claude.
+App: 170,552,440 bytes. The server needs Route7Server_8564.zip for the feed's fresh start and the 10-minute shutdown.

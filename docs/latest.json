@@ -1,38 +1,39 @@
 {
- "build": "8562",
- "size": 169779669,
- "sha256": "90d27f41014768914047c76eb3a1779b33e76c34e370168fe57e6fc8aba0521e",
+ "build": "8564",
+ "size": 170552440,
+ "sha256": "74d8f67781c7eca82ca5924c5dd6c54b9e5492cdea9e495e9128f737a567d064",
  "parts": [
   {
-   "file": "parts/8562-00.bin",
+   "file": "parts/8564-00.bin",
    "size": 41943040,
-   "sha256": "c739ceb3f1400fcf38991613647430b4db7e4b6d560e2c8668585fe229430d39"
+   "sha256": "d557ea5284987c3ea0c2a713e66d7dd42c2d873f30d87e96f16f1a5494c2b25b"
   },
   {
-   "file": "parts/8562-01.bin",
+   "file": "parts/8564-01.bin",
    "size": 41943040,
-   "sha256": "23580019054142e0df3cb55fc0c42eae5a1e9e0cf733676bc60f195f735f13ee"
+   "sha256": "3ecc7140ec25bbec84491c7485c3b0ce3d431cdf80847fd8cd35fd44d6a31a33"
   },
   {
-   "file": "parts/8562-02.bin",
+   "file": "parts/8564-02.bin",
    "size": 41943040,
-   "sha256": "37dfc179dbbc931dc29a1bb87e5289d19d6fdb794db0ce4e3f94afcd48efd8f5"
+   "sha256": "9e264419ca97ed137a8ae006e394c93fc69180048aaafdeed48f8b218325a5b7"
   },
   {
-   "file": "parts/8562-03.bin",
+   "file": "parts/8564-03.bin",
    "size": 41943040,
-   "sha256": "0e9dce46a9f1f39728ae46579b61da2fdd4a5f49f6c89d83d9e1c09233e3fed2"
+   "sha256": "a8b1cb97d7f80d8dbf249c5bc0cba4758d6c794fb1673dce4060c2cd72e73ffb"
   },
   {
-   "file": "parts/8562-04.bin",
-   "size": 2007509,
-   "sha256": "840753fc7a8c0d84c0fbf2c65efefdc9346c90e7b3e2b24b23d62eb3bae07276"
+   "file": "parts/8564-04.bin",
+   "size": 2780280,
+   "sha256": "4b5a79f6115796b5b6c78348f5740bfc0c35cc69bf147daba9cfb99ad4c7a4b6"
   }
  ],
  "new": [
-  "NEW 7v7 CAPS: the headgear is remade. Puffy sewn pads on top, a band around it, big smooth sides with our R7, ear holes, and a stretchy back",
-  "NEW CHIN STRAP: clean and padded, it runs smoothly into the cap on both sides",
-  "ALL 54 CAP DESIGNS REMADE to fit: nothing is stretched any more. The word sits on the forehead and the picture on the side",
-  "Colleges still get their logo on the cap"
+  "NEW OPENING: a football flies past you, draws a neon 7 and blasts into the ROUTE 7 logo, all around you, with its own sound. The loading bar is a football field: the ball runs from 0 to 100 yards",
+  "TAGS WORK BETTER: if you touch the runner on your screen, it counts, even when the internet is slow. A hand anywhere from the head to the waist counts now",
+  "XP FOR TAGS: 15 XP for every tag in games with real players",
+  "CLIPS START FRESH: all the old clips are gone from your page and HYPE, so only new sharp ones show up",
+  "LESS LAG: the game doesn't make clips in the middle of a play any more, and it films less when your headset is working hard"
  ]
 }

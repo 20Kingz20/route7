@@ -8,6 +8,13 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8564
+- NEW OPENING: a football flies past you, draws a neon 7 and blasts into the ROUTE 7 logo, all around you, with its own sound. The loading bar is a football field: the ball runs from 0 to 100 yards
+- TAGS WORK BETTER: if you touch the runner on your screen, it counts, even when the internet is slow. A hand anywhere from the head to the waist counts now
+- XP FOR TAGS: 15 XP for every tag in games with real players
+- CLIPS START FRESH: all the old clips are gone from your page and HYPE, so only new sharp ones show up
+- LESS LAG: the game doesn't make clips in the middle of a play any more, and it films less when your headset is working hard
+
 ### What's new in 8562
 - NEW 7v7 CAPS: the headgear is remade. Puffy sewn pads on top, a band around it, big smooth sides with our R7, ear holes, and a stretchy back
 - NEW CHIN STRAP: clean and padded, it runs smoothly into the cap on both sides
