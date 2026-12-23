@@ -8,6 +8,12 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8562
+- NEW 7v7 CAPS: the headgear is remade. Puffy sewn pads on top, a band around it, big smooth sides with our R7, ear holes, and a stretchy back
+- NEW CHIN STRAP: clean and padded, it runs smoothly into the cap on both sides
+- ALL 54 CAP DESIGNS REMADE to fit: nothing is stretched any more. The word sits on the forehead and the picture on the side
+- Colleges still get their logo on the cap
+
 ### What's new in 8560
 - CLIPS ARE SHARP NOW: filmed three times bigger, with a new video format made for the game, at about the same file size
 - Everyone needs this update to watch the new clips (older builds show a blank screen for them). Clips you already have stay how they were filmed

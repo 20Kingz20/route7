@@ -1,34 +1,38 @@
 {
- "build": "8560",
- "size": 147015055,
- "sha256": "9d7cc3facc5bbbfc4b04eab71017018269302318768a28fd207f58184726135b",
+ "build": "8562",
+ "size": 169779669,
+ "sha256": "90d27f41014768914047c76eb3a1779b33e76c34e370168fe57e6fc8aba0521e",
  "parts": [
   {
-   "file": "parts/8560-00.bin",
+   "file": "parts/8562-00.bin",
    "size": 41943040,
-   "sha256": "fa03e48ec80da2eab8421efbdaf8c3d7e1fea8460c3b4d3a69499136b2404ebc"
+   "sha256": "c739ceb3f1400fcf38991613647430b4db7e4b6d560e2c8668585fe229430d39"
   },
   {
-   "file": "parts/8560-01.bin",
+   "file": "parts/8562-01.bin",
    "size": 41943040,
-   "sha256": "a8f1578f7b53a693cbe9f2b69f0b06d8a35fcaea53678f407752404d095595af"
+   "sha256": "23580019054142e0df3cb55fc0c42eae5a1e9e0cf733676bc60f195f735f13ee"
   },
   {
-   "file": "parts/8560-02.bin",
+   "file": "parts/8562-02.bin",
    "size": 41943040,
-   "sha256": "51a0ac418c58a1099ddaa57b6e5b7f3b42a920c0aa6ce84c46b48b9bc7cca1be"
+   "sha256": "37dfc179dbbc931dc29a1bb87e5289d19d6fdb794db0ce4e3f94afcd48efd8f5"
   },
   {
-   "file": "parts/8560-03.bin",
-   "size": 21185935,
-   "sha256": "628e78c4f0890ca856e740f4dbf579fd54608928d2e2b968e7b475c83d337571"
+   "file": "parts/8562-03.bin",
+   "size": 41943040,
+   "sha256": "0e9dce46a9f1f39728ae46579b61da2fdd4a5f49f6c89d83d9e1c09233e3fed2"
+  },
+  {
+   "file": "parts/8562-04.bin",
+   "size": 2007509,
+   "sha256": "840753fc7a8c0d84c0fbf2c65efefdc9346c90e7b3e2b24b23d62eb3bae07276"
   }
  ],
  "new": [
-  "CLIPS ARE SHARP NOW: filmed three times bigger, with a new video format made for the game, at about the same file size",
-  "Everyone needs this update to watch the new clips (older builds show a blank screen for them). Clips you already have stay how they were filmed",
-  "A clip takes a little while to get ready after the play. You can still press POST right away, it goes up when it's done",
-  "THE MIRROR IS SHARP: over twice the detail up close",
-  "Your hat swings, bounces and wobbles in the mirror like it does on your head"
+  "NEW 7v7 CAPS: the headgear is remade. Puffy sewn pads on top, a band around it, big smooth sides with our R7, ear holes, and a stretchy back",
+  "NEW CHIN STRAP: clean and padded, it runs smoothly into the cap on both sides",
+  "ALL 54 CAP DESIGNS REMADE to fit: nothing is stretched any more. The word sits on the forehead and the picture on the side",
+  "Colleges still get their logo on the cap"
  ]
 }

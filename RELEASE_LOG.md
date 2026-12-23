@@ -166,3 +166,14 @@ What Claude did:
 
 Checks: full game check 1975 passed, 6 failed: 1 was the replay frame count (the test counted twice), 5 were clip tests still using old-style pictures. Those tests were fixed and the clip, feed and replay parts run again: 188 passed, 1 failed (the replay frame count, fixed after this build). Rules: 63 of 63 on build 8544; the rules did not change. Build: 0 errors. Not tried on a real headset by Claude.
 App: 147,015,055 bytes. No new server needed.
+
+## Build 8562 (Dec 23, 2026)
+What Claude did:
+- NEW 7v7 CAPS: the headgear is remade. Puffy sewn pads on top, a band around it, big smooth sides with our R7, ear holes, and a stretchy back
+- NEW CHIN STRAP: clean and padded, it runs smoothly into the cap on both sides
+- ALL 54 CAP DESIGNS REMADE to fit: nothing is stretched any more. The word sits on the forehead and the picture on the side
+- Colleges still get their logo on the cap
+- Servers shut themselves down after 10 minutes with nobody on them (needs the server upload Route7Server_8560.zip)
+
+Checks: the full game check was skipped for this build because the owner asked for it right away. Quick checks only: cap part 119 passed, 1 failed (a limit set for the old smoother cap; it was changed and not run again); empty-server part 126 passed, 0 failed. Rules: 63 of 63 on build 8544; the rules did not change. Build: 0 errors. Not tried on a real headset by Claude.
+App: 169,779,669 bytes. The 10-minute shutdown needs the new server; the app does not.
