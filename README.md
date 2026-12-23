@@ -8,6 +8,11 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8549
+- NEW: RELIC V2. Gothic crosses all over, a big metal cross, Route Seven in gothic letters and new numbers. 6 colors: Onyx, Ivory, Cherry, Cobalt, Rose, Volt
+- First row in the SHOP. Onyx and Ivory are open at level 1
+- The six sets from the last build are now called THE VAULT: Sterling, Stained Glass, Stitched, Blood Chain, Black Gold and Pink Thorn. If you bought one, you still have it
+
 ### What's new in 8548
 - NEW: RELIC V2. 6 sets (jersey, cap, gloves, towel) that look like real metal, leather and glass: V2 Sterling, V2 Cathedral, V2 Bone, V2 Blood, V2 Gold, V2 Miami
 - First row in the SHOP. V2 Sterling and V2 Bone are open at level 1

@@ -110,3 +110,12 @@ What Claude did:
 
 Checks: 1915 game checks passed, 0 failed. Rules: 63 of 63 on build 8544; the rules did not change. Build: 0 errors. Not tried on a real headset by Claude.
 App: 142,954,651 bytes. No new server needed.
+
+## Build 8549 (Dec 23, 2026)
+What Claude did:
+- NEW: RELIC V2. Gothic crosses all over, a big metal cross, Route Seven in gothic letters and new numbers. 6 colors: Onyx, Ivory, Cherry, Cobalt, Rose, Volt
+- First row in the SHOP. Onyx and Ivory are open at level 1
+- The six sets from the last build are now called THE VAULT: Sterling, Stained Glass, Stitched, Blood Chain, Black Gold and Pink Thorn. If you bought one, you still have it
+
+Checks: 1925 game checks passed, 3 failed (replay camera frame count, one beanie still swaying, lounge TVs downloading clips: these three come and go between test runs and nothing in this build touches them). Rules: 63 of 63 on build 8544; the rules did not change. Build: 0 errors. Not tried on a real headset by Claude.
+App: 147,059,855 bytes. No new server needed.

@@ -1,32 +1,32 @@
 {
- "build": "8548",
- "size": 142954651,
- "sha256": "babd2131f6c0fe531d05e82930f9ac1b1460713be50eae9acf8fcfc013b13680",
+ "build": "8549",
+ "size": 147059855,
+ "sha256": "b84b8feb28d7bc71d2dde62e2fbc24fb5a38689f388b0e5c65ebe182920ccad4",
  "parts": [
   {
-   "file": "parts/8548-00.bin",
+   "file": "parts/8549-00.bin",
    "size": 41943040,
-   "sha256": "5a2267abe2b9d6749202e04a6819587ae945971b120d922b1a6194f6fffa183d"
+   "sha256": "29464659db3ee145d9a7d1b6e704b51d8918eb89becd5ba24764029490da70a1"
   },
   {
-   "file": "parts/8548-01.bin",
+   "file": "parts/8549-01.bin",
    "size": 41943040,
-   "sha256": "207ffa74c6438e78a307af0121922654b7e706483251247540e00eabe2a889fb"
+   "sha256": "6d65568bc922fab7bf5eff8ffed8d3aeec16e4953d7b3c4b19310bd477bb027e"
   },
   {
-   "file": "parts/8548-02.bin",
+   "file": "parts/8549-02.bin",
    "size": 41943040,
-   "sha256": "4c7825200c8b7dce5cd425280119a32f0fbc87023055179f129cec692345a6da"
+   "sha256": "261251b0f873dd0f5c956aa97fdab1c9ba9dbaa881f357c6548442992391cafb"
   },
   {
-   "file": "parts/8548-03.bin",
-   "size": 17125531,
-   "sha256": "b208feb513839da88fab874ecaa83fe55492dfc5a7d88e67ea2529ed570e6029"
+   "file": "parts/8549-03.bin",
+   "size": 21230735,
+   "sha256": "b8d85de86e7b696bda39871d599d4d51a3d419a0caf752bf1ccf601a647b05b6"
   }
  ],
  "new": [
-  "NEW: RELIC V2. 6 sets (jersey, cap, gloves, towel) that look like real metal, leather and glass: V2 Sterling, V2 Cathedral, V2 Bone, V2 Blood, V2 Gold, V2 Miami",
-  "First row in the SHOP. V2 Sterling and V2 Bone are open at level 1",
-  "New numbers for them: silver, gold, stitched leather and pink chrome. The original RELICs are still there"
+  "NEW: RELIC V2. Gothic crosses all over, a big metal cross, Route Seven in gothic letters and new numbers. 6 colors: Onyx, Ivory, Cherry, Cobalt, Rose, Volt",
+  "First row in the SHOP. Onyx and Ivory are open at level 1",
+  "The six sets from the last build are now called THE VAULT: Sterling, Stained Glass, Stitched, Blood Chain, Black Gold and Pink Thorn. If you bought one, you still have it"
  ]
 }
