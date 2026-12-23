@@ -1,32 +1,32 @@
 {
- "build": "8549",
- "size": 147059855,
- "sha256": "b84b8feb28d7bc71d2dde62e2fbc24fb5a38689f388b0e5c65ebe182920ccad4",
+ "build": "8550",
+ "size": 148583549,
+ "sha256": "754d27f708603ca01cf6b700bfbaaced0e25700062e2f5793dcf3f09b29941c5",
  "parts": [
   {
-   "file": "parts/8549-00.bin",
+   "file": "parts/8550-00.bin",
    "size": 41943040,
-   "sha256": "29464659db3ee145d9a7d1b6e704b51d8918eb89becd5ba24764029490da70a1"
+   "sha256": "d1cd91b456e61202177ef6d8e163014cdc2c63f52d90ae6a9c2f99e3aa866590"
   },
   {
-   "file": "parts/8549-01.bin",
+   "file": "parts/8550-01.bin",
    "size": 41943040,
-   "sha256": "6d65568bc922fab7bf5eff8ffed8d3aeec16e4953d7b3c4b19310bd477bb027e"
+   "sha256": "2ef80d5a1b92c9b84145a08d7ae48618863137f6e298f667e9d56020f1cc39c3"
   },
   {
-   "file": "parts/8549-02.bin",
+   "file": "parts/8550-02.bin",
    "size": 41943040,
-   "sha256": "261251b0f873dd0f5c956aa97fdab1c9ba9dbaa881f357c6548442992391cafb"
+   "sha256": "80cc5c6693ee0f03331c9c4e37b208123b37b4246252719b6123c61446ccd00f"
   },
   {
-   "file": "parts/8549-03.bin",
-   "size": 21230735,
-   "sha256": "b8d85de86e7b696bda39871d599d4d51a3d419a0caf752bf1ccf601a647b05b6"
+   "file": "parts/8550-03.bin",
+   "size": 22754429,
+   "sha256": "bf916bbb6d04fcb3e26122bfb549dd21534bd3f361f0cb1d8fe57cac8263d50d"
   }
  ],
  "new": [
-  "NEW: RELIC V2. Gothic crosses all over, a big metal cross, Route Seven in gothic letters and new numbers. 6 colors: Onyx, Ivory, Cherry, Cobalt, Rose, Volt",
-  "First row in the SHOP. Onyx and Ivory are open at level 1",
-  "The six sets from the last build are now called THE VAULT: Sterling, Stained Glass, Stitched, Blood Chain, Black Gold and Pink Thorn. If you bought one, you still have it"
+  "The FOAM PIT is remade: real looking foam blocks in different shapes and shades, dark gaps between them, and sewn black pads with straps around it",
+  "The BASKETBALL HOOP is remade: a new smoked glass board, a breakaway rim with springs, a rope net, and a proper post and arms",
+  "Dunking, hanging on the rim and landing in the foam work the same as before"
  ]
 }

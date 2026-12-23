@@ -119,3 +119,12 @@ What Claude did:
 
 Checks: 1925 game checks passed, 3 failed (replay camera frame count, one beanie still swaying, lounge TVs downloading clips: these three come and go between test runs and nothing in this build touches them). Rules: 63 of 63 on build 8544; the rules did not change. Build: 0 errors. Not tried on a real headset by Claude.
 App: 147,059,855 bytes. No new server needed.
+
+## Build 8550 (Dec 23, 2026)
+What Claude did (with one helper agent):
+- The FOAM PIT is remade: real looking foam blocks in different shapes and shades, dark gaps between them, and sewn black pads with straps around it
+- The BASKETBALL HOOP is remade: a new smoked glass board, a breakaway rim with springs, a rope net, and a proper post and arms
+- Dunking, hanging on the rim and landing in the foam work the same as before
+
+Checks: 1941 game checks passed, 1 failed (replay camera frame count: timing in the test run). Rules: 63 of 63 on build 8544; the rules did not change. Build: 0 errors. Not tried on a real headset by Claude.
+App: 148,583,549 bytes. No new server needed.

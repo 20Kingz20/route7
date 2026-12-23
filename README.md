@@ -8,6 +8,11 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8550
+- The FOAM PIT is remade: real looking foam blocks in different shapes and shades, dark gaps between them, and sewn black pads with straps around it
+- The BASKETBALL HOOP is remade: a new smoked glass board, a breakaway rim with springs, a rope net, and a proper post and arms
+- Dunking, hanging on the rim and landing in the foam work the same as before
+
 ### What's new in 8549
 - NEW: RELIC V2. Gothic crosses all over, a big metal cross, Route Seven in gothic letters and new numbers. 6 colors: Onyx, Ivory, Cherry, Cobalt, Rose, Volt
 - First row in the SHOP. Onyx and Ivory are open at level 1
