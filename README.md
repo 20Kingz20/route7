@@ -8,6 +8,13 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8560
+- CLIPS ARE SHARP NOW: filmed three times bigger, with a new video format made for the game, at about the same file size
+- Everyone needs this update to watch the new clips (older builds show a blank screen for them). Clips you already have stay how they were filmed
+- A clip takes a little while to get ready after the play. You can still press POST right away, it goes up when it's done
+- THE MIRROR IS SHARP: over twice the detail up close
+- Your hat swings, bounces and wobbles in the mirror like it does on your head
+
 ### What's new in 8559
 - NEW TWO-HAND CATCH: one hand on each side of the ball, fingers up over it, thumbs underneath. Every finger really touches the leather
 - Your hands give a little when a hard pass lands in them, and other players hold the ball the same way now

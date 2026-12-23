@@ -1,33 +1,34 @@
 {
- "build": "8559",
- "size": 146952991,
- "sha256": "53ac7f666223d19cc167f4484bfe8499cd3f7d8a8587cae264b41c136a9d0354",
+ "build": "8560",
+ "size": 147015055,
+ "sha256": "9d7cc3facc5bbbfc4b04eab71017018269302318768a28fd207f58184726135b",
  "parts": [
   {
-   "file": "parts/8559-00.bin",
+   "file": "parts/8560-00.bin",
    "size": 41943040,
-   "sha256": "99c73eddbff56d6cc6120cdd672e8a0f48ba3a20dfbb9520b779e588ba3d4db8"
+   "sha256": "fa03e48ec80da2eab8421efbdaf8c3d7e1fea8460c3b4d3a69499136b2404ebc"
   },
   {
-   "file": "parts/8559-01.bin",
+   "file": "parts/8560-01.bin",
    "size": 41943040,
-   "sha256": "90aa7ab74ad3460bf485874f2a826bef731d4829f026ba5347fe57d8c5c85b42"
+   "sha256": "a8f1578f7b53a693cbe9f2b69f0b06d8a35fcaea53678f407752404d095595af"
   },
   {
-   "file": "parts/8559-02.bin",
+   "file": "parts/8560-02.bin",
    "size": 41943040,
-   "sha256": "ddc52fb717c24af71a9fb895fbfa2ac694b4705bb6e982b69001f69ffcd28777"
+   "sha256": "51a0ac418c58a1099ddaa57b6e5b7f3b42a920c0aa6ce84c46b48b9bc7cca1be"
   },
   {
-   "file": "parts/8559-03.bin",
-   "size": 21123871,
-   "sha256": "b3b8dbb511c14de2dca2560365d2a8505c8733b9fcdfed3cb15074e9cdf2ec9c"
+   "file": "parts/8560-03.bin",
+   "size": 21185935,
+   "sha256": "628e78c4f0890ca856e740f4dbf579fd54608928d2e2b968e7b475c83d337571"
   }
  ],
  "new": [
-  "NEW TWO-HAND CATCH: one hand on each side of the ball, fingers up over it, thumbs underneath. Every finger really touches the leather",
-  "Your hands give a little when a hard pass lands in them, and other players hold the ball the same way now",
-  "NEW CATCH EFFECT: a shock ring, speed lines, dust off the ball and sparks. Two hands gets a bigger one, a perfect catch is gold with sparkles",
-  "New two-hand catch sound: both gloves smack the ball"
+  "CLIPS ARE SHARP NOW: filmed three times bigger, with a new video format made for the game, at about the same file size",
+  "Everyone needs this update to watch the new clips (older builds show a blank screen for them). Clips you already have stay how they were filmed",
+  "A clip takes a little while to get ready after the play. You can still press POST right away, it goes up when it's done",
+  "THE MIRROR IS SHARP: over twice the detail up close",
+  "Your hat swings, bounces and wobbles in the mirror like it does on your head"
  ]
 }

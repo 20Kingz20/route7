@@ -155,3 +155,14 @@ What Claude did:
 
 Checks: 1974 game checks passed, 1 failed (replay camera frame count in the test run). Rules: 63 of 63 on build 8544; the rules did not change. Build: 0 errors. Not tried on a real headset by Claude.
 App: 146,952,991 bytes. No new server needed.
+
+## Build 8560 (Dec 23, 2026)
+What Claude did:
+- CLIPS ARE SHARP NOW: filmed three times bigger, with a new video format made for the game, at about the same file size
+- Everyone needs this update to watch the new clips (older builds show a blank screen for them). Clips you already have stay how they were filmed
+- A clip takes a little while to get ready after the play. You can still press POST right away, it goes up when it's done
+- THE MIRROR IS SHARP: over twice the detail up close
+- Your hat swings, bounces and wobbles in the mirror like it does on your head
+
+Checks: full game check 1975 passed, 6 failed: 1 was the replay frame count (the test counted twice), 5 were clip tests still using old-style pictures. Those tests were fixed and the clip, feed and replay parts run again: 188 passed, 1 failed (the replay frame count, fixed after this build). Rules: 63 of 63 on build 8544; the rules did not change. Build: 0 errors. Not tried on a real headset by Claude.
+App: 147,015,055 bytes. No new server needed.
