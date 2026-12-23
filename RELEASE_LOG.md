@@ -92,3 +92,12 @@ What Claude did (with two helper agents):
 
 Checks: 1891 game checks passed, 2 failed (replay camera frame count: timing in the test run; shop drop of the day: the day changed in the middle of the run). Rules: 63 of 63. One earlier run had a 1v1 bot match that didn't finish in time; plays now have a hard time limit and 7 matches in a row since then finished. Tested with two simulated headsets, not with two real ones. Not tried on a real headset by Claude.
 App: 137,708,635 bytes. Server: Route7Server_8544.zip (only needed for the 1v1 WINS leaderboard, and for vote kick if 8537 was never put up).
+
+## Build 8547 (Dec 22, 2026)
+What Claude did (with one helper agent):
+- Your hands are remade: thicker fingers, a wider palm, a real tight fist, and a clean smooth glove with stitching, mesh sides, a grippy palm and a proper cuff and strap
+- No more empty tube at the wrist when you look down: a black sleeve comes out of the cuff
+- All 91 gloves keep their designs. Catching, throwing and moving work the same
+
+Checks: 1902 game checks passed, 1 failed (replay camera frame count: timing in the test run). Rules: 63 of 63 on the build before; the rules did not change. Build: 0 errors. Not tried on a real headset by Claude.
+App: 137,094,919 bytes. No new server needed.

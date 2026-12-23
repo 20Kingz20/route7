@@ -1,33 +1,32 @@
 {
- "build": "8544",
- "size": 137708635,
- "sha256": "dcb290e118f465d13ef1c1985178efe1681e967d084ed318005b630553f79269",
+ "build": "8547",
+ "size": 137094919,
+ "sha256": "186bab661aa064550a304d4743191adf49f41c2288ba329604bd2e2979614823",
  "parts": [
   {
-   "file": "parts/8544-00.bin",
+   "file": "parts/8547-00.bin",
    "size": 41943040,
-   "sha256": "c60ecf3b0f0df9b94030aaa0dd9269cbf002017e7ea6eef022427d34c3d82662"
+   "sha256": "834e7fda3bdd141c254d4859bb0ab99339f9062f90159609347911b179320898"
   },
   {
-   "file": "parts/8544-01.bin",
+   "file": "parts/8547-01.bin",
    "size": 41943040,
-   "sha256": "42a56424f305dbb1614a6606a03907675246850ffaf63cd40ee270a86feaa850"
+   "sha256": "313b8b09266c16d31683de9e7bcabc05c3417e4bb722d1df530b3f40b71e8111"
   },
   {
-   "file": "parts/8544-02.bin",
+   "file": "parts/8547-02.bin",
    "size": 41943040,
-   "sha256": "e806a8c1b6ce0aa50c349667057ef3469a2158bcdb87d6218be09e08b581a442"
+   "sha256": "8e0e7e653cecf10705ab807966210a2714a9af52c2cbd014614600311ccf470c"
   },
   {
-   "file": "parts/8544-03.bin",
-   "size": 11879515,
-   "sha256": "5bda742158d70d624eb3fb4c97d82f6c01d15b28a50d090d0453983ed635ea28"
+   "file": "parts/8547-03.bin",
+   "size": 11265799,
+   "sha256": "a3d9ed073febb78363654d1ec45ec307ac6d3ae05c562f06d143d37c314842fc"
   }
  ],
  "new": [
-  "NEW: 1v1. One receiver against one corner, a bot QB throws. 5 reps each, you swap every rep, ties go to sudden death. Catch 1, end zone 2, break-up 1, pick 2",
-  "Start a 1v1 from MENU > PRACTICE (play the bot or challenge someone in your lounge), or step on the pads on the indoor field. Beating a real player pays 10 coins (up to 5 a day)",
-  "NEW: daily and weekly CHALLENGES. 3 a day and 3 a week, coins for each and a bonus for doing all 3. Menu page, plus a board in the lounge's games corner",
-  "Coins you earn in a row now show as one number"
+  "Your hands are remade: thicker fingers, a wider palm, a real tight fist, and a clean smooth glove with stitching, mesh sides, a grippy palm and a proper cuff and strap",
+  "No more empty tube at the wrist when you look down: a black sleeve comes out of the cuff",
+  "All 91 gloves keep their designs. Catching, throwing and moving work the same"
  ]
 }

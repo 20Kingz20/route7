@@ -8,6 +8,11 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8547
+- Your hands are remade: thicker fingers, a wider palm, a real tight fist, and a clean smooth glove with stitching, mesh sides, a grippy palm and a proper cuff and strap
+- No more empty tube at the wrist when you look down: a black sleeve comes out of the cuff
+- All 91 gloves keep their designs. Catching, throwing and moving work the same
+
 ### What's new in 8544
 - NEW: 1v1. One receiver against one corner, a bot QB throws. 5 reps each, you swap every rep, ties go to sudden death. Catch 1, end zone 2, break-up 1, pick 2
 - Start a 1v1 from MENU > PRACTICE (play the bot or challenge someone in your lounge), or step on the pads on the indoor field. Beating a real player pays 10 coins (up to 5 a day)
