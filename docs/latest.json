@@ -1,40 +1,40 @@
 {
- "build": "8565",
- "size": 170554424,
- "sha256": "136b06c20b1270cd14f849396925c10eccef8ff1a4b1fa499948796c4e2ccd0f",
+ "build": "8566",
+ "size": 172437416,
+ "sha256": "98740a5f49e7e17ccb1870c97d3f8cb950246ff2e4f160250cc05e17ac2ca8f0",
  "parts": [
   {
-   "file": "parts/8565-00.bin",
+   "file": "parts/8566-00.bin",
    "size": 41943040,
-   "sha256": "4b57a8185fa1be3e71630c64b8cbe9b5a730fb7d0087370f5972239d1a78918f"
+   "sha256": "62c4acffb095f38695d3646f70648be2dd54d409d7e7cc3ef60435a0834efa33"
   },
   {
-   "file": "parts/8565-01.bin",
+   "file": "parts/8566-01.bin",
    "size": 41943040,
-   "sha256": "17d5cc0abca995b58285c6a0e0137c56386fa0f5fa15e0bb537735140cd3007e"
+   "sha256": "08c0d1fd4274ee2dd0351921712cdd8273c4617930eddbef498287763474be43"
   },
   {
-   "file": "parts/8565-02.bin",
+   "file": "parts/8566-02.bin",
    "size": 41943040,
-   "sha256": "9b2bc739f0a8be1a0746d63d003f89fd7bad3b86f70b83fa0b79b33533b8f1e9"
+   "sha256": "2f638b433d985f489ff9c4d9e66d68ca867f99ade9c06936f28f21e485fb89ab"
   },
   {
-   "file": "parts/8565-03.bin",
+   "file": "parts/8566-03.bin",
    "size": 41943040,
-   "sha256": "45dfc6a214ba88093ca69958c3dbaaf46ed1a59660d6e8a9a18de60e8a448ebd"
+   "sha256": "2e9e7e58c769dde447cabe0789da9954509fe0877837d7919f3ea7851061e6d0"
   },
   {
-   "file": "parts/8565-04.bin",
-   "size": 2782264,
-   "sha256": "6cb27c2c082829de12a1007da98fad46860e6c0c2af3835e33629eb8eb2344a5"
+   "file": "parts/8566-04.bin",
+   "size": 4665256,
+   "sha256": "f6eb03a2b59f42a1f1561ed5877cd4eb4080ea4e21386ee5a29350a33c726e8b"
   }
  ],
  "new": [
-  "LEVELS GET HARDER THE HIGHER YOU ARE: the first ones are quick, then every level (and every OVR point) takes more XP than the last. You keep the level you already have",
-  "NEW OPENING: a football flies past you, draws a neon 7 and blasts into the ROUTE 7 logo, all around you, with its own sound. The loading bar is a football field: the ball runs from 0 to 100 yards",
-  "TAGS WORK BETTER: if you touch the runner on your screen, it counts, even when the internet is slow. A hand anywhere from the head to the waist counts now",
-  "XP FOR TAGS: 15 XP for every tag in games with real players",
-  "CLIPS START FRESH: all the old clips are gone from your page and HYPE, so only new sharp ones show up",
-  "LESS LAG: the game doesn't make clips in the middle of a play any more, and it films less when your headset is working hard"
+  "MOVING SETS: KOI POND has koi that really swim around you, on the jersey and the cap. If you own it, yours moves now",
+  "FOOTBALL SKINS: fire, ice, gold, lightning and galaxy, each with its own trail. Everyone sees the skin of whoever has the ball",
+  "CATCH EFFECTS: pick your own, and everyone in the game sees it when you catch",
+  "GIFTS: send an item or a whole set to a friend from the SHOP. (Works once the server is updated; until then it won't take your coins)",
+  "NEW R7 COINS and a GET COINS tab. Buying coins isn't open yet",
+  "DEV set for developers only"
  ]
 }

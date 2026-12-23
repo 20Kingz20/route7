@@ -197,3 +197,15 @@ What Claude did:
 
 Checks: the full game check was not run for this build. Levels, tags and online play: 149 passed, 0 failed. Build: 0 errors. Not tried on a real headset by Claude.
 App: 170,554,424 bytes. Works with Route7Server_8564.zip.
+
+## Build 8566 (Dec 23, 2026)
+What Claude did:
+- MOVING SETS: KOI POND has koi that really swim around you, on the jersey and the cap. If you own it, yours moves now
+- FOOTBALL SKINS: fire, ice, gold, lightning and galaxy, each with its own trail. Everyone sees the skin of whoever has the ball
+- CATCH EFFECTS: pick your own, and everyone in the game sees it when you catch
+- GIFTS: send an item or a whole set to a friend from the SHOP. (Works once the server is updated; until then it won't take your coins)
+- NEW R7 COINS and a GET COINS tab. Buying coins isn't open yet
+- DEV set for developers only
+
+Checks: the full game check was not run for this build. Parts that were: football skins and catch effects 149 passed, 0 failed on this version; gifts and the coins tab 141 passed, 0 failed, and the moving sets 127 passed, 0 failed, both before the football skins were added. Build: 0 errors. Not tried on a real headset by Claude.
+App: 172,437,416 bytes. Gifts need a new server upload; everything else works with Route7Server_8564.zip.

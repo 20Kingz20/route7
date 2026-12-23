@@ -8,6 +8,14 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8566
+- MOVING SETS: KOI POND has koi that really swim around you, on the jersey and the cap. If you own it, yours moves now
+- FOOTBALL SKINS: fire, ice, gold, lightning and galaxy, each with its own trail. Everyone sees the skin of whoever has the ball
+- CATCH EFFECTS: pick your own, and everyone in the game sees it when you catch
+- GIFTS: send an item or a whole set to a friend from the SHOP. (Works once the server is updated; until then it won't take your coins)
+- NEW R7 COINS and a GET COINS tab. Buying coins isn't open yet
+- DEV set for developers only
+
 ### What's new in 8565
 - LEVELS GET HARDER THE HIGHER YOU ARE: the first ones are quick, then every level (and every OVR point) takes more XP than the last. You keep the level you already have
 
