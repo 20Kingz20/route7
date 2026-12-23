@@ -82,3 +82,13 @@ What Claude did:
 
 Checks: 1762 game checks passed, 1 failed (replay camera frame count: timing in the test run). Rules: 63 of 63 on the build before; the rules did not change. Build: 0 errors. Not tried on a real headset by Claude.
 App: 137,451,119 bytes. No new server needed.
+
+## Build 8544 (Dec 22, 2026)
+What Claude did (with two helper agents):
+- NEW: 1v1. One receiver against one corner, a bot QB throws. 5 reps each, you swap every rep, ties go to sudden death. Catch 1, end zone 2, break-up 1, pick 2
+- Start a 1v1 from MENU > PRACTICE (play the bot or challenge someone in your lounge), or step on the pads on the indoor field. Beating a real player pays 10 coins (up to 5 a day)
+- NEW: daily and weekly CHALLENGES. 3 a day and 3 a week, coins for each and a bonus for doing all 3. Menu page, plus a board in the lounge's games corner
+- Coins you earn in a row now show as one number
+
+Checks: 1891 game checks passed, 2 failed (replay camera frame count: timing in the test run; shop drop of the day: the day changed in the middle of the run). Rules: 63 of 63. One earlier run had a 1v1 bot match that didn't finish in time; plays now have a hard time limit and 7 matches in a row since then finished. Tested with two simulated headsets, not with two real ones. Not tried on a real headset by Claude.
+App: 137,708,635 bytes. Server: Route7Server_8544.zip (only needed for the 1v1 WINS leaderboard, and for vote kick if 8537 was never put up).

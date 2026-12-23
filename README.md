@@ -8,6 +8,12 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8544
+- NEW: 1v1. One receiver against one corner, a bot QB throws. 5 reps each, you swap every rep, ties go to sudden death. Catch 1, end zone 2, break-up 1, pick 2
+- Start a 1v1 from MENU > PRACTICE (play the bot or challenge someone in your lounge), or step on the pads on the indoor field. Beating a real player pays 10 coins (up to 5 a day)
+- NEW: daily and weekly CHALLENGES. 3 a day and 3 a week, coins for each and a bonus for doing all 3. Menu page, plus a board in the lounge's games corner
+- Coins you earn in a row now show as one number
+
 ### What's new in 8541
 - 6 new TOUR sets (jersey, cap, gloves, towel): Live Wire, Cold Snap, Red Mist, Gold Fracture, Splinter, Heatwave. First row in the SHOP. Live Wire and Red Mist are open at level 1
 - The ping pong table is gone: the lounge's games corner is open floor now
