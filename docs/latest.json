@@ -1,32 +1,32 @@
 {
- "build": "8547",
- "size": 137094919,
- "sha256": "186bab661aa064550a304d4743191adf49f41c2288ba329604bd2e2979614823",
+ "build": "8548",
+ "size": 142954651,
+ "sha256": "babd2131f6c0fe531d05e82930f9ac1b1460713be50eae9acf8fcfc013b13680",
  "parts": [
   {
-   "file": "parts/8547-00.bin",
+   "file": "parts/8548-00.bin",
    "size": 41943040,
-   "sha256": "834e7fda3bdd141c254d4859bb0ab99339f9062f90159609347911b179320898"
+   "sha256": "5a2267abe2b9d6749202e04a6819587ae945971b120d922b1a6194f6fffa183d"
   },
   {
-   "file": "parts/8547-01.bin",
+   "file": "parts/8548-01.bin",
    "size": 41943040,
-   "sha256": "313b8b09266c16d31683de9e7bcabc05c3417e4bb722d1df530b3f40b71e8111"
+   "sha256": "207ffa74c6438e78a307af0121922654b7e706483251247540e00eabe2a889fb"
   },
   {
-   "file": "parts/8547-02.bin",
+   "file": "parts/8548-02.bin",
    "size": 41943040,
-   "sha256": "8e0e7e653cecf10705ab807966210a2714a9af52c2cbd014614600311ccf470c"
+   "sha256": "4c7825200c8b7dce5cd425280119a32f0fbc87023055179f129cec692345a6da"
   },
   {
-   "file": "parts/8547-03.bin",
-   "size": 11265799,
-   "sha256": "a3d9ed073febb78363654d1ec45ec307ac6d3ae05c562f06d143d37c314842fc"
+   "file": "parts/8548-03.bin",
+   "size": 17125531,
+   "sha256": "b208feb513839da88fab874ecaa83fe55492dfc5a7d88e67ea2529ed570e6029"
   }
  ],
  "new": [
-  "Your hands are remade: thicker fingers, a wider palm, a real tight fist, and a clean smooth glove with stitching, mesh sides, a grippy palm and a proper cuff and strap",
-  "No more empty tube at the wrist when you look down: a black sleeve comes out of the cuff",
-  "All 91 gloves keep their designs. Catching, throwing and moving work the same"
+  "NEW: RELIC V2. 6 sets (jersey, cap, gloves, towel) that look like real metal, leather and glass: V2 Sterling, V2 Cathedral, V2 Bone, V2 Blood, V2 Gold, V2 Miami",
+  "First row in the SHOP. V2 Sterling and V2 Bone are open at level 1",
+  "New numbers for them: silver, gold, stitched leather and pink chrome. The original RELICs are still there"
  ]
 }

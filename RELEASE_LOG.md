@@ -101,3 +101,12 @@ What Claude did (with one helper agent):
 
 Checks: 1902 game checks passed, 1 failed (replay camera frame count: timing in the test run). Rules: 63 of 63 on the build before; the rules did not change. Build: 0 errors. Not tried on a real headset by Claude.
 App: 137,094,919 bytes. No new server needed.
+
+## Build 8548 (Dec 22, 2026)
+What Claude did:
+- NEW: RELIC V2. 6 sets (jersey, cap, gloves, towel) that look like real metal, leather and glass: V2 Sterling, V2 Cathedral, V2 Bone, V2 Blood, V2 Gold, V2 Miami
+- First row in the SHOP. V2 Sterling and V2 Bone are open at level 1
+- New numbers for them: silver, gold, stitched leather and pink chrome. The original RELICs are still there
+
+Checks: 1915 game checks passed, 0 failed. Rules: 63 of 63 on build 8544; the rules did not change. Build: 0 errors. Not tried on a real headset by Claude.
+App: 142,954,651 bytes. No new server needed.

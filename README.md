@@ -8,6 +8,11 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8548
+- NEW: RELIC V2. 6 sets (jersey, cap, gloves, towel) that look like real metal, leather and glass: V2 Sterling, V2 Cathedral, V2 Bone, V2 Blood, V2 Gold, V2 Miami
+- First row in the SHOP. V2 Sterling and V2 Bone are open at level 1
+- New numbers for them: silver, gold, stitched leather and pink chrome. The original RELICs are still there
+
 ### What's new in 8547
 - Your hands are remade: thicker fingers, a wider palm, a real tight fist, and a clean smooth glove with stitching, mesh sides, a grippy palm and a proper cuff and strap
 - No more empty tube at the wrist when you look down: a black sleeve comes out of the cuff
