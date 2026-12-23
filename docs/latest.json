@@ -1,35 +1,36 @@
 {
- "build": "8564",
- "size": 170552440,
- "sha256": "74d8f67781c7eca82ca5924c5dd6c54b9e5492cdea9e495e9128f737a567d064",
+ "build": "8565",
+ "size": 170554424,
+ "sha256": "136b06c20b1270cd14f849396925c10eccef8ff1a4b1fa499948796c4e2ccd0f",
  "parts": [
   {
-   "file": "parts/8564-00.bin",
+   "file": "parts/8565-00.bin",
    "size": 41943040,
-   "sha256": "d557ea5284987c3ea0c2a713e66d7dd42c2d873f30d87e96f16f1a5494c2b25b"
+   "sha256": "4b57a8185fa1be3e71630c64b8cbe9b5a730fb7d0087370f5972239d1a78918f"
   },
   {
-   "file": "parts/8564-01.bin",
+   "file": "parts/8565-01.bin",
    "size": 41943040,
-   "sha256": "3ecc7140ec25bbec84491c7485c3b0ce3d431cdf80847fd8cd35fd44d6a31a33"
+   "sha256": "17d5cc0abca995b58285c6a0e0137c56386fa0f5fa15e0bb537735140cd3007e"
   },
   {
-   "file": "parts/8564-02.bin",
+   "file": "parts/8565-02.bin",
    "size": 41943040,
-   "sha256": "9e264419ca97ed137a8ae006e394c93fc69180048aaafdeed48f8b218325a5b7"
+   "sha256": "9b2bc739f0a8be1a0746d63d003f89fd7bad3b86f70b83fa0b79b33533b8f1e9"
   },
   {
-   "file": "parts/8564-03.bin",
+   "file": "parts/8565-03.bin",
    "size": 41943040,
-   "sha256": "a8b1cb97d7f80d8dbf249c5bc0cba4758d6c794fb1673dce4060c2cd72e73ffb"
+   "sha256": "45dfc6a214ba88093ca69958c3dbaaf46ed1a59660d6e8a9a18de60e8a448ebd"
   },
   {
-   "file": "parts/8564-04.bin",
-   "size": 2780280,
-   "sha256": "4b5a79f6115796b5b6c78348f5740bfc0c35cc69bf147daba9cfb99ad4c7a4b6"
+   "file": "parts/8565-04.bin",
+   "size": 2782264,
+   "sha256": "6cb27c2c082829de12a1007da98fad46860e6c0c2af3835e33629eb8eb2344a5"
   }
  ],
  "new": [
+  "LEVELS GET HARDER THE HIGHER YOU ARE: the first ones are quick, then every level (and every OVR point) takes more XP than the last. You keep the level you already have",
   "NEW OPENING: a football flies past you, draws a neon 7 and blasts into the ROUTE 7 logo, all around you, with its own sound. The loading bar is a football field: the ball runs from 0 to 100 yards",
   "TAGS WORK BETTER: if you touch the runner on your screen, it counts, even when the internet is slow. A hand anywhere from the head to the waist counts now",
   "XP FOR TAGS: 15 XP for every tag in games with real players",

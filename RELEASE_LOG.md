@@ -190,3 +190,10 @@ What Claude did:
 
 Checks: the full game check was not run for this build. Parts that were: tags, clips fresh start, filming and online play 147 passed, 0 failed; HYPE feed and replay 189 passed, 0 failed; the real game start on the PC (everything built, no errors, in the lounge). Rules: 63 of 63 on build 8544; the tag rule changed since. Build: 0 errors. The new opening and the lag changes have not been measured on a real headset by Claude.
 App: 170,552,440 bytes. The server needs Route7Server_8564.zip for the feed's fresh start and the 10-minute shutdown.
+
+## Build 8565 (Dec 23, 2026)
+What Claude did:
+- LEVELS GET HARDER THE HIGHER YOU ARE: the first ones are quick, then every level (and every OVR point) takes more XP than the last. You keep the level you already have
+
+Checks: the full game check was not run for this build. Levels, tags and online play: 149 passed, 0 failed. Build: 0 errors. Not tried on a real headset by Claude.
+App: 170,554,424 bytes. Works with Route7Server_8564.zip.
