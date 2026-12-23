@@ -1,32 +1,32 @@
 {
- "build": "8550",
- "size": 148583549,
- "sha256": "754d27f708603ca01cf6b700bfbaaced0e25700062e2f5793dcf3f09b29941c5",
+ "build": "8551",
+ "size": 148742465,
+ "sha256": "96c40e0053d38c00ede69750a49a01d33dcc3c89672e9494a491e0cd33c785c8",
  "parts": [
   {
-   "file": "parts/8550-00.bin",
+   "file": "parts/8551-00.bin",
    "size": 41943040,
-   "sha256": "d1cd91b456e61202177ef6d8e163014cdc2c63f52d90ae6a9c2f99e3aa866590"
+   "sha256": "611435ef1e48b801177a2717771c2e0ae605315647778d8dc478f91320be4016"
   },
   {
-   "file": "parts/8550-01.bin",
+   "file": "parts/8551-01.bin",
    "size": 41943040,
-   "sha256": "2ef80d5a1b92c9b84145a08d7ae48618863137f6e298f667e9d56020f1cc39c3"
+   "sha256": "fc306095391b9218fe7ab807cd2e391764088917cb17bab2ae7b4e31088b84ea"
   },
   {
-   "file": "parts/8550-02.bin",
+   "file": "parts/8551-02.bin",
    "size": 41943040,
-   "sha256": "80cc5c6693ee0f03331c9c4e37b208123b37b4246252719b6123c61446ccd00f"
+   "sha256": "a34c0d12b97de03be1a8a89fa72b3b905fda79f35a5a71e4c0d7acbbdb048150"
   },
   {
-   "file": "parts/8550-03.bin",
-   "size": 22754429,
-   "sha256": "bf916bbb6d04fcb3e26122bfb549dd21534bd3f361f0cb1d8fe57cac8263d50d"
+   "file": "parts/8551-03.bin",
+   "size": 22913345,
+   "sha256": "07bfd532f5245764b84336703cfed0dcc546739e217fffbea55f18edb936ebf4"
   }
  ],
  "new": [
-  "The FOAM PIT is remade: real looking foam blocks in different shapes and shades, dark gaps between them, and sewn black pads with straps around it",
-  "The BASKETBALL HOOP is remade: a new smoked glass board, a breakaway rim with springs, a rope net, and a proper post and arms",
-  "Dunking, hanging on the rim and landing in the foam work the same as before"
+  "The GO FOR 2 / GO FOR 3 board after a touchdown is remade: two big cards that show where you start, the score, and a bar that counts down",
+  "It follows you now. Run, turn or look away and it comes with you, and it holds still when your finger gets close",
+  "No more pop-up message covering it"
  ]
 }

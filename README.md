@@ -8,6 +8,11 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8551
+- The GO FOR 2 / GO FOR 3 board after a touchdown is remade: two big cards that show where you start, the score, and a bar that counts down
+- It follows you now. Run, turn or look away and it comes with you, and it holds still when your finger gets close
+- No more pop-up message covering it
+
 ### What's new in 8550
 - The FOAM PIT is remade: real looking foam blocks in different shapes and shades, dark gaps between them, and sewn black pads with straps around it
 - The BASKETBALL HOOP is remade: a new smoked glass board, a breakaway rim with springs, a rope net, and a proper post and arms

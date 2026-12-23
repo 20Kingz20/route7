@@ -128,3 +128,12 @@ What Claude did (with one helper agent):
 
 Checks: 1941 game checks passed, 1 failed (replay camera frame count: timing in the test run). Rules: 63 of 63 on build 8544; the rules did not change. Build: 0 errors. Not tried on a real headset by Claude.
 App: 148,583,549 bytes. No new server needed.
+
+## Build 8551 (Dec 23, 2026)
+What Claude did:
+- The GO FOR 2 / GO FOR 3 board after a touchdown is remade: two big cards that show where you start, the score, and a bar that counts down
+- It follows you now. Run, turn or look away and it comes with you, and it holds still when your finger gets close
+- No more pop-up message covering it
+
+Checks: 1946 game checks passed, 2 failed (replay camera frame count: timing in the test run; "a captain on another headset picks": the test itself waited 6 seconds for a 7-second celebration, it is fixed and runs again after this build). Rules: 63 of 63 on build 8544; the rules did not change. Build: 0 errors. Not tried on a real headset by Claude.
+App: 148,742,465 bytes. No new server needed.
