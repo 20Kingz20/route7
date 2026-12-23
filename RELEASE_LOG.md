@@ -137,3 +137,11 @@ What Claude did:
 
 Checks: 1946 game checks passed, 2 failed (replay camera frame count: timing in the test run; "a captain on another headset picks": the test itself waited 6 seconds for a 7-second celebration, it is fixed and runs again after this build). Rules: 63 of 63 on build 8544; the rules did not change. Build: 0 errors. Not tried on a real headset by Claude.
 App: 148,742,465 bytes. No new server needed.
+
+## Build 8552 (Dec 23, 2026)
+What Claude did (with one helper agent):
+- All the PALM TREES are remade: full round tops, bending leaves, old brown leaves hanging down, and curved trunks with rings
+- Every palm is a little different now: its own green, height and width
+
+Checks: 1957 game checks passed, 1 failed (replay camera frame count). Rules: 63 of 63 on build 8544; the rules did not change. Build: 0 errors. Not tried on a real headset by Claude.
+App: 146,907,757 bytes. No new server needed.

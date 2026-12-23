@@ -8,6 +8,10 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8552
+- All the PALM TREES are remade: full round tops, bending leaves, old brown leaves hanging down, and curved trunks with rings
+- Every palm is a little different now: its own green, height and width
+
 ### What's new in 8551
 - The GO FOR 2 / GO FOR 3 board after a touchdown is remade: two big cards that show where you start, the score, and a bar that counts down
 - It follows you now. Run, turn or look away and it comes with you, and it holds still when your finger gets close
