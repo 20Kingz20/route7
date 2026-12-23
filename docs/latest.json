@@ -1,40 +1,35 @@
 {
- "build": "8566",
- "size": 172437416,
- "sha256": "98740a5f49e7e17ccb1870c97d3f8cb950246ff2e4f160250cc05e17ac2ca8f0",
+ "build": "8567",
+ "size": 172437512,
+ "sha256": "ee7708b365ec410308cb93ef4d264825702edfdbf1e5ff65902a7230afc5ae73",
  "parts": [
   {
-   "file": "parts/8566-00.bin",
+   "file": "parts/8567-00.bin",
    "size": 41943040,
-   "sha256": "62c4acffb095f38695d3646f70648be2dd54d409d7e7cc3ef60435a0834efa33"
+   "sha256": "f1419070c4c0482813e243186a7bae85988ea34f2a10609d2886440b8ea942fb"
   },
   {
-   "file": "parts/8566-01.bin",
+   "file": "parts/8567-01.bin",
    "size": 41943040,
-   "sha256": "08c0d1fd4274ee2dd0351921712cdd8273c4617930eddbef498287763474be43"
+   "sha256": "3830d8001f66602df4e657b7b6ff3858ded6070c012a02ed66b207f9e6857d05"
   },
   {
-   "file": "parts/8566-02.bin",
+   "file": "parts/8567-02.bin",
    "size": 41943040,
-   "sha256": "2f638b433d985f489ff9c4d9e66d68ca867f99ade9c06936f28f21e485fb89ab"
+   "sha256": "a2ffdc87695ce24311a891633d4c8dba2c4e935c1e7223b26c6ad6ac14b57139"
   },
   {
-   "file": "parts/8566-03.bin",
+   "file": "parts/8567-03.bin",
    "size": 41943040,
-   "sha256": "2e9e7e58c769dde447cabe0789da9954509fe0877837d7919f3ea7851061e6d0"
+   "sha256": "e27199e656912df9d9f035d6563e625849f955d996082a92595a748d1cfa59c1"
   },
   {
-   "file": "parts/8566-04.bin",
-   "size": 4665256,
-   "sha256": "f6eb03a2b59f42a1f1561ed5877cd4eb4080ea4e21386ee5a29350a33c726e8b"
+   "file": "parts/8567-04.bin",
+   "size": 4665352,
+   "sha256": "52666ba536d5fe6a4afedf8545c91cd5f580f475f1f93b46db217f66eaacba4f"
   }
  ],
  "new": [
-  "MOVING SETS: KOI POND has koi that really swim around you, on the jersey and the cap. If you own it, yours moves now",
-  "FOOTBALL SKINS: fire, ice, gold, lightning and galaxy, each with its own trail. Everyone sees the skin of whoever has the ball",
-  "CATCH EFFECTS: pick your own, and everyone in the game sees it when you catch",
-  "GIFTS: send an item or a whole set to a friend from the SHOP. (Works once the server is updated; until then it won't take your coins)",
-  "NEW R7 COINS and a GET COINS tab. Buying coins isn't open yet",
-  "DEV set for developers only"
+  "POSTS WORK AGAIN: clips with a lot going on in them couldn't be read or uploaded. Clips you already posted that got stuck go up again by themselves"
  ]
 }

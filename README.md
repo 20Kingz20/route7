@@ -8,6 +8,9 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8567
+- POSTS WORK AGAIN: clips with a lot going on in them couldn't be read or uploaded. Clips you already posted that got stuck go up again by themselves
+
 ### What's new in 8566
 - MOVING SETS: KOI POND has koi that really swim around you, on the jersey and the cap. If you own it, yours moves now
 - FOOTBALL SKINS: fire, ice, gold, lightning and galaxy, each with its own trail. Everyone sees the skin of whoever has the ball

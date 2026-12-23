@@ -209,3 +209,11 @@ What Claude did:
 
 Checks: the full game check was not run for this build. Parts that were: football skins and catch effects 149 passed, 0 failed on this version; gifts and the coins tab 141 passed, 0 failed, and the moving sets 127 passed, 0 failed, both before the football skins were added. Build: 0 errors. Not tried on a real headset by Claude.
 App: 172,437,416 bytes. Gifts need a new server upload; everything else works with Route7Server_8564.zip.
+
+## Build 8567 (Dec 23, 2026)
+What Claude did:
+- POSTS WORK AGAIN: clips with a lot going on in them couldn't be read or uploaded. Clips you already posted that got stuck go up again by themselves
+- Why it broke: since 8560 one picture inside a busy clip could be over 64 KB, and then the game and every server refused the whole clip
+
+Checks: clips 166 passed, 0 failed; HYPE feed and replay 189 passed, 0 failed; football skins and catch effects 149 passed, 0 failed (on 8566). The full game check was not run. Build: 0 errors. Not tried on a real headset by Claude, and no real post was sent to the live server.
+App: 172,437,512 bytes. The top plays on the TVs stay empty until the server is updated: the live one still holds the old clips, which the game hides.
