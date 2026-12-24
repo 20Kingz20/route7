@@ -8,6 +8,12 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8586
+- SNOW GLOBE: the WINTER PASS goes to level 35 now, and the last prize is a jersey you look into. It snows in there, and little people sled, skate and run around in it. The cap moves too
+- WEATHER VOTES work in the match locker room now, on every server (everybody in the game needs this build)
+- Snow is only in the lounge and in SNOW games. A sunny game has no snow on the tents or the trees
+- XMAS LIGHTS: the glow no longer hangs in the air where you were before
+
 ### What's new in 8584
 - XMAS LIGHTS: get tangled up in real twinkling Christmas lights, over any jersey and most hats. The loose cord swings when you run, spin and jump. You get them with a promo code
 - When you buy something or a code works, there is a little show: a football bursts or your ticket rips, and your new thing jumps out

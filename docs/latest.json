@@ -1,36 +1,38 @@
 {
- "build": "8584",
- "size": 188254638,
- "sha256": "f0f2f9944e8584ef78f72d75c6ab465a1c1826cbbb874c42331a2c5f8288072c",
+ "build": "8586",
+ "size": 189397844,
+ "sha256": "b9927053600226b440897f98ab72f8a0b7fd71896b07f593f7f71ec8b8d1a7f7",
  "parts": [
   {
-   "file": "parts/8584-00.bin",
+   "file": "parts/8586-00.bin",
    "size": 41943040,
-   "sha256": "d7e3ef219ceff742c0bbf13af3c826b3d3afff2727cedd942b215cdc8e6e75f7"
+   "sha256": "46e9719dfed64fc1192a64ecfcd62541997626900738dccea88343ed321e3361"
   },
   {
-   "file": "parts/8584-01.bin",
+   "file": "parts/8586-01.bin",
    "size": 41943040,
-   "sha256": "7ec8b5016d8aa0d3a428f8c6f71513e300f78befa134c1d962db4933ee05b53c"
+   "sha256": "afb1d6186dc9a25564deb8c345434833eb6f201f3106a03475f96bbc8a641722"
   },
   {
-   "file": "parts/8584-02.bin",
+   "file": "parts/8586-02.bin",
    "size": 41943040,
-   "sha256": "aa10970e43a0fce76ed8748f703dd8dfbaeff655379d26a58f54e3706a7c4fe3"
+   "sha256": "7b6997c55fcbf6e7065037da9e0a080657020aaba79526a411782963e9a4a345"
   },
   {
-   "file": "parts/8584-03.bin",
+   "file": "parts/8586-03.bin",
    "size": 41943040,
-   "sha256": "d901783a2d3648042c83644dd491e38c0e2dda00eca78fc9c00d860594de39ab"
+   "sha256": "f7f92ccaf9df60ef0d3427ae342eab811afed25ac84fbef7a9e018c5dcdcf855"
   },
   {
-   "file": "parts/8584-04.bin",
-   "size": 20482478,
-   "sha256": "8a38ea0f4e6d62562a30485e5bd3c1c0cd009d9534ec89ff56b5554572b1c9d7"
+   "file": "parts/8586-04.bin",
+   "size": 21625684,
+   "sha256": "cb9c98f8855cb73481eecd31bbc8166af3e113ff4edeb5283202600b4a1c96ea"
   }
  ],
  "new": [
-  "XMAS LIGHTS: get tangled up in real twinkling Christmas lights, over any jersey and most hats. The loose cord swings when you run, spin and jump. You get them with a promo code",
-  "When you buy something or a code works, there is a little show: a football bursts or your ticket rips, and your new thing jumps out"
+  "SNOW GLOBE: the WINTER PASS goes to level 35 now, and the last prize is a jersey you look into. It snows in there, and little people sled, skate and run around in it. The cap moves too",
+  "WEATHER VOTES work in the match locker room now, on every server (everybody in the game needs this build)",
+  "Snow is only in the lounge and in SNOW games. A sunny game has no snow on the tents or the trees",
+  "XMAS LIGHTS: the glow no longer hangs in the air where you were before"
  ]
 }

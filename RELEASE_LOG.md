@@ -309,3 +309,14 @@ What Claude did:
 
 Checks: the buying and code show with the lights 127 passed, 0 failed; masks, goggles, chains 157; promo codes 161, all 0 failed. The full game check was not run. Build: 0 errors, all 33 shaders in the app. Not tried on a real headset by Claude, and the speed on a Quest with many players in lights was not measured. (8577 to 8583 were never put out.)
 App: 188,254,638 bytes. Works with Route7Server_8576.zip.
+
+
+## Build 8586 (Dec 24, 2026)
+What Claude did:
+- SNOW GLOBE: the WINTER PASS goes to level 35 now, and the last prize is a jersey you look into. It snows in there, and little people sled, skate and run around in it. The cap moves too
+- WEATHER VOTES work in the match locker room now, on every server (everybody in the game needs this build)
+- Snow is only in the lounge and in SNOW games. A sunny game has no snow on the tents or the trees
+- XMAS LIGHTS: the glow no longer hangs in the air where you were before
+
+Checks: winter pass, weather and snow games 177 passed, 0 failed; the three fixes, with three players on a new and on an old server, 129; the moving sets 127, the snow globe set 117, all 0 failed. The full game check was not run. Build: 0 errors, all 33 shaders in the app. Not tried on a real headset by Claude, and the speed on a Quest was not measured. (8585 was never put out.)
+App: 189,397,844 bytes. Works with the servers that are running; Route7Server_8576.zip is still the newest one.
