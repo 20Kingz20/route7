@@ -230,3 +230,11 @@ What Claude did:
 
 Checks: goggles, shades and chains 148 passed, 0 failed; lounge balls 150 passed, 0 failed; football skins in a game 151 passed, 0 failed (before the last shader and model fixes to the goggles). The full game check was not run. Build: 0 errors, all 20 shaders in the app. Not tried on a real headset by Claude.
 App: 173,482,512 bytes. Works with Route7Server_8567.zip; gifting the new goggles, shades and chains needs a newer server.
+
+
+## Build 8569 (Dec 23, 2026)
+What Claude did:
+- HANG ON THE HOOP: the whole hoop leans down with you, further with two hands. Let go and it whips back and shakes into place. Everyone sees it when a player hangs on it
+
+Checks: hoop and foam pit 148 passed, 0 failed. The full game check was not run. Build: 0 errors, all 20 shaders in the app. Not tried on a real headset by Claude, and another player hanging on it was only tested with a made-up player.
+App: 173,514,720 bytes. Works with Route7Server_8567.zip.

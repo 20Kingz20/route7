@@ -8,6 +8,9 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8569
+- HANG ON THE HOOP: the whole hoop leans down with you, further with two hands. Let go and it whips back and shakes into place. Everyone sees it when a player hangs on it
+
 ### What's new in 8568
 - SKI GOGGLES: all black, chrome, fire, ice and green, with a mirror lens
 - NEW SHADES: a black pair that's free for everyone, plus sport, slim and round. They replace the old shades face

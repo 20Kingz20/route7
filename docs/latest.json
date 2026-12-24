@@ -1,40 +1,35 @@
 {
- "build": "8568",
- "size": 173482512,
- "sha256": "9f13518e81a7ac9ea7ae235a5de411bba16717c516094dc315dc70812a8e9070",
+ "build": "8569",
+ "size": 173514720,
+ "sha256": "394b8aa562269aaae5356e0f2234850cf0f6a47e4b09459e32de8c71fbd02496",
  "parts": [
   {
-   "file": "parts/8568-00.bin",
+   "file": "parts/8569-00.bin",
    "size": 41943040,
-   "sha256": "2cad96cc5fa01c06616cc092d17301301d2dbe95fe9c87fc9f29a99e30265e0a"
+   "sha256": "a4388ed34f95d8ca6ea91f7af2cca36aaf686fedf5dfbe9fd39075d8f8fab414"
   },
   {
-   "file": "parts/8568-01.bin",
+   "file": "parts/8569-01.bin",
    "size": 41943040,
-   "sha256": "69dbf94b6ca3b257d39ac1a322c0713839694f327839baf2894602b4b33955dc"
+   "sha256": "3235defb3c0ce0f0644eb5a3c87e155bba2658e51b13753e601ae434591297c8"
   },
   {
-   "file": "parts/8568-02.bin",
+   "file": "parts/8569-02.bin",
    "size": 41943040,
-   "sha256": "fb8fd5c15d970a9ced7e89d5eaecc3d72df829c379eed2130f97c3fa2c412703"
+   "sha256": "7c1be3ed173ee5398c4741b3323fa59fe4e8c48482f092c74c15643f46a75a56"
   },
   {
-   "file": "parts/8568-03.bin",
+   "file": "parts/8569-03.bin",
    "size": 41943040,
-   "sha256": "1e8918adce5502e61ca21010e7d4e79c982cfa23ade5acded598e1a82218cfdb"
+   "sha256": "369f33dc864c6fd5b9e4a6df1fdd984d4723453990e695bdbf87c75eb55597ef"
   },
   {
-   "file": "parts/8568-04.bin",
-   "size": 5710352,
-   "sha256": "d123711d9f1817d489035ecb1f84415b7e501d6616bad167ddfa30f27f7e1890"
+   "file": "parts/8569-04.bin",
+   "size": 5742560,
+   "sha256": "4739f07fe82aa45b9104cdf1ee7da0a096d506463b950a9889700c0248000258"
   }
  ],
  "new": [
-  "SKI GOGGLES: all black, chrome, fire, ice and green, with a mirror lens",
-  "NEW SHADES: a black pair that's free for everyone, plus sport, slim and round. They replace the old shades face",
-  "R7 CHAINS: gold, silver and black",
-  "THE BALL KEEPS ITS SKIN: whoever threw it, it stays their ball skin until the play is over. In the lounge your ball is always your skin, whoever catches it",
-  "LOUNGE BALLS LOOK SMOOTHER: ball skins don't flicker when they spin, and other players' throws spin smoothly",
-  "NEW DEV BALL (developers only)"
+  "HANG ON THE HOOP: the whole hoop leans down with you, further with two hands. Let go and it whips back and shakes into place. Everyone sees it when a player hangs on it"
  ]
 }
