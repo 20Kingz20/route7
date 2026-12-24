@@ -1,40 +1,38 @@
 {
- "build": "8573",
- "size": 186906076,
- "sha256": "46838d79280cd3ae14daa11a3acd943a927a1f65b385e6789c7c6c60bc69b42f",
+ "build": "8574",
+ "size": 187102234,
+ "sha256": "ebaa6b7e7ca31efaf598b633da09e057576c437a76ea6cb0e09410b764d23297",
  "parts": [
   {
-   "file": "parts/8573-00.bin",
+   "file": "parts/8574-00.bin",
    "size": 41943040,
-   "sha256": "2f63a19c151c78ddda30bcb244fb3fd01b0e0a320e3bb9257425d631e5312993"
+   "sha256": "9d44c8a35d9d5b9f367287544478b0c9cd2ee9257765d8b2f8826323296b08b5"
   },
   {
-   "file": "parts/8573-01.bin",
+   "file": "parts/8574-01.bin",
    "size": 41943040,
-   "sha256": "ee0cf84194a3d0fe6caa64017a39e048323a69f176f6d72e534e2321c6d75654"
+   "sha256": "3333d7a2f4ad5b9347cb4d420d72cb94783847a9f8a36ff74f88d93082360387"
   },
   {
-   "file": "parts/8573-02.bin",
+   "file": "parts/8574-02.bin",
    "size": 41943040,
-   "sha256": "c2fdc6c466f1962a2825ea5843c1a792230c43fe71d0f86b136b50b88dded19d"
+   "sha256": "dcb0cc88d54d065ec57820d0fa6187d449455c5d694cc12a5e6f119728649b9e"
   },
   {
-   "file": "parts/8573-03.bin",
+   "file": "parts/8574-03.bin",
    "size": 41943040,
-   "sha256": "e2d99990e2a8b905f030a0d0bf618aa30f375d4646692ea5475dfe2075c66201"
+   "sha256": "81abe992320c2394ecb788fdef8c4c0e80baefa4ebcc27384eaad4ab364840c7"
   },
   {
-   "file": "parts/8573-04.bin",
-   "size": 19133916,
-   "sha256": "61481bf05a523afbe92776f16ccff396a3b1c3a2452a863f41850850d081a185"
+   "file": "parts/8574-04.bin",
+   "size": 19330074,
+   "sha256": "c2cdaae21f2c0f9eba1ed85b1dc2482b00868d178def70c491d5838c63efa281"
   }
  ],
  "new": [
-  "WINTER PASS: 10 days, 30 tiers, free. Open it and a big present bursts open. Ends January 3 and these prizes don't come back",
-  "12 hard winter challenges for extra Winter XP: deliver presents, hit players with snowballs, catch and throw touchdowns. Playing games gives Winter XP too",
-  "SNOW outside: real footprints and hand prints, snowballs you can throw, five snowmen (knock their heads off)",
-  "PRESENTS: grab one from the sled and follow the light",
-  "New sets: SANTA SUIT, CANDY CANE, GINGERBREAD and FROZEN, all moving. Santa hat, beard, elf hat, reindeer, frost goggles and two footballs",
-  "RAIN: a fourth pick in the match locker room (after the next server update)"
+  "LESS LAG in games: the headset has far less to draw in every match, and filming your clips costs it a lot less",
+  "TOUCHDOWNS: a catch in the end zone counts, even when a defender touches you right away (sometimes it put you at the 1). Needs the next server update",
+  "SNOW on the trees, the palms, the tents and the whole city",
+  "You leave hand prints in the snow"
  ]
 }

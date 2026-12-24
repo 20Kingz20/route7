@@ -278,3 +278,14 @@ What Claude did:
 
 Checks: winter pass, snow, rain and page 166 passed, 0 failed; the moving sets 127, masks and goggles 157, caps 120, name tags and play across headsets 149, all 0 failed. The full game check was not run. Build: 0 errors, all 28 shaders in the app. Not tried on a real headset by Claude, and the speed on a Quest was not measured.
 App: 186,906,076 bytes. Voting for RAIN, making codes in the game and clips of the week need Route7Server_8573.zip on the server.
+
+
+## Build 8574 (Dec 24, 2026)
+What Claude did:
+- LESS LAG in games: the headset has far less to draw in every match, and filming your clips costs it a lot less
+- TOUCHDOWNS: a catch in the end zone counts, even when a defender touches you right away (sometimes it put you at the 1). Needs the next server update
+- SNOW on the trees, the palms, the tents and the whole city
+- You leave hand prints in the snow
+
+Checks: winter 166 passed, 0 failed; name tags, touches and play across headsets (with new end zone checks) 152 passed, 0 failed. Measured in the editor: about a third fewer draws in a match, close to half while a clip is filmed. The full game check was not run. Build: 0 errors, all 30 shaders in the app. Not tried on a real headset by Claude, and the speed on a Quest was not measured.
+App: 187,102,234 bytes. The end zone fix online needs Route7Server_8574.zip on the server (the server is the referee).
