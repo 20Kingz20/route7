@@ -1,35 +1,40 @@
 {
- "build": "8567",
- "size": 172437512,
- "sha256": "ee7708b365ec410308cb93ef4d264825702edfdbf1e5ff65902a7230afc5ae73",
+ "build": "8568",
+ "size": 173482512,
+ "sha256": "9f13518e81a7ac9ea7ae235a5de411bba16717c516094dc315dc70812a8e9070",
  "parts": [
   {
-   "file": "parts/8567-00.bin",
+   "file": "parts/8568-00.bin",
    "size": 41943040,
-   "sha256": "f1419070c4c0482813e243186a7bae85988ea34f2a10609d2886440b8ea942fb"
+   "sha256": "2cad96cc5fa01c06616cc092d17301301d2dbe95fe9c87fc9f29a99e30265e0a"
   },
   {
-   "file": "parts/8567-01.bin",
+   "file": "parts/8568-01.bin",
    "size": 41943040,
-   "sha256": "3830d8001f66602df4e657b7b6ff3858ded6070c012a02ed66b207f9e6857d05"
+   "sha256": "69dbf94b6ca3b257d39ac1a322c0713839694f327839baf2894602b4b33955dc"
   },
   {
-   "file": "parts/8567-02.bin",
+   "file": "parts/8568-02.bin",
    "size": 41943040,
-   "sha256": "a2ffdc87695ce24311a891633d4c8dba2c4e935c1e7223b26c6ad6ac14b57139"
+   "sha256": "fb8fd5c15d970a9ced7e89d5eaecc3d72df829c379eed2130f97c3fa2c412703"
   },
   {
-   "file": "parts/8567-03.bin",
+   "file": "parts/8568-03.bin",
    "size": 41943040,
-   "sha256": "e27199e656912df9d9f035d6563e625849f955d996082a92595a748d1cfa59c1"
+   "sha256": "1e8918adce5502e61ca21010e7d4e79c982cfa23ade5acded598e1a82218cfdb"
   },
   {
-   "file": "parts/8567-04.bin",
-   "size": 4665352,
-   "sha256": "52666ba536d5fe6a4afedf8545c91cd5f580f475f1f93b46db217f66eaacba4f"
+   "file": "parts/8568-04.bin",
+   "size": 5710352,
+   "sha256": "d123711d9f1817d489035ecb1f84415b7e501d6616bad167ddfa30f27f7e1890"
   }
  ],
  "new": [
-  "POSTS WORK AGAIN: clips with a lot going on in them couldn't be read or uploaded. Clips you already posted that got stuck go up again by themselves"
+  "SKI GOGGLES: all black, chrome, fire, ice and green, with a mirror lens",
+  "NEW SHADES: a black pair that's free for everyone, plus sport, slim and round. They replace the old shades face",
+  "R7 CHAINS: gold, silver and black",
+  "THE BALL KEEPS ITS SKIN: whoever threw it, it stays their ball skin until the play is over. In the lounge your ball is always your skin, whoever catches it",
+  "LOUNGE BALLS LOOK SMOOTHER: ball skins don't flicker when they spin, and other players' throws spin smoothly",
+  "NEW DEV BALL (developers only)"
  ]
 }

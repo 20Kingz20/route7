@@ -217,3 +217,16 @@ What Claude did:
 
 Checks: clips 166 passed, 0 failed; HYPE feed and replay 189 passed, 0 failed; football skins and catch effects 149 passed, 0 failed (on 8566). The full game check was not run. Build: 0 errors. Not tried on a real headset by Claude, and no real post was sent to the live server.
 App: 172,437,512 bytes. The top plays on the TVs stay empty until the server is updated: the live one still holds the old clips, which the game hides.
+
+
+## Build 8568 (Dec 23, 2026)
+What Claude did:
+- SKI GOGGLES: all black, chrome, fire, ice and green, with a mirror lens
+- NEW SHADES: a black pair that's free for everyone, plus sport, slim and round. They replace the old shades face
+- R7 CHAINS: gold, silver and black
+- THE BALL KEEPS ITS SKIN: whoever threw it, it stays their ball skin until the play is over. In the lounge your ball is always your skin, whoever catches it
+- LOUNGE BALLS LOOK SMOOTHER: ball skins don't flicker when they spin, and other players' throws spin smoothly
+- NEW DEV BALL (developers only)
+
+Checks: goggles, shades and chains 148 passed, 0 failed; lounge balls 150 passed, 0 failed; football skins in a game 151 passed, 0 failed (before the last shader and model fixes to the goggles). The full game check was not run. Build: 0 errors, all 20 shaders in the app. Not tried on a real headset by Claude.
+App: 173,482,512 bytes. Works with Route7Server_8567.zip; gifting the new goggles, shades and chains needs a newer server.

@@ -8,6 +8,14 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8568
+- SKI GOGGLES: all black, chrome, fire, ice and green, with a mirror lens
+- NEW SHADES: a black pair that's free for everyone, plus sport, slim and round. They replace the old shades face
+- R7 CHAINS: gold, silver and black
+- THE BALL KEEPS ITS SKIN: whoever threw it, it stays their ball skin until the play is over. In the lounge your ball is always your skin, whoever catches it
+- LOUNGE BALLS LOOK SMOOTHER: ball skins don't flicker when they spin, and other players' throws spin smoothly
+- NEW DEV BALL (developers only)
+
 ### What's new in 8567
 - POSTS WORK AGAIN: clips with a lot going on in them couldn't be read or uploaded. Clips you already posted that got stuck go up again by themselves
 
