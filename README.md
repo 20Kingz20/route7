@@ -8,6 +8,10 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8590
+- FLOW: six new full sets with colors that run while you wear them: AFTERGLOW, GRAPE ACID, SUNSET SILK, PEARL, OIL SLICK and EVERY COLOR. Jersey, cap, gloves and towel all move. They're at the top of the shop's sets
+- The SNOW GLOBE gloves move in the shop and locker pictures too
+
 ### What's new in 8587
 - SNOW GLOBE gloves and towel move now too: there is a real little snow globe on the back of each hand, and people sled down your towel
 - Shake your hand and it snows harder in the globe

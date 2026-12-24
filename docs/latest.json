@@ -1,36 +1,36 @@
 {
- "build": "8587",
- "size": 189621188,
- "sha256": "996581e8d0b4f41219ba1c7b77be1bfbb1108f50912f1e64bd294a8bf55eedaa",
+ "build": "8590",
+ "size": 196137864,
+ "sha256": "da0b9e325865208ac12561ae512d1c7573e1a5a21b267a8a7e90fa4facb5d86e",
  "parts": [
   {
-   "file": "parts/8587-00.bin",
+   "file": "parts/8590-00.bin",
    "size": 41943040,
-   "sha256": "4b6526164abeca2a834f72628c75eacc6b8e436305864dbfac584509dbbe6341"
+   "sha256": "0dc9824ac906076c174cbe6f64d48a05dc8694074a0d2dc83b74c9e66a3714fc"
   },
   {
-   "file": "parts/8587-01.bin",
+   "file": "parts/8590-01.bin",
    "size": 41943040,
-   "sha256": "d04698370c45162207adaa05b724397da10800495c9d53e565b64e1ed30e0e3b"
+   "sha256": "588d6d48cc83b579092674ca3a55bfb7409b260000f25b7f60800aebce12b9ce"
   },
   {
-   "file": "parts/8587-02.bin",
+   "file": "parts/8590-02.bin",
    "size": 41943040,
-   "sha256": "da56ab6b0ea746a6678eef1d90ae000077cb4c9f6483090e771b35815f6c84a3"
+   "sha256": "3385418cb3607469e90490ab880c2915174de637b460e54113accfacdca8a9b9"
   },
   {
-   "file": "parts/8587-03.bin",
+   "file": "parts/8590-03.bin",
    "size": 41943040,
-   "sha256": "99d8c2a130404d39849ddd8424e67bdfd4aabb162ccab39359f90602331e06c1"
+   "sha256": "af324da14ec2be35c4f677167d246566c2925927cec8c4d98865e6c111b76e47"
   },
   {
-   "file": "parts/8587-04.bin",
-   "size": 21849028,
-   "sha256": "71b6346f84d879166f0f3e7ba8ba962fe2dabec4b909391e476bb0b4c63c5fe0"
+   "file": "parts/8590-04.bin",
+   "size": 28365704,
+   "sha256": "c7d88496920adc54e39902f4ca3320b2b305f3237d9ee9f453084f5585b9fa3e"
   }
  ],
  "new": [
-  "SNOW GLOBE gloves and towel move now too: there is a real little snow globe on the back of each hand, and people sled down your towel",
-  "Shake your hand and it snows harder in the globe"
+  "FLOW: six new full sets with colors that run while you wear them: AFTERGLOW, GRAPE ACID, SUNSET SILK, PEARL, OIL SLICK and EVERY COLOR. Jersey, cap, gloves and towel all move. They're at the top of the shop's sets",
+  "The SNOW GLOBE gloves move in the shop and locker pictures too"
  ]
 }

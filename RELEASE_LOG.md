@@ -329,3 +329,12 @@ What Claude did:
 
 Checks: the snow globe set with the gloves and towel 122 passed, 0 failed; the gloves and hands check 124, 0 failed. The full game check was not run. Build: 0 errors, all 34 shaders in the app. Not tried on a real headset by Claude, and the speed on a Quest was not measured. From more than about 5 m away the gloves show a still picture.
 App: 189,621,188 bytes. Works with the servers that are running; Route7Server_8576.zip is still the newest one.
+
+
+## Build 8590 (Dec 24, 2026)
+What Claude did:
+- FLOW: six new full sets with colors that run while you wear them: AFTERGLOW, GRAPE ACID, SUNSET SILK, PEARL, OIL SLICK and EVERY COLOR. Jersey, cap, gloves and towel all move. They're at the top of the shop's sets
+- The SNOW GLOBE gloves move in the shop and locker pictures too
+
+Checks: the FLOW sets, in the shop, on a stand and on a player 121 passed, 0 failed; the snow globe set 120, promo codes 161, all 0 failed. The full game check was not run. Build: 0 errors, all 34 shaders in the app. Not tried on a real headset by Claude, and the speed on a Quest was not measured. From more than about 5 m away the gloves show a still picture. (8588 and 8589 were never put out.)
+App: 196,137,864 bytes. Players on an older build can't see the new sets. Works with the servers that are running; Route7Server_8576.zip is still the newest one.
