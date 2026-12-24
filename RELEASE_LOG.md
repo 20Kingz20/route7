@@ -300,3 +300,12 @@ What Claude did:
 
 Checks: winter, weather and snow games 177 passed, 0 failed; name tags and play across headsets 152 passed, 0 failed. The full game check was not run. Build: 0 errors, all 30 shaders in the app. Not tried on a real headset by Claude, and the speed on a Quest was not measured (a snow game draws more than a normal one). (8575 was built and never put out.)
 App: 187,123,498 bytes. Weather votes online need Route7Server_8576.zip on the server.
+
+
+## Build 8584 (Dec 24, 2026)
+What Claude did:
+- XMAS LIGHTS: get tangled up in real twinkling Christmas lights, over any jersey and most hats. The loose cord swings when you run, spin and jump. You get them with a promo code
+- When you buy something or a code works, there is a little show: a football bursts or your ticket rips, and your new thing jumps out
+
+Checks: the buying and code show with the lights 127 passed, 0 failed; masks, goggles, chains 157; promo codes 161, all 0 failed. The full game check was not run. Build: 0 errors, all 33 shaders in the app. Not tried on a real headset by Claude, and the speed on a Quest with many players in lights was not measured. (8577 to 8583 were never put out.)
+App: 188,254,638 bytes. Works with Route7Server_8576.zip.

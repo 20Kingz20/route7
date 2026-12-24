@@ -1,38 +1,36 @@
 {
- "build": "8576",
- "size": 187123498,
- "sha256": "028aa13afdc7e3c60c0bbbab3b9e38900f6a8d2c170cd3cbb28495b71a35deb6",
+ "build": "8584",
+ "size": 188254638,
+ "sha256": "f0f2f9944e8584ef78f72d75c6ab465a1c1826cbbb874c42331a2c5f8288072c",
  "parts": [
   {
-   "file": "parts/8576-00.bin",
+   "file": "parts/8584-00.bin",
    "size": 41943040,
-   "sha256": "e3bc16bc5c306de121c309c01da7b411507ce0152ae4f95cc9a01111e6d90006"
+   "sha256": "d7e3ef219ceff742c0bbf13af3c826b3d3afff2727cedd942b215cdc8e6e75f7"
   },
   {
-   "file": "parts/8576-01.bin",
+   "file": "parts/8584-01.bin",
    "size": 41943040,
-   "sha256": "dad256610aaf5abe20374dfa915e9ee357fbff9d28fdab8914872a1ee292f393"
+   "sha256": "7ec8b5016d8aa0d3a428f8c6f71513e300f78befa134c1d962db4933ee05b53c"
   },
   {
-   "file": "parts/8576-02.bin",
+   "file": "parts/8584-02.bin",
    "size": 41943040,
-   "sha256": "1b8db5e1b8ece1f96b00a53c69f919d4242d067b19b7d1171e2bc05294ead6f0"
+   "sha256": "aa10970e43a0fce76ed8748f703dd8dfbaeff655379d26a58f54e3706a7c4fe3"
   },
   {
-   "file": "parts/8576-03.bin",
+   "file": "parts/8584-03.bin",
    "size": 41943040,
-   "sha256": "173201a094372d976457d54bb8bc37f2acde0a22ca2bca479529a52669a7cd60"
+   "sha256": "d901783a2d3648042c83644dd491e38c0e2dda00eca78fc9c00d860594de39ab"
   },
   {
-   "file": "parts/8576-04.bin",
-   "size": 19351338,
-   "sha256": "f0cdb1192c5ed5c911eb4adc70a0db71ec1dfe43df645ad4c20c0e85b13a2b55"
+   "file": "parts/8584-04.bin",
+   "size": 20482478,
+   "sha256": "8a38ea0f4e6d62562a30485e5bd3c1c0cd009d9534ec89ff56b5554572b1c9d7"
   }
  ],
  "new": [
-  "PICK YOUR WEATHER in the match locker room: SUNNY, CLOUDY, RAINY or SNOW, and pick DAY, EVENING or NIGHT next to it. Mix them however you want (after the next server update online)",
-  "SNOW GAMES: the whole field is under snow, with the lines dug out",
-  "The WINTER PASS is longer: 15 days, it ends January 8",
-  "Faces are easier to see at night"
+  "XMAS LIGHTS: get tangled up in real twinkling Christmas lights, over any jersey and most hats. The loose cord swings when you run, spin and jump. You get them with a promo code",
+  "When you buy something or a code works, there is a little show: a football bursts or your ticket rips, and your new thing jumps out"
  ]
 }

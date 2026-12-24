@@ -8,6 +8,10 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8584
+- XMAS LIGHTS: get tangled up in real twinkling Christmas lights, over any jersey and most hats. The loose cord swings when you run, spin and jump. You get them with a promo code
+- When you buy something or a code works, there is a little show: a football bursts or your ticket rips, and your new thing jumps out
+
 ### What's new in 8576
 - PICK YOUR WEATHER in the match locker room: SUNNY, CLOUDY, RAINY or SNOW, and pick DAY, EVENING or NIGHT next to it. Mix them however you want (after the next server update online)
 - SNOW GAMES: the whole field is under snow, with the lines dug out
