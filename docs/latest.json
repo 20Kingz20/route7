@@ -1,38 +1,36 @@
 {
- "build": "8586",
- "size": 189397844,
- "sha256": "b9927053600226b440897f98ab72f8a0b7fd71896b07f593f7f71ec8b8d1a7f7",
+ "build": "8587",
+ "size": 189621188,
+ "sha256": "996581e8d0b4f41219ba1c7b77be1bfbb1108f50912f1e64bd294a8bf55eedaa",
  "parts": [
   {
-   "file": "parts/8586-00.bin",
+   "file": "parts/8587-00.bin",
    "size": 41943040,
-   "sha256": "46e9719dfed64fc1192a64ecfcd62541997626900738dccea88343ed321e3361"
+   "sha256": "4b6526164abeca2a834f72628c75eacc6b8e436305864dbfac584509dbbe6341"
   },
   {
-   "file": "parts/8586-01.bin",
+   "file": "parts/8587-01.bin",
    "size": 41943040,
-   "sha256": "afb1d6186dc9a25564deb8c345434833eb6f201f3106a03475f96bbc8a641722"
+   "sha256": "d04698370c45162207adaa05b724397da10800495c9d53e565b64e1ed30e0e3b"
   },
   {
-   "file": "parts/8586-02.bin",
+   "file": "parts/8587-02.bin",
    "size": 41943040,
-   "sha256": "7b6997c55fcbf6e7065037da9e0a080657020aaba79526a411782963e9a4a345"
+   "sha256": "da56ab6b0ea746a6678eef1d90ae000077cb4c9f6483090e771b35815f6c84a3"
   },
   {
-   "file": "parts/8586-03.bin",
+   "file": "parts/8587-03.bin",
    "size": 41943040,
-   "sha256": "f7f92ccaf9df60ef0d3427ae342eab811afed25ac84fbef7a9e018c5dcdcf855"
+   "sha256": "99d8c2a130404d39849ddd8424e67bdfd4aabb162ccab39359f90602331e06c1"
   },
   {
-   "file": "parts/8586-04.bin",
-   "size": 21625684,
-   "sha256": "cb9c98f8855cb73481eecd31bbc8166af3e113ff4edeb5283202600b4a1c96ea"
+   "file": "parts/8587-04.bin",
+   "size": 21849028,
+   "sha256": "71b6346f84d879166f0f3e7ba8ba962fe2dabec4b909391e476bb0b4c63c5fe0"
   }
  ],
  "new": [
-  "SNOW GLOBE: the WINTER PASS goes to level 35 now, and the last prize is a jersey you look into. It snows in there, and little people sled, skate and run around in it. The cap moves too",
-  "WEATHER VOTES work in the match locker room now, on every server (everybody in the game needs this build)",
-  "Snow is only in the lounge and in SNOW games. A sunny game has no snow on the tents or the trees",
-  "XMAS LIGHTS: the glow no longer hangs in the air where you were before"
+  "SNOW GLOBE gloves and towel move now too: there is a real little snow globe on the back of each hand, and people sled down your towel",
+  "Shake your hand and it snows harder in the globe"
  ]
 }

@@ -320,3 +320,12 @@ What Claude did:
 
 Checks: winter pass, weather and snow games 177 passed, 0 failed; the three fixes, with three players on a new and on an old server, 129; the moving sets 127, the snow globe set 117, all 0 failed. The full game check was not run. Build: 0 errors, all 33 shaders in the app. Not tried on a real headset by Claude, and the speed on a Quest was not measured. (8585 was never put out.)
 App: 189,397,844 bytes. Works with the servers that are running; Route7Server_8576.zip is still the newest one.
+
+
+## Build 8587 (Dec 24, 2026)
+What Claude did:
+- SNOW GLOBE gloves and towel move now too: there is a real little snow globe on the back of each hand, and people sled down your towel
+- Shake your hand and it snows harder in the globe
+
+Checks: the snow globe set with the gloves and towel 122 passed, 0 failed; the gloves and hands check 124, 0 failed. The full game check was not run. Build: 0 errors, all 34 shaders in the app. Not tried on a real headset by Claude, and the speed on a Quest was not measured. From more than about 5 m away the gloves show a still picture.
+App: 189,621,188 bytes. Works with the servers that are running; Route7Server_8576.zip is still the newest one.

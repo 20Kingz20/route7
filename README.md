@@ -8,6 +8,10 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8587
+- SNOW GLOBE gloves and towel move now too: there is a real little snow globe on the back of each hand, and people sled down your towel
+- Shake your hand and it snows harder in the globe
+
 ### What's new in 8586
 - SNOW GLOBE: the WINTER PASS goes to level 35 now, and the last prize is a jersey you look into. It snows in there, and little people sled, skate and run around in it. The cap moves too
 - WEATHER VOTES work in the match locker room now, on every server (everybody in the game needs this build)
