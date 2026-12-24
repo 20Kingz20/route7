@@ -247,3 +247,12 @@ What Claude did:
 
 Checks: promo codes 133 passed, 0 failed; HYPE feed 189 passed, 0 failed. The full game check was not run. Build: 0 errors, all 20 shaders in the app. Not tried on a real headset by Claude.
 App: 173,542,776 bytes. Clips of the week stay empty until the server is updated: Route7Server_8570.zip.
+
+
+## Build 8571 (Dec 23, 2026)
+What Claude did:
+- THE SHIESTY: black, white and camo. SHOP, EXTRAS, MASKS. Wear it with goggles, shades and hats
+- Goggles, shades and chains are lit better
+
+Checks: masks, goggles, shades and chains 157 passed, 0 failed. The full game check was not run. Build: 0 errors, all 20 shaders in the app. Not tried on a real headset by Claude.
+App: 173,510,144 bytes. Works with Route7Server_8570.zip; gifting a mask needs a newer server.

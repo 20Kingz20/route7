@@ -8,6 +8,10 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8571
+- THE SHIESTY: black, white and camo. SHOP, EXTRAS, MASKS. Wear it with goggles, shades and hats
+- Goggles, shades and chains are lit better
+
 ### What's new in 8570
 - PROMO CODES: SHOP, GET COINS, REDEEM CODE. Type a code and get coins or an item. Each code works once
 - POSTS: the game connects again by itself after your headset sleeps or the Wi-Fi drops, and tells you when your video is still being made
