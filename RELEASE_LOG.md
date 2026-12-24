@@ -256,3 +256,12 @@ What Claude did:
 
 Checks: masks, goggles, shades and chains 157 passed, 0 failed. The full game check was not run. Build: 0 errors, all 20 shaders in the app. Not tried on a real headset by Claude.
 App: 173,510,144 bytes. Works with Route7Server_8570.zip; gifting a mask needs a newer server.
+
+
+## Build 8572 (Dec 23, 2026)
+What Claude did:
+- TESTER SET: black with caution tape that wraps itself round you. Jersey, cap, gloves and towel, for our testers only, with their code (SHOP, GET COINS, REDEEM CODE)
+- ADMIN: make promo codes in the game (after the next server update)
+
+Checks: promo codes and the admin page 161 passed, 0 failed; the moving sets 127 passed, 0 failed (before a small change to who can have TESTER). The full game check was not run. Build: 0 errors, all 20 shaders in the app. Not tried on a real headset by Claude.
+App: 173,986,776 bytes. Codes made in the game need Route7Server_8572.zip on the server.

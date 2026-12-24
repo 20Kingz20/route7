@@ -12,6 +12,12 @@
    "coins": 1000,
    "item": "",
    "until": ""
+  },
+  {
+   "h": "51a1f6664017ef473ced14f777e6daa9",
+   "coins": 0,
+   "item": "Set:TESTER",
+   "until": ""
   }
  ]
 }

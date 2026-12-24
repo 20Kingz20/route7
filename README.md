@@ -8,6 +8,10 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8572
+- TESTER SET: black with caution tape that wraps itself round you. Jersey, cap, gloves and towel, for our testers only, with their code (SHOP, GET COINS, REDEEM CODE)
+- ADMIN: make promo codes in the game (after the next server update)
+
 ### What's new in 8571
 - THE SHIESTY: black, white and camo. SHOP, EXTRAS, MASKS. Wear it with goggles, shades and hats
 - Goggles, shades and chains are lit better

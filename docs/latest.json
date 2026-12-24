@@ -1,36 +1,36 @@
 {
- "build": "8571",
- "size": 173510144,
- "sha256": "896d4859b17b025d5f015e824a7fa6f75e1c5e9924872d62637f9adf171108d0",
+ "build": "8572",
+ "size": 173986776,
+ "sha256": "f1281d3a630f64191a9bb45d86bb471555f6db12ceb75cc7bf4c097580f30eca",
  "parts": [
   {
-   "file": "parts/8571-00.bin",
+   "file": "parts/8572-00.bin",
    "size": 41943040,
-   "sha256": "90b3cb20dcffe39c3135144f4ee9f3d431aab3ac9dc58489f315abb0d23d9894"
+   "sha256": "56bb1170174ee1a8ff7b3c42332f2d1e23784c57d4e48c2deb366268ef0dfbc8"
   },
   {
-   "file": "parts/8571-01.bin",
+   "file": "parts/8572-01.bin",
    "size": 41943040,
-   "sha256": "7c8f6372cf65a51ab3df4155b9857f272160c909ddca8be0febddaccc62411f7"
+   "sha256": "2c861d2708dfafed61b414411caeefc7ee3d83f60ba5fd12f6aff1f70c9be643"
   },
   {
-   "file": "parts/8571-02.bin",
+   "file": "parts/8572-02.bin",
    "size": 41943040,
-   "sha256": "98902826b9df1efc4a6283beb6c3b21aa40f66530f15459bd099933225bed51a"
+   "sha256": "5cb2bacac93dde224ff3ceeeb0c146409e1c901f0e0be28f072e3aaaed6dc2d6"
   },
   {
-   "file": "parts/8571-03.bin",
+   "file": "parts/8572-03.bin",
    "size": 41943040,
-   "sha256": "68a55836ff46a8e18a219cd054053b3ab371db69d27c9506a31a782269c8e230"
+   "sha256": "d67bd607e0d03d7b1b6cff3eb392a4306aa265ad627cc67ccc0440d8c701a3e6"
   },
   {
-   "file": "parts/8571-04.bin",
-   "size": 5737984,
-   "sha256": "5f06a8c5052585a8ce16f03f9961d8b4a2f2aff496c0b25ae69d6b382b4726aa"
+   "file": "parts/8572-04.bin",
+   "size": 6214616,
+   "sha256": "814a20a3e7aa27bad5deaa56faabdef274ddb42a10046e60b46cb9b6520c7452"
   }
  ],
  "new": [
-  "THE SHIESTY: black, white and camo. SHOP, EXTRAS, MASKS. Wear it with goggles, shades and hats",
-  "Goggles, shades and chains are lit better"
+  "TESTER SET: black with caution tape that wraps itself round you. Jersey, cap, gloves and towel, for our testers only, with their code (SHOP, GET COINS, REDEEM CODE)",
+  "ADMIN: make promo codes in the game (after the next server update)"
  ]
 }
