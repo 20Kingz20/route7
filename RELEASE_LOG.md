@@ -289,3 +289,14 @@ What Claude did:
 
 Checks: winter 166 passed, 0 failed; name tags, touches and play across headsets (with new end zone checks) 152 passed, 0 failed. Measured in the editor: about a third fewer draws in a match, close to half while a clip is filmed. The full game check was not run. Build: 0 errors, all 30 shaders in the app. Not tried on a real headset by Claude, and the speed on a Quest was not measured.
 App: 187,102,234 bytes. The end zone fix online needs Route7Server_8574.zip on the server (the server is the referee).
+
+
+## Build 8576 (Dec 24, 2026)
+What Claude did:
+- PICK YOUR WEATHER in the match locker room: SUNNY, CLOUDY, RAINY or SNOW, and pick DAY, EVENING or NIGHT next to it. Mix them however you want (after the next server update online)
+- SNOW GAMES: the whole field is under snow, with the lines dug out
+- The WINTER PASS is longer: 15 days, it ends January 8
+- Faces are easier to see at night
+
+Checks: winter, weather and snow games 177 passed, 0 failed; name tags and play across headsets 152 passed, 0 failed. The full game check was not run. Build: 0 errors, all 30 shaders in the app. Not tried on a real headset by Claude, and the speed on a Quest was not measured (a snow game draws more than a normal one). (8575 was built and never put out.)
+App: 187,123,498 bytes. Weather votes online need Route7Server_8576.zip on the server.

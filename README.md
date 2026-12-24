@@ -8,6 +8,12 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8576
+- PICK YOUR WEATHER in the match locker room: SUNNY, CLOUDY, RAINY or SNOW, and pick DAY, EVENING or NIGHT next to it. Mix them however you want (after the next server update online)
+- SNOW GAMES: the whole field is under snow, with the lines dug out
+- The WINTER PASS is longer: 15 days, it ends January 8
+- Faces are easier to see at night
+
 ### What's new in 8574
 - LESS LAG in games: the headset has far less to draw in every match, and filming your clips costs it a lot less
 - TOUCHDOWNS: a catch in the end zone counts, even when a defender touches you right away (sometimes it put you at the 1). Needs the next server update
@@ -15,7 +21,7 @@ This is always the newest build: each update replaces it.
 - You leave hand prints in the snow
 
 ### What's new in 8573
-- WINTER PASS: 10 days, 30 tiers, free. Open it and a big present bursts open. Ends January 3 and these prizes don't come back
+- WINTER PASS: 15 days, 30 tiers, free. Open it and a big present bursts open. Ends January 8 and these prizes don't come back
 - 12 hard winter challenges for extra Winter XP: deliver presents, hit players with snowballs, catch and throw touchdowns. Playing games gives Winter XP too
 - SNOW outside: real footprints and hand prints, snowballs you can throw, five snowmen (knock their heads off)
 - PRESENTS: grab one from the sled and follow the light

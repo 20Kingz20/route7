@@ -1,38 +1,38 @@
 {
- "build": "8574",
- "size": 187102234,
- "sha256": "ebaa6b7e7ca31efaf598b633da09e057576c437a76ea6cb0e09410b764d23297",
+ "build": "8576",
+ "size": 187123498,
+ "sha256": "028aa13afdc7e3c60c0bbbab3b9e38900f6a8d2c170cd3cbb28495b71a35deb6",
  "parts": [
   {
-   "file": "parts/8574-00.bin",
+   "file": "parts/8576-00.bin",
    "size": 41943040,
-   "sha256": "9d44c8a35d9d5b9f367287544478b0c9cd2ee9257765d8b2f8826323296b08b5"
+   "sha256": "e3bc16bc5c306de121c309c01da7b411507ce0152ae4f95cc9a01111e6d90006"
   },
   {
-   "file": "parts/8574-01.bin",
+   "file": "parts/8576-01.bin",
    "size": 41943040,
-   "sha256": "3333d7a2f4ad5b9347cb4d420d72cb94783847a9f8a36ff74f88d93082360387"
+   "sha256": "dad256610aaf5abe20374dfa915e9ee357fbff9d28fdab8914872a1ee292f393"
   },
   {
-   "file": "parts/8574-02.bin",
+   "file": "parts/8576-02.bin",
    "size": 41943040,
-   "sha256": "dcb0cc88d54d065ec57820d0fa6187d449455c5d694cc12a5e6f119728649b9e"
+   "sha256": "1b8db5e1b8ece1f96b00a53c69f919d4242d067b19b7d1171e2bc05294ead6f0"
   },
   {
-   "file": "parts/8574-03.bin",
+   "file": "parts/8576-03.bin",
    "size": 41943040,
-   "sha256": "81abe992320c2394ecb788fdef8c4c0e80baefa4ebcc27384eaad4ab364840c7"
+   "sha256": "173201a094372d976457d54bb8bc37f2acde0a22ca2bca479529a52669a7cd60"
   },
   {
-   "file": "parts/8574-04.bin",
-   "size": 19330074,
-   "sha256": "c2cdaae21f2c0f9eba1ed85b1dc2482b00868d178def70c491d5838c63efa281"
+   "file": "parts/8576-04.bin",
+   "size": 19351338,
+   "sha256": "f0cdb1192c5ed5c911eb4adc70a0db71ec1dfe43df645ad4c20c0e85b13a2b55"
   }
  ],
  "new": [
-  "LESS LAG in games: the headset has far less to draw in every match, and filming your clips costs it a lot less",
-  "TOUCHDOWNS: a catch in the end zone counts, even when a defender touches you right away (sometimes it put you at the 1). Needs the next server update",
-  "SNOW on the trees, the palms, the tents and the whole city",
-  "You leave hand prints in the snow"
+  "PICK YOUR WEATHER in the match locker room: SUNNY, CLOUDY, RAINY or SNOW, and pick DAY, EVENING or NIGHT next to it. Mix them however you want (after the next server update online)",
+  "SNOW GAMES: the whole field is under snow, with the lines dug out",
+  "The WINTER PASS is longer: 15 days, it ends January 8",
+  "Faces are easier to see at night"
  ]
 }
