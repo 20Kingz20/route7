@@ -1,36 +1,40 @@
 {
- "build": "8572",
- "size": 173986776,
- "sha256": "f1281d3a630f64191a9bb45d86bb471555f6db12ceb75cc7bf4c097580f30eca",
+ "build": "8573",
+ "size": 186906076,
+ "sha256": "46838d79280cd3ae14daa11a3acd943a927a1f65b385e6789c7c6c60bc69b42f",
  "parts": [
   {
-   "file": "parts/8572-00.bin",
+   "file": "parts/8573-00.bin",
    "size": 41943040,
-   "sha256": "56bb1170174ee1a8ff7b3c42332f2d1e23784c57d4e48c2deb366268ef0dfbc8"
+   "sha256": "2f63a19c151c78ddda30bcb244fb3fd01b0e0a320e3bb9257425d631e5312993"
   },
   {
-   "file": "parts/8572-01.bin",
+   "file": "parts/8573-01.bin",
    "size": 41943040,
-   "sha256": "2c861d2708dfafed61b414411caeefc7ee3d83f60ba5fd12f6aff1f70c9be643"
+   "sha256": "ee0cf84194a3d0fe6caa64017a39e048323a69f176f6d72e534e2321c6d75654"
   },
   {
-   "file": "parts/8572-02.bin",
+   "file": "parts/8573-02.bin",
    "size": 41943040,
-   "sha256": "5cb2bacac93dde224ff3ceeeb0c146409e1c901f0e0be28f072e3aaaed6dc2d6"
+   "sha256": "c2fdc6c466f1962a2825ea5843c1a792230c43fe71d0f86b136b50b88dded19d"
   },
   {
-   "file": "parts/8572-03.bin",
+   "file": "parts/8573-03.bin",
    "size": 41943040,
-   "sha256": "d67bd607e0d03d7b1b6cff3eb392a4306aa265ad627cc67ccc0440d8c701a3e6"
+   "sha256": "e2d99990e2a8b905f030a0d0bf618aa30f375d4646692ea5475dfe2075c66201"
   },
   {
-   "file": "parts/8572-04.bin",
-   "size": 6214616,
-   "sha256": "814a20a3e7aa27bad5deaa56faabdef274ddb42a10046e60b46cb9b6520c7452"
+   "file": "parts/8573-04.bin",
+   "size": 19133916,
+   "sha256": "61481bf05a523afbe92776f16ccff396a3b1c3a2452a863f41850850d081a185"
   }
  ],
  "new": [
-  "TESTER SET: black with caution tape that wraps itself round you. Jersey, cap, gloves and towel, for our testers only, with their code (SHOP, GET COINS, REDEEM CODE)",
-  "ADMIN: make promo codes in the game (after the next server update)"
+  "WINTER PASS: 10 days, 30 tiers, free. Open it and a big present bursts open. Ends January 3 and these prizes don't come back",
+  "12 hard winter challenges for extra Winter XP: deliver presents, hit players with snowballs, catch and throw touchdowns. Playing games gives Winter XP too",
+  "SNOW outside: real footprints and hand prints, snowballs you can throw, five snowmen (knock their heads off)",
+  "PRESENTS: grab one from the sled and follow the light",
+  "New sets: SANTA SUIT, CANDY CANE, GINGERBREAD and FROZEN, all moving. Santa hat, beard, elf hat, reindeer, frost goggles and two footballs",
+  "RAIN: a fourth pick in the match locker room (after the next server update)"
  ]
 }

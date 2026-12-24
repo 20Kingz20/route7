@@ -265,3 +265,16 @@ What Claude did:
 
 Checks: promo codes and the admin page 161 passed, 0 failed; the moving sets 127 passed, 0 failed (before a small change to who can have TESTER). The full game check was not run. Build: 0 errors, all 20 shaders in the app. Not tried on a real headset by Claude.
 App: 173,986,776 bytes. Codes made in the game need Route7Server_8572.zip on the server.
+
+
+## Build 8573 (Dec 24, 2026)
+What Claude did:
+- WINTER PASS: 10 days, 30 tiers, free. Open it and a big present bursts open. Ends January 3 and these prizes don't come back
+- 12 hard winter challenges for extra Winter XP: deliver presents, hit players with snowballs, catch and throw touchdowns. Playing games gives Winter XP too
+- SNOW outside: real footprints and hand prints, snowballs you can throw, five snowmen (knock their heads off)
+- PRESENTS: grab one from the sled and follow the light
+- New sets: SANTA SUIT, CANDY CANE, GINGERBREAD and FROZEN, all moving. Santa hat, beard, elf hat, reindeer, frost goggles and two footballs
+- RAIN: a fourth pick in the match locker room (after the next server update)
+
+Checks: winter pass, snow, rain and page 166 passed, 0 failed; the moving sets 127, masks and goggles 157, caps 120, name tags and play across headsets 149, all 0 failed. The full game check was not run. Build: 0 errors, all 28 shaders in the app. Not tried on a real headset by Claude, and the speed on a Quest was not measured.
+App: 186,906,076 bytes. Voting for RAIN, making codes in the game and clips of the week need Route7Server_8573.zip on the server.

@@ -8,6 +8,14 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8573
+- WINTER PASS: 10 days, 30 tiers, free. Open it and a big present bursts open. Ends January 3 and these prizes don't come back
+- 12 hard winter challenges for extra Winter XP: deliver presents, hit players with snowballs, catch and throw touchdowns. Playing games gives Winter XP too
+- SNOW outside: real footprints and hand prints, snowballs you can throw, five snowmen (knock their heads off)
+- PRESENTS: grab one from the sled and follow the light
+- New sets: SANTA SUIT, CANDY CANE, GINGERBREAD and FROZEN, all moving. Santa hat, beard, elf hat, reindeer, frost goggles and two footballs
+- RAIN: a fourth pick in the match locker room (after the next server update)
+
 ### What's new in 8572
 - TESTER SET: black with caution tape that wraps itself round you. Jersey, cap, gloves and towel, for our testers only, with their code (SHOP, GET COINS, REDEEM CODE)
 - ADMIN: make promo codes in the game (after the next server update)
