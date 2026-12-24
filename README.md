@@ -8,6 +8,10 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8570
+- PROMO CODES: SHOP, GET COINS, REDEEM CODE. Type a code and get coins or an item. Each code works once
+- POSTS: the game connects again by itself after your headset sleeps or the Wi-Fi drops, and tells you when your video is still being made
+
 ### What's new in 8569
 - HANG ON THE HOOP: the whole hoop leans down with you, further with two hands. Let go and it whips back and shakes into place. Everyone sees it when a player hangs on it
 

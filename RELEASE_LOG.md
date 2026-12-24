@@ -238,3 +238,12 @@ What Claude did:
 
 Checks: hoop and foam pit 148 passed, 0 failed. The full game check was not run. Build: 0 errors, all 20 shaders in the app. Not tried on a real headset by Claude, and another player hanging on it was only tested with a made-up player.
 App: 173,514,720 bytes. Works with Route7Server_8567.zip.
+
+
+## Build 8570 (Dec 23, 2026)
+What Claude did:
+- PROMO CODES: SHOP, GET COINS, REDEEM CODE. Type a code and get coins or an item. Each code works once
+- POSTS: the game connects again by itself after your headset sleeps or the Wi-Fi drops, and tells you when your video is still being made
+
+Checks: promo codes 133 passed, 0 failed; HYPE feed 189 passed, 0 failed. The full game check was not run. Build: 0 errors, all 20 shaders in the app. Not tried on a real headset by Claude.
+App: 173,542,776 bytes. Clips of the week stay empty until the server is updated: Route7Server_8570.zip.

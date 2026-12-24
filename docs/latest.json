@@ -1,35 +1,36 @@
 {
- "build": "8569",
- "size": 173514720,
- "sha256": "394b8aa562269aaae5356e0f2234850cf0f6a47e4b09459e32de8c71fbd02496",
+ "build": "8570",
+ "size": 173542776,
+ "sha256": "e233118853623bea4b8f2ee6e3ca85357a7af5cfa69a6ab889f77ccafd12736e",
  "parts": [
   {
-   "file": "parts/8569-00.bin",
+   "file": "parts/8570-00.bin",
    "size": 41943040,
-   "sha256": "a4388ed34f95d8ca6ea91f7af2cca36aaf686fedf5dfbe9fd39075d8f8fab414"
+   "sha256": "b6d2cbf2ce03f5d08de981111c24bcaab6f12fcd198d7335a8ab6b7dc9c9ef12"
   },
   {
-   "file": "parts/8569-01.bin",
+   "file": "parts/8570-01.bin",
    "size": 41943040,
-   "sha256": "3235defb3c0ce0f0644eb5a3c87e155bba2658e51b13753e601ae434591297c8"
+   "sha256": "94c0a035ba4e444924229d7f621afae85dd21a8e887b9320638ff0838e25bad8"
   },
   {
-   "file": "parts/8569-02.bin",
+   "file": "parts/8570-02.bin",
    "size": 41943040,
-   "sha256": "7c1be3ed173ee5398c4741b3323fa59fe4e8c48482f092c74c15643f46a75a56"
+   "sha256": "061a712c7a45e5c22b3b650fd9cc8664f6f9e0ec3b8df8f8d03fa48525f31841"
   },
   {
-   "file": "parts/8569-03.bin",
+   "file": "parts/8570-03.bin",
    "size": 41943040,
-   "sha256": "369f33dc864c6fd5b9e4a6df1fdd984d4723453990e695bdbf87c75eb55597ef"
+   "sha256": "be045591fb78211460f536b593f7e1cead95ef31830d9d7b525a4dc6bf2d09e4"
   },
   {
-   "file": "parts/8569-04.bin",
-   "size": 5742560,
-   "sha256": "4739f07fe82aa45b9104cdf1ee7da0a096d506463b950a9889700c0248000258"
+   "file": "parts/8570-04.bin",
+   "size": 5770616,
+   "sha256": "8e509b0cc8329373bd35cfeabf4baf324fbd8a9a3b9a54c449ffaec3e7164a77"
   }
  ],
  "new": [
-  "HANG ON THE HOOP: the whole hoop leans down with you, further with two hands. Let go and it whips back and shakes into place. Everyone sees it when a player hangs on it"
+  "PROMO CODES: SHOP, GET COINS, REDEEM CODE. Type a code and get coins or an item. Each code works once",
+  "POSTS: the game connects again by itself after your headset sleeps or the Wi-Fi drops, and tells you when your video is still being made"
  ]
 }
