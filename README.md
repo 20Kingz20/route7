@@ -8,6 +8,10 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8610
+- New set: BLACK CROW. A jersey, cap, gloves and towel with a red-eyed crow and wings made of blades. In the shop for coins
+- 10 more name tags, and all of them move: BLACK CROW, HIGH VOLTAGE, SLIME TIME, GLITCHED, RAINY NIGHT, BIG WAVE, LED BOARD, LASER SHOW, SMOKE SHOW, CAMO SHIFT
+
 ### What's new in 8609
 - Every college has its own gear now. 54 jerseys, caps, gloves and towels, each with its own drawing. You get them when you sign
 - NAME TAGS: 16 new ones in the shop for coins (600 to 2,400). Lots of them move. You can gift them too

@@ -1,43 +1,41 @@
 {
- "build": "8609",
- "size": 219809684,
- "sha256": "1bc2f1adda9b8132e273a6a27e07ebc733e63877e380e259f03bc3eaf941311b",
+ "build": "8610",
+ "size": 220846940,
+ "sha256": "10eef8638e43324b35162f957aaf4db3720d96d509e8ab5cf78f56da827cff55",
  "parts": [
   {
-   "file": "parts/8609-00.bin",
+   "file": "parts/8610-00.bin",
    "size": 41943040,
-   "sha256": "e15f2c360ed811763502cc2fa05f631a92a8e0c9c06e9e94b8c18653d421584d"
+   "sha256": "94fbede2635c2cb8f85800531185fb61a024372814fcd5a95cae15b619f335f3"
   },
   {
-   "file": "parts/8609-01.bin",
+   "file": "parts/8610-01.bin",
    "size": 41943040,
-   "sha256": "4892eacc5c63f874e4c9c7ed2fce1f66163b29af4b3a4c5a4ecb04fa3c3d63db"
+   "sha256": "1949308a0fa5207d576243babb32830fa61cd996bd8a7b6a98afee263a30d29b"
   },
   {
-   "file": "parts/8609-02.bin",
+   "file": "parts/8610-02.bin",
    "size": 41943040,
-   "sha256": "22eec8302937d03b77a7ac96572f3d1e2b4696284a409c190f566d4cd9c6734f"
+   "sha256": "6697f6a29c781658c2d797198b895a125b8c56b3a124a3863c64021ea6f054b8"
   },
   {
-   "file": "parts/8609-03.bin",
+   "file": "parts/8610-03.bin",
    "size": 41943040,
-   "sha256": "4c533892c57b6d71d719ecaf4b8f3d237a85e943dff845a3e36d8c30bfaf0f76"
+   "sha256": "7844dfadf9369dffb7f038db91456dece91775814e4a7413430a7ab2eeb139d8"
   },
   {
-   "file": "parts/8609-04.bin",
+   "file": "parts/8610-04.bin",
    "size": 41943040,
-   "sha256": "f1c7bae8e46d5d3c86326a2bf0acb6e4857d9403c7e8893cd71d23a3e6a39d68"
+   "sha256": "5339ceae41fdd4487a6749bcdd455e2fcb11a26df39d50bffac7ac60cf77b1f4"
   },
   {
-   "file": "parts/8609-05.bin",
-   "size": 10094484,
-   "sha256": "c86d724a7601299b815da5c6b9dd994988f4e1c7dc756bc71d155c8264dc1227"
+   "file": "parts/8610-05.bin",
+   "size": 11131740,
+   "sha256": "ddc125e09168c0f0df704060b72c06cc445de5cd454e7614f491f316f89bd8b2"
   }
  ],
  "new": [
-  "Every college has its own gear now. 54 jerseys, caps, gloves and towels, each with its own drawing. You get them when you sign",
-  "NAME TAGS: 16 new ones in the shop for coins (600 to 2,400). Lots of them move. You can gift them too",
-  "Pick the color of the letters on your name tag for free",
-  "LOCKER, EXTRAS is one page now, no more categories. What you're wearing comes first. Press it again to take it off"
+  "New set: BLACK CROW. A jersey, cap, gloves and towel with a red-eyed crow and wings made of blades. In the shop for coins",
+  "10 more name tags, and all of them move: BLACK CROW, HIGH VOLTAGE, SLIME TIME, GLITCHED, RAINY NIGHT, BIG WAVE, LED BOARD, LASER SHOW, SMOKE SHOW, CAMO SHIFT"
  ]
 }

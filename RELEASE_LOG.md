@@ -373,3 +373,11 @@ What Claude did:
 
 Checks: college gear 120 passed, 0 failed; name tags and EXTRAS 146, 0 failed; everything you wear 160, 0 failed; buying and unlocking 127, 0 failed. The full game check was not run. Build: 0 errors, all 38 shaders in the app. Not tried on a real headset by Claude; the speed on a Quest was not measured.
 App: 219,809,684 bytes (the college drawings are the extra size). Players on an older build see the CLASSIC tag over someone with a new one, and the old college gear. In a match a bought tag covers the red or blue name color; the team dot still shows. No server change needed.
+
+## Build 8610 (Dec 25, 2026)
+What Claude did:
+- New set: BLACK CROW. A jersey, cap, gloves and towel with a red-eyed crow and wings made of blades. In the shop for coins
+- 10 more name tags, and all of them move: BLACK CROW, HIGH VOLTAGE, SLIME TIME, GLITCHED, RAINY NIGHT, BIG WAVE, LED BOARD, LASER SHOW, SMOKE SHOW, CAMO SHIFT
+
+Checks: name tags, EXTRAS and BLACK CROW 149 passed, 0 failed; the older sets 121, 0 failed. After those checks the edge of the SMOKE SHOW tag was made softer and only looked at outside the game. The full game check was not run. Build: 0 errors, all 38 shaders in the app. Not tried on a real headset by Claude; the speed on a Quest was not measured.
+App: 220,846,940 bytes. Players on an older build see the CLASSIC tag and other gear in place of the new things. No server change needed.
