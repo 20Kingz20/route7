@@ -8,6 +8,15 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8597
+
+- 54 colleges (it was 21) in 9 conferences. New ones: GOLDEN PLAINS and REDSTONE ATHLETIC. 33 new schools with their own logos
+- New college helmets and jerseys: every school has its own colors, stripes, sleeves and helmet. Linemen wear big face masks, some players wear dark visors
+- Play ANY position: 11 on offense and 11 on defense. Pick them in MY CAREER, MY POSITION
+- Center: squeeze grip to snap it. Linemen: hands on your man to hold him up, run into him to knock him down. Defensive line: swing your arms to get off the block
+- Receivers see their route on the grass. An arrow shows the man you block or cover
+- Every college plays 9 different teams a season, 5 of them in its conference. If you already started a career, a new season starts and your numbers stay
+
 ### What's new in 8596
 
 - MY CAREER: sign with a college, then play real football for them. 11 on 11 in a packed college stadium, with helmets and pads. You and bots

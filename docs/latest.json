@@ -1,39 +1,40 @@
 {
- "build": "8596",
- "size": 197150370,
- "sha256": "407649f9b26de636430ce424866d08ff15128bf5c68fe0441ca2e63cfc9af356",
+ "build": "8597",
+ "size": 197366634,
+ "sha256": "f6a98a9f0e11b6a475dba695de300910b96c3ef21cde089c15fd1eea05982224",
  "parts": [
   {
-   "file": "parts/8596-00.bin",
+   "file": "parts/8597-00.bin",
    "size": 41943040,
-   "sha256": "6734e7adb1b9e1299c83961560809ff68d1f855b42ccce8c6c030645697688a1"
+   "sha256": "8c9731979d7b865ab769084e96f95dd8278bc97c186b900f785b47a4f15eafa9"
   },
   {
-   "file": "parts/8596-01.bin",
+   "file": "parts/8597-01.bin",
    "size": 41943040,
-   "sha256": "688459c378647f2bf237f6f6c4865b5227b82b00dadadbaad1707740c189dc9e"
+   "sha256": "914289764b29104234be957d233c57a8e52a9c5468a74c357335e5c9d7b56506"
   },
   {
-   "file": "parts/8596-02.bin",
+   "file": "parts/8597-02.bin",
    "size": 41943040,
-   "sha256": "6e50c6b5ef640b8580cab4a81352d78a8e946379d52e6ad2ce374f727eac7604"
+   "sha256": "c58b0cc46c8425560f8963c64354d55f0971249b93478783dd284f3e378346e0"
   },
   {
-   "file": "parts/8596-03.bin",
+   "file": "parts/8597-03.bin",
    "size": 41943040,
-   "sha256": "3ef709a99159c338796fbc54ec72f38570c137af38274aa6c8bcda50315314fe"
+   "sha256": "a60671a785da737d9f5042949b6131db38adcafb2ae79e5599315b58c5109270"
   },
   {
-   "file": "parts/8596-04.bin",
-   "size": 29378210,
-   "sha256": "25e65d610792e97476c43771a949e4e79ac544fff953a970cf38dfc3d49e64bd"
+   "file": "parts/8597-04.bin",
+   "size": 29594474,
+   "sha256": "ca1ea0874949bd4ce66276d78dc8450fc66b71600ccc80e4d482d9111a5dd5c5"
   }
  ],
  "new": [
-  "MY CAREER: sign with a college, then play real football for them. 11 on 11 in a packed college stadium, with helmets and pads. You and bots",
-  "Play QUARTERBACK (squeeze grip to hike, then throw it, run it or hold it out to your runner), RUNNER or RECEIVER (pull the trigger to call for the ball). On defense you're a linebacker: grab the guy with the ball to tackle him",
-  "Real downs, sacks, interceptions, field goals, punts and overtime. On 4th down you pick: go for it or kick it",
-  "A whole season: 9 weeks, then the playoffs. Your scores count",
-  "ALL TEAMS: every college's record and place this season. RECRUITING shows how each school that wants you is doing"
+  "54 colleges (it was 21) in 9 conferences. New ones: GOLDEN PLAINS and REDSTONE ATHLETIC. 33 new schools with their own logos",
+  "New college helmets and jerseys: every school has its own colors, stripes, sleeves and helmet. Linemen wear big face masks, some players wear dark visors",
+  "Play ANY position: 11 on offense and 11 on defense. Pick them in MY CAREER, MY POSITION",
+  "Center: squeeze grip to snap it. Linemen: hands on your man to hold him up, run into him to knock him down. Defensive line: swing your arms to get off the block",
+  "Receivers see their route on the grass. An arrow shows the man you block or cover",
+  "Every college plays 9 different teams a season, 5 of them in its conference. If you already started a career, a new season starts and your numbers stay"
  ]
 }

@@ -350,3 +350,16 @@ What Claude did:
 
 Checks: MY CAREER page 126 passed, 0 failed; a college game played by bots 121, 0 failed; the same game played as you (hike, throw, hand off, run, get tackled, call for it, tackle, 4th down, the season score) 131, 0 failed; hands 124, catching 131, 0 failed. The full game check was not run. Build: 0 errors, all 37 shaders in the app. Not tried on a real headset by Claude, and the speed on a Quest was not measured: 22 players and a full stadium is the heaviest thing in the game, so it might lag.
 App: 197,150,370 bytes. You have to be signed with a college to play. Only against bots. No server change needed. (8591 to 8595 were never put out.)
+
+
+## Build 8597 (Dec 25, 2026)
+What Claude did:
+- 54 colleges (it was 21) in 9 conferences. New ones: GOLDEN PLAINS and REDSTONE ATHLETIC. 33 new schools with their own logos
+- New college helmets and jerseys: every school has its own colors, stripes, sleeves and helmet. Linemen wear big face masks, some players wear dark visors
+- Play ANY position: 11 on offense and 11 on defense. Pick them in MY CAREER, MY POSITION
+- Center: squeeze grip to snap it. Linemen: hands on your man to hold him up, run into him to knock him down. Defensive line: swing your arms to get off the block
+- Receivers see their route on the grass. An arrow shows the man you block or cover
+- Every college plays 9 different teams a season, 5 of them in its conference. If you already started a career, a new season starts and your numbers stay
+
+Checks: MY CAREER 134 passed, 0 failed (six seasons of all 54 schools add up); one play at each of the 22 positions 118, 0 failed; a game played as you 131, 0 failed; a game played by bots 121, 0 failed. The full game check was not run, and who gets which offer with the longer school list was not played through. Build: 0 errors, all 37 shaders in the app. Not tried on a real headset by Claude; the speed on a Quest was not measured, and the players have more detail than in 8596.
+App: 197,366,634 bytes. Players on an older build see no college name over someone signed with a new school. No server change needed.
