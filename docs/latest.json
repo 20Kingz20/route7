@@ -1,36 +1,39 @@
 {
- "build": "8590",
- "size": 196137864,
- "sha256": "da0b9e325865208ac12561ae512d1c7573e1a5a21b267a8a7e90fa4facb5d86e",
+ "build": "8596",
+ "size": 197150370,
+ "sha256": "407649f9b26de636430ce424866d08ff15128bf5c68fe0441ca2e63cfc9af356",
  "parts": [
   {
-   "file": "parts/8590-00.bin",
+   "file": "parts/8596-00.bin",
    "size": 41943040,
-   "sha256": "0dc9824ac906076c174cbe6f64d48a05dc8694074a0d2dc83b74c9e66a3714fc"
+   "sha256": "6734e7adb1b9e1299c83961560809ff68d1f855b42ccce8c6c030645697688a1"
   },
   {
-   "file": "parts/8590-01.bin",
+   "file": "parts/8596-01.bin",
    "size": 41943040,
-   "sha256": "588d6d48cc83b579092674ca3a55bfb7409b260000f25b7f60800aebce12b9ce"
+   "sha256": "688459c378647f2bf237f6f6c4865b5227b82b00dadadbaad1707740c189dc9e"
   },
   {
-   "file": "parts/8590-02.bin",
+   "file": "parts/8596-02.bin",
    "size": 41943040,
-   "sha256": "3385418cb3607469e90490ab880c2915174de637b460e54113accfacdca8a9b9"
+   "sha256": "6e50c6b5ef640b8580cab4a81352d78a8e946379d52e6ad2ce374f727eac7604"
   },
   {
-   "file": "parts/8590-03.bin",
+   "file": "parts/8596-03.bin",
    "size": 41943040,
-   "sha256": "af324da14ec2be35c4f677167d246566c2925927cec8c4d98865e6c111b76e47"
+   "sha256": "3ef709a99159c338796fbc54ec72f38570c137af38274aa6c8bcda50315314fe"
   },
   {
-   "file": "parts/8590-04.bin",
-   "size": 28365704,
-   "sha256": "c7d88496920adc54e39902f4ca3320b2b305f3237d9ee9f453084f5585b9fa3e"
+   "file": "parts/8596-04.bin",
+   "size": 29378210,
+   "sha256": "25e65d610792e97476c43771a949e4e79ac544fff953a970cf38dfc3d49e64bd"
   }
  ],
  "new": [
-  "FLOW: six new full sets with colors that run while you wear them: AFTERGLOW, GRAPE ACID, SUNSET SILK, PEARL, OIL SLICK and EVERY COLOR. Jersey, cap, gloves and towel all move. They're at the top of the shop's sets",
-  "The SNOW GLOBE gloves move in the shop and locker pictures too"
+  "MY CAREER: sign with a college, then play real football for them. 11 on 11 in a packed college stadium, with helmets and pads. You and bots",
+  "Play QUARTERBACK (squeeze grip to hike, then throw it, run it or hold it out to your runner), RUNNER or RECEIVER (pull the trigger to call for the ball). On defense you're a linebacker: grab the guy with the ball to tackle him",
+  "Real downs, sacks, interceptions, field goals, punts and overtime. On 4th down you pick: go for it or kick it",
+  "A whole season: 9 weeks, then the playoffs. Your scores count",
+  "ALL TEAMS: every college's record and place this season. RECRUITING shows how each school that wants you is doing"
  ]
 }

@@ -8,6 +8,14 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8596
+
+- MY CAREER: sign with a college, then play real football for them. 11 on 11 in a packed college stadium, with helmets and pads. You and bots
+- Play QUARTERBACK (squeeze grip to hike, then throw it, run it or hold it out to your runner), RUNNER or RECEIVER (pull the trigger to call for the ball). On defense you're a linebacker: grab the guy with the ball to tackle him
+- Real downs, sacks, interceptions, field goals, punts and overtime. On 4th down you pick: go for it or kick it
+- A whole season: 9 weeks, then the playoffs. Your scores count
+- ALL TEAMS: every college's record and place this season. RECRUITING shows how each school that wants you is doing
+
 ### What's new in 8590
 - FLOW: six new full sets with colors that run while you wear them: AFTERGLOW, GRAPE ACID, SUNSET SILK, PEARL, OIL SLICK and EVERY COLOR. Jersey, cap, gloves and towel all move. They're at the top of the shop's sets
 - The SNOW GLOBE gloves move in the shop and locker pictures too

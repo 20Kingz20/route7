@@ -338,3 +338,15 @@ What Claude did:
 
 Checks: the FLOW sets, in the shop, on a stand and on a player 121 passed, 0 failed; the snow globe set 120, promo codes 161, all 0 failed. The full game check was not run. Build: 0 errors, all 34 shaders in the app. Not tried on a real headset by Claude, and the speed on a Quest was not measured. From more than about 5 m away the gloves show a still picture. (8588 and 8589 were never put out.)
 App: 196,137,864 bytes. Players on an older build can't see the new sets. Works with the servers that are running; Route7Server_8576.zip is still the newest one.
+
+
+## Build 8596 (Dec 24, 2026)
+What Claude did:
+- MY CAREER: sign with a college, then play real football for them. 11 on 11 in a packed college stadium, with helmets and pads. You and bots
+- Play QUARTERBACK (squeeze grip to hike, then throw it, run it or hold it out to your runner), RUNNER or RECEIVER (pull the trigger to call for the ball). On defense you're a linebacker: grab the guy with the ball to tackle him
+- Real downs, sacks, interceptions, field goals, punts and overtime. On 4th down you pick: go for it or kick it
+- A whole season: 9 weeks, then the playoffs. Your scores count
+- ALL TEAMS: every college's record and place this season. RECRUITING shows how each school that wants you is doing
+
+Checks: MY CAREER page 126 passed, 0 failed; a college game played by bots 121, 0 failed; the same game played as you (hike, throw, hand off, run, get tackled, call for it, tackle, 4th down, the season score) 131, 0 failed; hands 124, catching 131, 0 failed. The full game check was not run. Build: 0 errors, all 37 shaders in the app. Not tried on a real headset by Claude, and the speed on a Quest was not measured: 22 players and a full stadium is the heaviest thing in the game, so it might lag.
+App: 197,150,370 bytes. You have to be signed with a college to play. Only against bots. No server change needed. (8591 to 8595 were never put out.)
