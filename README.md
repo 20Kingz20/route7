@@ -8,6 +8,12 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8609
+- Every college has its own gear now. 54 jerseys, caps, gloves and towels, each with its own drawing. You get them when you sign
+- NAME TAGS: 16 new ones in the shop for coins (600 to 2,400). Lots of them move. You can gift them too
+- Pick the color of the letters on your name tag for free
+- LOCKER, EXTRAS is one page now, no more categories. What you're wearing comes first. Press it again to take it off
+
 ### What's new in 8597
 
 - 54 colleges (it was 21) in 9 conferences. New ones: GOLDEN PLAINS and REDSTONE ATHLETIC. 33 new schools with their own logos

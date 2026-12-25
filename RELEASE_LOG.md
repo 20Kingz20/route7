@@ -363,3 +363,13 @@ What Claude did:
 
 Checks: MY CAREER 134 passed, 0 failed (six seasons of all 54 schools add up); one play at each of the 22 positions 118, 0 failed; a game played as you 131, 0 failed; a game played by bots 121, 0 failed. The full game check was not run, and who gets which offer with the longer school list was not played through. Build: 0 errors, all 37 shaders in the app. Not tried on a real headset by Claude; the speed on a Quest was not measured, and the players have more detail than in 8596.
 App: 197,366,634 bytes. Players on an older build see no college name over someone signed with a new school. No server change needed.
+
+## Build 8609 (Dec 25, 2026)
+What Claude did:
+- Every college has its own gear now. 54 jerseys, caps, gloves and towels, each with its own drawing. You get them when you sign
+- NAME TAGS: 16 new ones in the shop for coins (600 to 2,400). Lots of them move. You can gift them too
+- Pick the color of the letters on your name tag for free
+- LOCKER, EXTRAS is one page now, no more categories. What you're wearing comes first. Press it again to take it off
+
+Checks: college gear 120 passed, 0 failed; name tags and EXTRAS 146, 0 failed; everything you wear 160, 0 failed; buying and unlocking 127, 0 failed. The full game check was not run. Build: 0 errors, all 38 shaders in the app. Not tried on a real headset by Claude; the speed on a Quest was not measured.
+App: 219,809,684 bytes (the college drawings are the extra size). Players on an older build see the CLASSIC tag over someone with a new one, and the old college gear. In a match a bought tag covers the red or blue name color; the team dot still shows. No server change needed.

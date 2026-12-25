@@ -1,40 +1,43 @@
 {
- "build": "8597",
- "size": 197366634,
- "sha256": "f6a98a9f0e11b6a475dba695de300910b96c3ef21cde089c15fd1eea05982224",
+ "build": "8609",
+ "size": 219809684,
+ "sha256": "1bc2f1adda9b8132e273a6a27e07ebc733e63877e380e259f03bc3eaf941311b",
  "parts": [
   {
-   "file": "parts/8597-00.bin",
+   "file": "parts/8609-00.bin",
    "size": 41943040,
-   "sha256": "8c9731979d7b865ab769084e96f95dd8278bc97c186b900f785b47a4f15eafa9"
+   "sha256": "e15f2c360ed811763502cc2fa05f631a92a8e0c9c06e9e94b8c18653d421584d"
   },
   {
-   "file": "parts/8597-01.bin",
+   "file": "parts/8609-01.bin",
    "size": 41943040,
-   "sha256": "914289764b29104234be957d233c57a8e52a9c5468a74c357335e5c9d7b56506"
+   "sha256": "4892eacc5c63f874e4c9c7ed2fce1f66163b29af4b3a4c5a4ecb04fa3c3d63db"
   },
   {
-   "file": "parts/8597-02.bin",
+   "file": "parts/8609-02.bin",
    "size": 41943040,
-   "sha256": "c58b0cc46c8425560f8963c64354d55f0971249b93478783dd284f3e378346e0"
+   "sha256": "22eec8302937d03b77a7ac96572f3d1e2b4696284a409c190f566d4cd9c6734f"
   },
   {
-   "file": "parts/8597-03.bin",
+   "file": "parts/8609-03.bin",
    "size": 41943040,
-   "sha256": "a60671a785da737d9f5042949b6131db38adcafb2ae79e5599315b58c5109270"
+   "sha256": "4c533892c57b6d71d719ecaf4b8f3d237a85e943dff845a3e36d8c30bfaf0f76"
   },
   {
-   "file": "parts/8597-04.bin",
-   "size": 29594474,
-   "sha256": "ca1ea0874949bd4ce66276d78dc8450fc66b71600ccc80e4d482d9111a5dd5c5"
+   "file": "parts/8609-04.bin",
+   "size": 41943040,
+   "sha256": "f1c7bae8e46d5d3c86326a2bf0acb6e4857d9403c7e8893cd71d23a3e6a39d68"
+  },
+  {
+   "file": "parts/8609-05.bin",
+   "size": 10094484,
+   "sha256": "c86d724a7601299b815da5c6b9dd994988f4e1c7dc756bc71d155c8264dc1227"
   }
  ],
  "new": [
-  "54 colleges (it was 21) in 9 conferences. New ones: GOLDEN PLAINS and REDSTONE ATHLETIC. 33 new schools with their own logos",
-  "New college helmets and jerseys: every school has its own colors, stripes, sleeves and helmet. Linemen wear big face masks, some players wear dark visors",
-  "Play ANY position: 11 on offense and 11 on defense. Pick them in MY CAREER, MY POSITION",
-  "Center: squeeze grip to snap it. Linemen: hands on your man to hold him up, run into him to knock him down. Defensive line: swing your arms to get off the block",
-  "Receivers see their route on the grass. An arrow shows the man you block or cover",
-  "Every college plays 9 different teams a season, 5 of them in its conference. If you already started a career, a new season starts and your numbers stay"
+  "Every college has its own gear now. 54 jerseys, caps, gloves and towels, each with its own drawing. You get them when you sign",
+  "NAME TAGS: 16 new ones in the shop for coins (600 to 2,400). Lots of them move. You can gift them too",
+  "Pick the color of the letters on your name tag for free",
+  "LOCKER, EXTRAS is one page now, no more categories. What you're wearing comes first. Press it again to take it off"
  ]
 }
