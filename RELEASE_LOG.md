@@ -398,3 +398,11 @@ What Claude did:
 
 Checks: a game played as you, with NIL money, XP and coaches, 136 passed, 0 failed; all 22 positions 118, 0 failed; MY CAREER 134, 0 failed; name tags 147, 0 failed; the big stadiums, huddle, throwing and pushing 124, 0 failed, and a full bot game 121, 0 failed (those two ran before the NIL money was added). The full game check was not run. Build: 0 errors, all 40 shaders in the app. Not tried on a real headset by Claude; the speed on a Quest was not measured, and the stadiums are much bigger than in 8610.
 App: 221,350,870 bytes. Same height is only for college games, not 7v7. Players on an older build see the CLASSIC tag in place of the new ones. No server change needed.
+
+## Build 8617 (Dec 25, 2026)
+What Claude did:
+- No college offer? WALK ON. Go to MY CAREER, pick any D3 school and play one half for them. Get a C+ or better and you're on the team. If not, try again right away
+- Walk-ons get XP but no NIL money. Three good games and the coach gives you a real offer, then you get paid
+
+Checks: a game played as you, NIL money and WALK ON 153 passed, 0 failed; MY CAREER 134, 0 failed; recruiting 165, 0 failed. In the WALK ON check the scores and numbers were set by the test, nobody played a whole tryout by hand. The full game check was not run. Build: 0 errors, all 40 shaders in the app. Not tried on a real headset by Claude; the speed on a Quest was not measured.
+App: 221,371,754 bytes. No server change needed.

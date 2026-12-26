@@ -1,40 +1,42 @@
 {
- "build": "8616",
- "size": 221350870,
- "sha256": "bb4a545616bd897ad045f91269cdb3ac31dfc2fb40ce1bcdd8087a74f1aa8a59",
+ "build": "8617",
+ "size": 221371754,
+ "sha256": "d78bb022549be22accee6a7ab2aa07d268d462d2a351408d12f6bf577faa00e4",
  "parts": [
   {
-   "file": "parts/8616-00.bin",
+   "file": "parts/8617-00.bin",
    "size": 41943040,
-   "sha256": "83c3a91466fb1cf0a8d9f90a477a41ff981e078605ce7d02389f62f8d9dba107"
+   "sha256": "d152786d159924c36a179f6bdc4da4c2dd73a1305c19b28ea031a764229f766b"
   },
   {
-   "file": "parts/8616-01.bin",
+   "file": "parts/8617-01.bin",
    "size": 41943040,
-   "sha256": "1af097acfbe92325836987c4702c914776554df0b5ddd1c158373811f5c5afd2"
+   "sha256": "d9068ee713d0abc5bc5ae079bf3c563c51c3f9b9ef602cfad16b1e22bcef87e3"
   },
   {
-   "file": "parts/8616-02.bin",
+   "file": "parts/8617-02.bin",
    "size": 41943040,
-   "sha256": "6890741f0631837188b240930cacfd9f69103ebe63664503964ac0930fd2b31d"
+   "sha256": "aa42a9d8117b9398036a1ad1ca91e469e871e626e45b4854d55eb8af27ce1760"
   },
   {
-   "file": "parts/8616-03.bin",
+   "file": "parts/8617-03.bin",
    "size": 41943040,
-   "sha256": "4478dce2e8b8811a75b68e68242b833a5d1aa15cc6f2d3132ecc0b7f692d1caf"
+   "sha256": "32274ca0683796583d2bde50b2397fdc9e171eae4b4bb028b4c9172f46a9680d"
   },
   {
-   "file": "parts/8616-04.bin",
+   "file": "parts/8617-04.bin",
    "size": 41943040,
-   "sha256": "1a143c2a63c102a3ac66f4e5ec15c0805df3ee06bf2ed9c2e11da4ef5773e408"
+   "sha256": "96413f0acad3a1c33202aca83e0b43bdd1a3664db319d11c35cbff9ecdddf0cf"
   },
   {
-   "file": "parts/8616-05.bin",
-   "size": 11635670,
-   "sha256": "e2b21bc2d8a78f898a24c406f58ffad1175559fa4fa07151811e302ab9604bf3"
+   "file": "parts/8617-05.bin",
+   "size": 11656554,
+   "sha256": "01b27307afb022735cad467e78898ebd2ab9d7ee1c9c1e750612a7effea9e448"
   }
  ],
  "new": [
+  "No college offer? WALK ON. Go to MY CAREER, pick any D3 school and play one half for them. Get a C+ or better and you're on the team. If not, try again right away",
+  "Walk-ons get XP but no NIL money. Three good games and the coach gives you a real offer, then you get paid",
   "College stadiums rebuilt: D1 is huge (three decks and a roof), D2 is medium, D3 is small with trees around it",
   "New scoreboards with a live camera, fan cam, moving signs, flags and fireworks, and the crowd goes crazy on big plays",
   "Pick your play in the huddle: 8 plays on a board in front of you",

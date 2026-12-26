@@ -8,6 +8,10 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8617
+- No college offer? WALK ON. Go to MY CAREER, pick any D3 school and play one half for them. Get a C+ or better and you're on the team. If not, try again right away
+- Walk-ons get XP but no NIL money. Three good games and the coach gives you a real offer, then you get paid
+
 ### What's new in 8616
 - College stadiums rebuilt: D1 is huge (three decks and a roof), D2 is medium, D3 is small with trees around it
 - New scoreboards with a live camera, fan cam, moving signs, flags and fireworks, and the crowd goes crazy on big plays
