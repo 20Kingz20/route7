@@ -1,40 +1,41 @@
 {
- "build": "8619",
- "size": 221526302,
- "sha256": "a086378b0ddf81ec34c459759a25141caaa86d164588e214fbdb5db3daf2778e",
+ "build": "8620",
+ "size": 221527490,
+ "sha256": "5c46744fbaae35c3a0725bcbc21d820cfd1bd409ab6355090b7abb0370d48a17",
  "parts": [
   {
-   "file": "parts/8619-00.bin",
+   "file": "parts/8620-00.bin",
    "size": 41943040,
-   "sha256": "bae9b5aafe05e560467ece52fa10ab1d5cbb2cabb1436860d75d86f4abbdc7f0"
+   "sha256": "8b954140ef12bf18ba3b04275c9a523481529471b4efcbeffb70e1a911a9cfee"
   },
   {
-   "file": "parts/8619-01.bin",
+   "file": "parts/8620-01.bin",
    "size": 41943040,
-   "sha256": "a750aca794f711a0dc0fdfd2920e4ceff563725c07f98808f9b6f0a21918040b"
+   "sha256": "558148019100cef4a193d0644c7635776fc100f0cb6bb2e20a57de3942c8ab1a"
   },
   {
-   "file": "parts/8619-02.bin",
+   "file": "parts/8620-02.bin",
    "size": 41943040,
-   "sha256": "a3e2c757b6b5e35c5b790f0ee3659947b93daa102102bcf5ea81166e991dd924"
+   "sha256": "766a18c2f925989edd85e5891a4a5732391e7aef913972f3f60bcbae87a7b189"
   },
   {
-   "file": "parts/8619-03.bin",
+   "file": "parts/8620-03.bin",
    "size": 41943040,
-   "sha256": "da6d7cca212e96d954f040f2e04ad8091f91419f03f7c15d4b47eb83423686f9"
+   "sha256": "37efa044b0d57ecb4c70f57f1aa8ed7cce4ae3db3723f4f67116fce80e1660c3"
   },
   {
-   "file": "parts/8619-04.bin",
+   "file": "parts/8620-04.bin",
    "size": 41943040,
-   "sha256": "59b26613d398f2af9ee26a1ecc93e5513d9e268ad571928ca8f75dc49733aa62"
+   "sha256": "89e355caec3bd985fefc002d3f5852cd8d3c07856951edab81bcbeefad1bfaed"
   },
   {
-   "file": "parts/8619-05.bin",
-   "size": 11811102,
-   "sha256": "d4ea32ffc3598d4f8c9d0d3a78d95803c078b30d896847ef64d464e0068d364c"
+   "file": "parts/8620-05.bin",
+   "size": 11812290,
+   "sha256": "1b0ea0612c1413518f9ddc316239e5d0678e0b5457843da60ad53791556c377a"
   }
  ],
  "new": [
+  "Receivers: pull trigger to call for the ball and the QB looks for you first",
   "All 54 college stadiums are different now: domes, open ends, tent roofs, mountains, canyons, beaches and cities outside, black fields, teal fields, and a big landmark at almost every one",
   "Every division is harder than the one below. D3 is easy, D2 is a fair fight, D1 is tough",
   "College players are a lot smarter: man, zone, press and blitz on defense, better angles to the runner, and they notice when you keep calling the same play",

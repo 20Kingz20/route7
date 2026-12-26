@@ -8,6 +8,9 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8620
+- Receivers: pull trigger to call for the ball and the QB looks for you first
+
 ### What's new in 8619
 - All 54 college stadiums are different now: domes, open ends, tent roofs, mountains, canyons, beaches and cities outside, black fields, teal fields, and a big landmark at almost every one
 - Every division is harder than the one below. D3 is easy, D2 is a fair fight, D1 is tough

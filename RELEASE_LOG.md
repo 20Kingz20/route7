@@ -427,3 +427,10 @@ What Claude did:
 
 Checks: all 54 stadiums build and no two are alike 116 passed, 0 failed; smart players, hands, fumbles, helmets and divisions 121, 0 failed; a bot game 121, 0 failed; a game played as you 152 passed, 1 failed: calling for the ball as a receiver only brought it 2 of 5 times (fixed in the next build). The full game check was not run. Build: 0 errors, all 40 shaders in the app. Not tried on a real headset by Claude; the speed on a Quest was not measured. Stadiums are 105,000 to 174,000 triangles (before: 121,000 to 159,000).
 App: 221,526,302 bytes. No server change needed.
+
+## Build 8620 (Dec 25, 2026)
+What Claude did:
+- Receivers: pull trigger to call for the ball and the QB looks for you first
+
+Checks: a game played as you 153 passed, 0 failed (called for the ball 5 times, it came 5 times); all 22 positions 118, 0 failed. The full game check was not run. Build: 0 errors, all 40 shaders in the app. Not tried on a real headset by Claude; the speed on a Quest was not measured.
+App: 221,527,490 bytes. No server change needed.
