@@ -415,3 +415,15 @@ What Claude did:
 
 Checks: the tutorial played with simulated hands, every step, and all the ? pages 166 passed, 0 failed; the whole menu 538 passed, 4 failed (four older checks that are out of date: two look for shop items in places that moved, one pressed during the unlock animation, one starts with the menu already open). The question for new players was tested by itself, not on a brand new account. The full game check was not run. Build: 0 errors, all 40 shaders in the app. Not tried on a real headset by Claude; the speed on a Quest was not measured.
 App: 221,420,774 bytes. No server change needed.
+
+## Build 8619 (Dec 25, 2026)
+What Claude did:
+- All 54 college stadiums are different now: domes, open ends, tent roofs, mountains, canyons, beaches and cities outside, black fields, teal fields, and a big landmark at almost every one
+- Every division is harder than the one below. D3 is easy, D2 is a fair fight, D1 is tough
+- College players are a lot smarter: man, zone, press and blitz on defense, better angles to the runner, and they notice when you keep calling the same play
+- College players use their hands: blocking, fighting off blocks, pressing at the line, reaching for the runner, waving when they're open, celebrating
+- FUMBLES on big hits. Anybody can pick it up, you too. Keep two hands on the ball and it hardly ever comes out. On defense, slap the ball loose
+- Helmets fly off on big hits sometimes, yours too
+
+Checks: all 54 stadiums build and no two are alike 116 passed, 0 failed; smart players, hands, fumbles, helmets and divisions 121, 0 failed; a bot game 121, 0 failed; a game played as you 152 passed, 1 failed: calling for the ball as a receiver only brought it 2 of 5 times (fixed in the next build). The full game check was not run. Build: 0 errors, all 40 shaders in the app. Not tried on a real headset by Claude; the speed on a Quest was not measured. Stadiums are 105,000 to 174,000 triangles (before: 121,000 to 159,000).
+App: 221,526,302 bytes. No server change needed.

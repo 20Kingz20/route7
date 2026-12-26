@@ -1,40 +1,46 @@
 {
- "build": "8618",
- "size": 221420774,
- "sha256": "6ee4a070341995a08dc3f36ece93268b5aabed3d1cf750eed8416f1dae8e144e",
+ "build": "8619",
+ "size": 221526302,
+ "sha256": "a086378b0ddf81ec34c459759a25141caaa86d164588e214fbdb5db3daf2778e",
  "parts": [
   {
-   "file": "parts/8618-00.bin",
+   "file": "parts/8619-00.bin",
    "size": 41943040,
-   "sha256": "b6c554ae815da1aac8a6161362ad5f05a39b8a82ce84463d7708856eb6045808"
+   "sha256": "bae9b5aafe05e560467ece52fa10ab1d5cbb2cabb1436860d75d86f4abbdc7f0"
   },
   {
-   "file": "parts/8618-01.bin",
+   "file": "parts/8619-01.bin",
    "size": 41943040,
-   "sha256": "97e77cca9bd80ad75d4b523f3eb95ae6b62e983a23ae3d57f4676ab3e7cb281e"
+   "sha256": "a750aca794f711a0dc0fdfd2920e4ceff563725c07f98808f9b6f0a21918040b"
   },
   {
-   "file": "parts/8618-02.bin",
+   "file": "parts/8619-02.bin",
    "size": 41943040,
-   "sha256": "5e90082b8cb003b5c92f30886f969e1f2c5963bdf75a21fa7d8cd63ae23be13d"
+   "sha256": "a3e2c757b6b5e35c5b790f0ee3659947b93daa102102bcf5ea81166e991dd924"
   },
   {
-   "file": "parts/8618-03.bin",
+   "file": "parts/8619-03.bin",
    "size": 41943040,
-   "sha256": "77a82e2dce31e54c515d57bad0e3a548f5ba3f603125b8e079ff842184b58d6f"
+   "sha256": "da6d7cca212e96d954f040f2e04ad8091f91419f03f7c15d4b47eb83423686f9"
   },
   {
-   "file": "parts/8618-04.bin",
+   "file": "parts/8619-04.bin",
    "size": 41943040,
-   "sha256": "d8157e9424341f86764410b2237f0216506b97fc3ecaddf0c1c3206cc7f24484"
+   "sha256": "59b26613d398f2af9ee26a1ecc93e5513d9e268ad571928ca8f75dc49733aa62"
   },
   {
-   "file": "parts/8618-05.bin",
-   "size": 11705574,
-   "sha256": "f87fe1f32ec19cf5ac30926df8922f43b2d89fd5565178550cee2602a4945c2a"
+   "file": "parts/8619-05.bin",
+   "size": 11811102,
+   "sha256": "d4ea32ffc3598d4f8c9d0d3a78d95803c078b30d896847ef64d464e0068d364c"
   }
  ],
  "new": [
+  "All 54 college stadiums are different now: domes, open ends, tent roofs, mountains, canyons, beaches and cities outside, black fields, teal fields, and a big landmark at almost every one",
+  "Every division is harder than the one below. D3 is easy, D2 is a fair fight, D1 is tough",
+  "College players are a lot smarter: man, zone, press and blitz on defense, better angles to the runner, and they notice when you keep calling the same play",
+  "College players use their hands: blocking, fighting off blocks, pressing at the line, reaching for the runner, waving when they're open, celebrating",
+  "FUMBLES on big hits. Anybody can pick it up, you too. Keep two hands on the ball and it hardly ever comes out. On defense, slap the ball loose",
+  "Helmets fly off on big hits sometimes, yours too",
   "TUTORIAL: learn to run, turn, hold, throw and catch by doing it, with the button to press lit up. Then how scoring, offense, defense and college work. About 3 minutes, and you get 250 coins the first time",
   "New players get asked if they want it. Everybody else: press TUTORIAL in PRACTICE",
   "Lost? Press the ? at the top of any menu page. It tells you what that page is for",

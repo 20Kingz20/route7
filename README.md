@@ -8,6 +8,14 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8619
+- All 54 college stadiums are different now: domes, open ends, tent roofs, mountains, canyons, beaches and cities outside, black fields, teal fields, and a big landmark at almost every one
+- Every division is harder than the one below. D3 is easy, D2 is a fair fight, D1 is tough
+- College players are a lot smarter: man, zone, press and blitz on defense, better angles to the runner, and they notice when you keep calling the same play
+- College players use their hands: blocking, fighting off blocks, pressing at the line, reaching for the runner, waving when they're open, celebrating
+- FUMBLES on big hits. Anybody can pick it up, you too. Keep two hands on the ball and it hardly ever comes out. On defense, slap the ball loose
+- Helmets fly off on big hits sometimes, yours too
+
 ### What's new in 8618
 - TUTORIAL: learn to run, turn, hold, throw and catch by doing it, with the button to press lit up. Then how scoring, offense, defense and college work. About 3 minutes, and you get 250 coins the first time
 - New players get asked if they want it. Everybody else: press TUTORIAL in PRACTICE
