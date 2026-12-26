@@ -8,6 +8,9 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8635
+- Turf beads: little black rubber beads fly up when you push off, land, or hit the ground hard. Bots kick them up when they run, cut and fall, and the ball does too
+
 ### What's new in 8634
 - Players don't shake anymore when they're tired. They just breathe
 - High fives fixed: one teammate stops in front of you and holds his hand still

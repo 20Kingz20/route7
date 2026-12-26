@@ -1,44 +1,40 @@
 {
- "build": "8634",
- "size": 224610056,
- "sha256": "3b85c504edadcb5e605f9e3839593d4cd761cb97a7096d119cc6c93aaac535af",
+ "build": "8635",
+ "size": 224648388,
+ "sha256": "315a70e5dc506389ae160b4ed01d8149fc7dd12ae91e559b3ec71d6400a2d119",
  "parts": [
   {
-   "file": "parts/8634-00.bin",
+   "file": "parts/8635-00.bin",
    "size": 41943040,
-   "sha256": "4c780139504e5920b3efdc7e0ca1740f9187e342b651fd6a482fdfcee1743436"
+   "sha256": "8122d5eb2c873f4d91667cdd42134e8914693a9033fba3bc6089d2841f06f78d"
   },
   {
-   "file": "parts/8634-01.bin",
+   "file": "parts/8635-01.bin",
    "size": 41943040,
-   "sha256": "980bf8d6fc1bec5f1c40a987d431c1a7bd5b96847b09a0070e85d47d3ef0a1dc"
+   "sha256": "bb029be126ed39055d03b100b05c2d868c9d7345f417e494de8cc36f631943f7"
   },
   {
-   "file": "parts/8634-02.bin",
+   "file": "parts/8635-02.bin",
    "size": 41943040,
-   "sha256": "90f1de352fb05a1accc8effa5af67b52295a7ae3cb1ed2b9928ce7bb9a4b4337"
+   "sha256": "99114a79dac75f72592048eca2a4180fb6e93e906f3ed3f72a06f06e85aab370"
   },
   {
-   "file": "parts/8634-03.bin",
+   "file": "parts/8635-03.bin",
    "size": 41943040,
-   "sha256": "b21756b73de9336950f17746ebcda36d322bd8b752c543e56eb6af24ee6c932d"
+   "sha256": "e4a84bf5f3fcabca8b824f1a9c1da29846214de53cd7e39d57ae5f04ce6bcdd1"
   },
   {
-   "file": "parts/8634-04.bin",
+   "file": "parts/8635-04.bin",
    "size": 41943040,
-   "sha256": "2f957f0081c07ca24bb49317f16cba3ec4bba413981a35e5e91fccdc6def17cd"
+   "sha256": "34eebe766f310170382e91c18060e383b8fd0c1504af1c39c1ab65742bd1fefe"
   },
   {
-   "file": "parts/8634-05.bin",
-   "size": 14894856,
-   "sha256": "c3318bad16b37e6f0c39e103c8d3829168e065049180ba779594be91b2e8626d"
+   "file": "parts/8635-05.bin",
+   "size": 14933188,
+   "sha256": "7257c92934f79b1451b75cfb43e0cbf5d0e330c719f143b0e2cd0e5d8766d036"
   }
  ],
  "new": [
-  "Players don't shake anymore when they're tired. They just breathe",
-  "High fives fixed: one teammate stops in front of you and holds his hand still",
-  "Refs on the field in college games. They signal touchdowns, first downs and incomplete passes",
-  "Chain gang on the sideline in college games: two sticks, a real chain and the down box, and they move with the ball",
-  "Everything outside the college stadiums is rebuilt: mountains, trees, cities, bridges, lighthouses, waterfalls and all the big landmarks"
+  "Turf beads: little black rubber beads fly up when you push off, land, or hit the ground hard. Bots kick them up when they run, cut and fall, and the ball does too"
  ]
 }

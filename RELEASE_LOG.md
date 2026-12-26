@@ -462,3 +462,10 @@ What Claude did:
 
 Checks (in Unity on the PC): college life, refs and chains 135 of 135, career 153 of 153, all 54 stadiums 116 of 116, 7v7 rules 63 of 63.
 Not checked: not played on a headset yet, and Quest speed was not measured. Stadiums are 118,085 to 188,199 triangles.
+
+## Build 8635 (Dec 26, 2026)
+What Claude did:
+- Turf beads: little black rubber beads fly up when you push off, land, or hit the ground hard. Bots kick them up when they run, cut and fall, and the ball does too
+
+Checks (in Unity on the PC): turf 6 of 6, 7v7 rules 63 of 63.
+Not checked: not played on a headset yet, and Quest speed was not measured. At most 700 beads at once, only near you.
