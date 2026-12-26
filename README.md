@@ -8,6 +8,19 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8623
+- You can cause fumbles: hit the runner hard, or swing at the ball without squeezing grip
+- Hard hits send him flying back
+- Run people over when you have the ball: go fast and get low
+- Break up passes: hit the ball in the air, or hit him right as he catches it
+- Linemen really block you now. You can't run through them. Hit their arms away to get free
+- Every college has its own offense (WING T, AIR RAID, POWER I and more), its own defense, a star and a weak spot
+- New SCOUTING page in MY CAREER: how they play, who to watch, how to beat them
+- The crowd cheers the whole time you're running and gets wilder the longer you go
+- Players look alive: they turn their heads, lean, push off the ground, get tired and celebrate
+- After a big play your team runs over to you. Hit a hand for a high five
+- Players jump about as high as you do to get the ball, in 7v7 too
+
 ### What's new in 8620
 - Receivers: pull trigger to call for the ball and the QB looks for you first
 

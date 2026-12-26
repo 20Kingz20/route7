@@ -1,62 +1,50 @@
 {
- "build": "8620",
- "size": 221527490,
- "sha256": "5c46744fbaae35c3a0725bcbc21d820cfd1bd409ab6355090b7abb0370d48a17",
+ "build": "8623",
+ "size": 221651366,
+ "sha256": "2a7501a7b0d46a240b50cc7d51a062d59f8912d84cdfa03c386727dd95d554cf",
  "parts": [
   {
-   "file": "parts/8620-00.bin",
+   "file": "parts/8623-00.bin",
    "size": 41943040,
-   "sha256": "8b954140ef12bf18ba3b04275c9a523481529471b4efcbeffb70e1a911a9cfee"
+   "sha256": "a02b237a17d5827a603d4ae75e072dc9c762afa210fac5933d75ab7136b984e2"
   },
   {
-   "file": "parts/8620-01.bin",
+   "file": "parts/8623-01.bin",
    "size": 41943040,
-   "sha256": "558148019100cef4a193d0644c7635776fc100f0cb6bb2e20a57de3942c8ab1a"
+   "sha256": "f612deffef9dcc33f9ce846e0f927ad52af3ed118622603702a2908188aeb99d"
   },
   {
-   "file": "parts/8620-02.bin",
+   "file": "parts/8623-02.bin",
    "size": 41943040,
-   "sha256": "766a18c2f925989edd85e5891a4a5732391e7aef913972f3f60bcbae87a7b189"
+   "sha256": "4f90100da53a3009b38d10cf45e66e3fbf161d347482d7c892a2c29af3256ba1"
   },
   {
-   "file": "parts/8620-03.bin",
+   "file": "parts/8623-03.bin",
    "size": 41943040,
-   "sha256": "37efa044b0d57ecb4c70f57f1aa8ed7cce4ae3db3723f4f67116fce80e1660c3"
+   "sha256": "2fe293e5d8e6d2c987035d0bfbeb6191b6d1f9755239c46d1a0e6b738583d222"
   },
   {
-   "file": "parts/8620-04.bin",
+   "file": "parts/8623-04.bin",
    "size": 41943040,
-   "sha256": "89e355caec3bd985fefc002d3f5852cd8d3c07856951edab81bcbeefad1bfaed"
+   "sha256": "ac9672b0e7a5fa9140fc2f8010ab300c73206ea355f2c589d395911f073c621b"
   },
   {
-   "file": "parts/8620-05.bin",
-   "size": 11812290,
-   "sha256": "1b0ea0612c1413518f9ddc316239e5d0678e0b5457843da60ad53791556c377a"
+   "file": "parts/8623-05.bin",
+   "size": 11936166,
+   "sha256": "820bcadd238d7b4aaa6fc758935303b1d6f7d563b69ec8e878d6450b62446899"
   }
  ],
  "new": [
-  "Receivers: pull trigger to call for the ball and the QB looks for you first",
-  "All 54 college stadiums are different now: domes, open ends, tent roofs, mountains, canyons, beaches and cities outside, black fields, teal fields, and a big landmark at almost every one",
-  "Every division is harder than the one below. D3 is easy, D2 is a fair fight, D1 is tough",
-  "College players are a lot smarter: man, zone, press and blitz on defense, better angles to the runner, and they notice when you keep calling the same play",
-  "College players use their hands: blocking, fighting off blocks, pressing at the line, reaching for the runner, waving when they're open, celebrating",
-  "FUMBLES on big hits. Anybody can pick it up, you too. Keep two hands on the ball and it hardly ever comes out. On defense, slap the ball loose",
-  "Helmets fly off on big hits sometimes, yours too",
-  "TUTORIAL: learn to run, turn, hold, throw and catch by doing it, with the button to press lit up. Then how scoring, offense, defense and college work. About 3 minutes, and you get 250 coins the first time",
-  "New players get asked if they want it. Everybody else: press TUTORIAL in PRACTICE",
-  "Lost? Press the ? at the top of any menu page. It tells you what that page is for",
-  "No college offer? WALK ON. Go to MY CAREER, pick any D3 school and play one half for them. Get a C+ or better and you're on the team. If not, try again right away",
-  "Walk-ons get XP but no NIL money. Three good games and the coach gives you a real offer, then you get paid",
-  "College stadiums rebuilt: D1 is huge (three decks and a roof), D2 is medium, D3 is small with trees around it",
-  "New scoreboards with a live camera, fan cam, moving signs, flags and fireworks, and the crowd goes crazy on big plays",
-  "Pick your play in the huddle: 8 plays on a board in front of you",
-  "QBs throw better: they step up, lead you, and throw it away when nobody is open",
-  "Block and press with your hands: jam a receiver at the line, or put a man on the ground",
-  "Everyone in a college game is your height",
-  "NIL money for every career game, with no limit. Play better, get paid more",
-  "Career games give XP too, so your level and OVR go up",
-  "Coaches from better schools send you DMs and offers when you play well",
-  "Name tags redone: cleaner plates and sharper letters",
-  "BLACK CROW set is out of the shop"
+  "You can cause fumbles: hit the runner hard, or swing at the ball without squeezing grip",
+  "Hard hits send him flying back",
+  "Run people over when you have the ball: go fast and get low",
+  "Break up passes: hit the ball in the air, or hit him right as he catches it",
+  "Linemen really block you now. You can't run through them. Hit their arms away to get free",
+  "Every college has its own offense (WING T, AIR RAID, POWER I and more), its own defense, a star and a weak spot",
+  "New SCOUTING page in MY CAREER: how they play, who to watch, how to beat them",
+  "The crowd cheers the whole time you're running and gets wilder the longer you go",
+  "Players look alive: they turn their heads, lean, push off the ground, get tired and celebrate",
+  "After a big play your team runs over to you. Hit a hand for a high five",
+  "Players jump about as high as you do to get the ball, in 7v7 too"
  ]
 }

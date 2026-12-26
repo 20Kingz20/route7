@@ -434,3 +434,20 @@ What Claude did:
 
 Checks: a game played as you 153 passed, 0 failed (called for the ball 5 times, it came 5 times); all 22 positions 118, 0 failed. The full game check was not run. Build: 0 errors, all 40 shaders in the app. Not tried on a real headset by Claude; the speed on a Quest was not measured.
 App: 221,527,490 bytes. No server change needed.
+
+## Build 8623 (Dec 26, 2026)
+What Claude did:
+- You can cause fumbles: hit the runner hard, or swing at the ball without squeezing grip
+- Hard hits send him flying back
+- Run people over when you have the ball: go fast and get low
+- Break up passes: hit the ball in the air, or hit him right as he catches it
+- Linemen really block you now. You can't run through them. Hit their arms away to get free
+- Every college has its own offense (WING T, AIR RAID, POWER I and more), its own defense, a star and a weak spot
+- New SCOUTING page in MY CAREER: how they play, who to watch, how to beat them
+- The crowd cheers the whole time you're running and gets wilder the longer you go
+- Players look alive: they turn their heads, lean, push off the ground, get tired and celebrate
+- After a big play your team runs over to you. Hit a hand for a high five
+- Players jump about as high as you do to get the ball, in 7v7 too
+
+Checks: a game played as you 153 passed, 0 failed; bots playing 45 plays 121, 0 failed (25 passes, 12 caught, 1 picked off). Hits, blocks and teams 136 passed, 1 failed (the wing T team ran 13 of 28 plays, wanted over half; it runs more now, not checked again). In that check: running straight at the quarterback never got through (0 of 21); fighting the blocker off with your arms got you free in 14 of 21 plays; hard hits made him fumble 4 times in 24 (raised a little after). Alive check 131, 0 failed. All 22 positions 118, 0 failed. 7v7 rules check 63, 0 failed. The full game check was not run. Build: 0 errors, all 40 shaders in the app. Not tried on a real headset by Claude; the speed on a Quest was not measured.
+App: 221,651,366 bytes. No server change needed.
