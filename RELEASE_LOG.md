@@ -451,3 +451,14 @@ What Claude did:
 
 Checks: a game played as you 153 passed, 0 failed; bots playing 45 plays 121, 0 failed (25 passes, 12 caught, 1 picked off). Hits, blocks and teams 136 passed, 1 failed (the wing T team ran 13 of 28 plays, wanted over half; it runs more now, not checked again). In that check: running straight at the quarterback never got through (0 of 21); fighting the blocker off with your arms got you free in 14 of 21 plays; hard hits made him fumble 4 times in 24 (raised a little after). Alive check 131, 0 failed. All 22 positions 118, 0 failed. 7v7 rules check 63, 0 failed. The full game check was not run. Build: 0 errors, all 40 shaders in the app. Not tried on a real headset by Claude; the speed on a Quest was not measured.
 App: 221,651,366 bytes. No server change needed.
+
+## Build 8634 (Dec 26, 2026)
+What Claude did:
+- Players don't shake anymore when they're tired. They just breathe
+- High fives fixed: one teammate stops in front of you and holds his hand still
+- Refs on the field in college games. They signal touchdowns, first downs and incomplete passes
+- Chain gang on the sideline in college games: two sticks, a real chain and the down box, and they move with the ball
+- Everything outside the college stadiums is rebuilt: mountains, trees, cities, bridges, lighthouses, waterfalls and all the big landmarks
+
+Checks (in Unity on the PC): college life, refs and chains 135 of 135, career 153 of 153, all 54 stadiums 116 of 116, 7v7 rules 63 of 63.
+Not checked: not played on a headset yet, and Quest speed was not measured. Stadiums are 118,085 to 188,199 triangles.

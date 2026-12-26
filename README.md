@@ -8,6 +8,13 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8634
+- Players don't shake anymore when they're tired. They just breathe
+- High fives fixed: one teammate stops in front of you and holds his hand still
+- Refs on the field in college games. They signal touchdowns, first downs and incomplete passes
+- Chain gang on the sideline in college games: two sticks, a real chain and the down box, and they move with the ball
+- Everything outside the college stadiums is rebuilt: mountains, trees, cities, bridges, lighthouses, waterfalls and all the big landmarks
+
 ### What's new in 8623
 - You can cause fumbles: hit the runner hard, or swing at the ball without squeezing grip
 - Hard hits send him flying back

@@ -1,50 +1,44 @@
 {
- "build": "8623",
- "size": 221651366,
- "sha256": "2a7501a7b0d46a240b50cc7d51a062d59f8912d84cdfa03c386727dd95d554cf",
+ "build": "8634",
+ "size": 224610056,
+ "sha256": "3b85c504edadcb5e605f9e3839593d4cd761cb97a7096d119cc6c93aaac535af",
  "parts": [
   {
-   "file": "parts/8623-00.bin",
+   "file": "parts/8634-00.bin",
    "size": 41943040,
-   "sha256": "a02b237a17d5827a603d4ae75e072dc9c762afa210fac5933d75ab7136b984e2"
+   "sha256": "4c780139504e5920b3efdc7e0ca1740f9187e342b651fd6a482fdfcee1743436"
   },
   {
-   "file": "parts/8623-01.bin",
+   "file": "parts/8634-01.bin",
    "size": 41943040,
-   "sha256": "f612deffef9dcc33f9ce846e0f927ad52af3ed118622603702a2908188aeb99d"
+   "sha256": "980bf8d6fc1bec5f1c40a987d431c1a7bd5b96847b09a0070e85d47d3ef0a1dc"
   },
   {
-   "file": "parts/8623-02.bin",
+   "file": "parts/8634-02.bin",
    "size": 41943040,
-   "sha256": "4f90100da53a3009b38d10cf45e66e3fbf161d347482d7c892a2c29af3256ba1"
+   "sha256": "90f1de352fb05a1accc8effa5af67b52295a7ae3cb1ed2b9928ce7bb9a4b4337"
   },
   {
-   "file": "parts/8623-03.bin",
+   "file": "parts/8634-03.bin",
    "size": 41943040,
-   "sha256": "2fe293e5d8e6d2c987035d0bfbeb6191b6d1f9755239c46d1a0e6b738583d222"
+   "sha256": "b21756b73de9336950f17746ebcda36d322bd8b752c543e56eb6af24ee6c932d"
   },
   {
-   "file": "parts/8623-04.bin",
+   "file": "parts/8634-04.bin",
    "size": 41943040,
-   "sha256": "ac9672b0e7a5fa9140fc2f8010ab300c73206ea355f2c589d395911f073c621b"
+   "sha256": "2f957f0081c07ca24bb49317f16cba3ec4bba413981a35e5e91fccdc6def17cd"
   },
   {
-   "file": "parts/8623-05.bin",
-   "size": 11936166,
-   "sha256": "820bcadd238d7b4aaa6fc758935303b1d6f7d563b69ec8e878d6450b62446899"
+   "file": "parts/8634-05.bin",
+   "size": 14894856,
+   "sha256": "c3318bad16b37e6f0c39e103c8d3829168e065049180ba779594be91b2e8626d"
   }
  ],
  "new": [
-  "You can cause fumbles: hit the runner hard, or swing at the ball without squeezing grip",
-  "Hard hits send him flying back",
-  "Run people over when you have the ball: go fast and get low",
-  "Break up passes: hit the ball in the air, or hit him right as he catches it",
-  "Linemen really block you now. You can't run through them. Hit their arms away to get free",
-  "Every college has its own offense (WING T, AIR RAID, POWER I and more), its own defense, a star and a weak spot",
-  "New SCOUTING page in MY CAREER: how they play, who to watch, how to beat them",
-  "The crowd cheers the whole time you're running and gets wilder the longer you go",
-  "Players look alive: they turn their heads, lean, push off the ground, get tired and celebrate",
-  "After a big play your team runs over to you. Hit a hand for a high five",
-  "Players jump about as high as you do to get the ball, in 7v7 too"
+  "Players don't shake anymore when they're tired. They just breathe",
+  "High fives fixed: one teammate stops in front of you and holds his hand still",
+  "Refs on the field in college games. They signal touchdowns, first downs and incomplete passes",
+  "Chain gang on the sideline in college games: two sticks, a real chain and the down box, and they move with the ball",
+  "Everything outside the college stadiums is rebuilt: mountains, trees, cities, bridges, lighthouses, waterfalls and all the big landmarks"
  ]
 }
