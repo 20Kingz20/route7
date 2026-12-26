@@ -1,40 +1,44 @@
 {
- "build": "8635",
- "size": 224648388,
- "sha256": "315a70e5dc506389ae160b4ed01d8149fc7dd12ae91e559b3ec71d6400a2d119",
+ "build": "8637",
+ "size": 224679472,
+ "sha256": "bb62220e743dc2aef1b58b7f6899c5b5c058d53f169b73bec67ee8072a933b3c",
  "parts": [
   {
-   "file": "parts/8635-00.bin",
+   "file": "parts/8637-00.bin",
    "size": 41943040,
-   "sha256": "8122d5eb2c873f4d91667cdd42134e8914693a9033fba3bc6089d2841f06f78d"
+   "sha256": "99c48ce962bbe465cb6b32aba1f846c2ef504ee728a7b91a3390b4ce988d95c5"
   },
   {
-   "file": "parts/8635-01.bin",
+   "file": "parts/8637-01.bin",
    "size": 41943040,
-   "sha256": "bb029be126ed39055d03b100b05c2d868c9d7345f417e494de8cc36f631943f7"
+   "sha256": "ef771ec590fd611567519fdf859608ff7b299aee2f8c281c9165fe056895ca9b"
   },
   {
-   "file": "parts/8635-02.bin",
+   "file": "parts/8637-02.bin",
    "size": 41943040,
-   "sha256": "99114a79dac75f72592048eca2a4180fb6e93e906f3ed3f72a06f06e85aab370"
+   "sha256": "666fe125575e5562329e3128b01c0c36029bcb0736971c65199ece8a75e8b375"
   },
   {
-   "file": "parts/8635-03.bin",
+   "file": "parts/8637-03.bin",
    "size": 41943040,
-   "sha256": "e4a84bf5f3fcabca8b824f1a9c1da29846214de53cd7e39d57ae5f04ce6bcdd1"
+   "sha256": "0b080c6f13be77e16f13d726df944f2679378e94ef515512c036d0544626e831"
   },
   {
-   "file": "parts/8635-04.bin",
+   "file": "parts/8637-04.bin",
    "size": 41943040,
-   "sha256": "34eebe766f310170382e91c18060e383b8fd0c1504af1c39c1ab65742bd1fefe"
+   "sha256": "e4180c6a6e69aaad71dabb174a0d280bfb9cf19d365934df37a2399f5acb3006"
   },
   {
-   "file": "parts/8635-05.bin",
-   "size": 14933188,
-   "sha256": "7257c92934f79b1451b75cfb43e0cbf5d0e330c719f143b0e2cd0e5d8766d036"
+   "file": "parts/8637-05.bin",
+   "size": 14964272,
+   "sha256": "6d70a3210620fd2dea3b6be7bb2aa6ce1371ef777e4eb124b470d56ee4767e3e"
   }
  ],
  "new": [
-  "Turf beads: little black rubber beads fly up when you push off, land, or hit the ground hard. Bots kick them up when they run, cut and fall, and the ball does too"
+  "College kickoffs: games, second halves and every score start with a real kickoff. When they kick to you, stand in the gold ring, squeeze grip to catch it and run it back",
+  "College punts and punt returns. Trigger = fair catch",
+  "After a touchdown in college you pick: kick it for 1, or go for 2 from the 3",
+  "Blue line where the ball is, yellow line for the first down, \"2ND & 7\" on the grass, and markers on both sidelines",
+  "You can spin the ball between plays in college: tap B or Y, flick your wrist, let go of grip"
  ]
 }

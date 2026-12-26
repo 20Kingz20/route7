@@ -8,6 +8,13 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8637
+- College kickoffs: games, second halves and every score start with a real kickoff. When they kick to you, stand in the gold ring, squeeze grip to catch it and run it back
+- College punts and punt returns. Trigger = fair catch
+- After a touchdown in college you pick: kick it for 1, or go for 2 from the 3
+- Blue line where the ball is, yellow line for the first down, "2ND & 7" on the grass, and markers on both sidelines
+- You can spin the ball between plays in college: tap B or Y, flick your wrist, let go of grip
+
 ### What's new in 8635
 - Turf beads: little black rubber beads fly up when you push off, land, or hit the ground hard. Bots kick them up when they run, cut and fall, and the ball does too
 

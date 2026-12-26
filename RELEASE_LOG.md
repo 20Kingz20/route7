@@ -469,3 +469,14 @@ What Claude did:
 
 Checks (in Unity on the PC): turf 6 of 6, 7v7 rules 63 of 63.
 Not checked: not played on a headset yet, and Quest speed was not measured. At most 700 beads at once, only near you.
+
+## Build 8637 (Dec 26, 2026)
+What Claude did:
+- College kickoffs: games, second halves and every score start with a real kickoff. When they kick to you, stand in the gold ring, squeeze grip to catch it and run it back
+- College punts and punt returns. Trigger = fair catch
+- After a touchdown in college you pick: kick it for 1, or go for 2 from the 3
+- Blue line where the ball is, yellow line for the first down, "2ND & 7" on the grass, and markers on both sidelines
+- You can spin the ball between plays in college: tap B or Y, flick your wrist, let go of grip
+
+Checks (in Unity on the PC): college kicks 135 of 135, a full bot game played to the end, nothing stuck.
+Not checked: not played on a headset yet, and Quest speed was not measured.
