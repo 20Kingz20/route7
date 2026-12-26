@@ -480,3 +480,16 @@ What Claude did:
 
 Checks (in Unity on the PC): college kicks 135 of 135, a full bot game played to the end, nothing stuck.
 Not checked: not played on a headset yet, and Quest speed was not measured.
+
+## Build 8640 (Dec 26, 2026)
+What Claude did:
+- Beef in college games: hit somebody hard, run him over or score on him and he gets mad. He walks over and gets in your face. Pull the trigger to talk back, or shove him. The refs break it up
+- Get him again later and you got even: extra coins after the game
+- Conference title games, 12 bowl games and a bigger championship. The teams meet around the trophy before kickoff. Win it and you grab the trophy and lift it, with gold paper and fireworks
+- Way bigger prizes: 200 coins for a conference title, 150 for a bowl, 600 for the championship, plus XP, and 75 more if you're the MVP
+- 32 plays in the huddle: your team's own, short throws, long throws and runs
+- Corners and safeties are a lot harder to pancake
+- The refs aren't giants any more, and the paper after a touchdown has its real colors
+
+Checks (in Unity on the PC): plays and pancakes 118 of 118, beef 118 of 118, title games 135 of 135, career 134 of 134, kicks 135 of 135, hits 137 of 137, a game played by you 153 of 153, a full bot game 121 of 121. Corners and safeties went down in about 8 of 100 hard hits, linemen in 37.
+Not checked: not played on a headset yet, and Quest speed was not measured.

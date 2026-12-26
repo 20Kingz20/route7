@@ -8,6 +8,15 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8640
+- Beef in college games: hit somebody hard, run him over or score on him and he gets mad. He walks over and gets in your face. Pull the trigger to talk back, or shove him. The refs break it up
+- Get him again later and you got even: extra coins after the game
+- Conference title games, 12 bowl games and a bigger championship. The teams meet around the trophy before kickoff. Win it and you grab the trophy and lift it, with gold paper and fireworks
+- Way bigger prizes: 200 coins for a conference title, 150 for a bowl, 600 for the championship, plus XP, and 75 more if you're the MVP
+- 32 plays in the huddle: your team's own, short throws, long throws and runs
+- Corners and safeties are a lot harder to pancake
+- The refs aren't giants any more, and the paper after a touchdown has its real colors
+
 ### What's new in 8637
 - College kickoffs: games, second halves and every score start with a real kickoff. When they kick to you, stand in the gold ring, squeeze grip to catch it and run it back
 - College punts and punt returns. Trigger = fair catch

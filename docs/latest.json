@@ -1,44 +1,46 @@
 {
- "build": "8637",
- "size": 224679472,
- "sha256": "bb62220e743dc2aef1b58b7f6899c5b5c058d53f169b73bec67ee8072a933b3c",
+ "build": "8640",
+ "size": 224782478,
+ "sha256": "14c04e911b93060152c8d1b3e524fc5fe8007d8d656c5cf1c3d5696891b21286",
  "parts": [
   {
-   "file": "parts/8637-00.bin",
+   "file": "parts/8640-00.bin",
    "size": 41943040,
-   "sha256": "99c48ce962bbe465cb6b32aba1f846c2ef504ee728a7b91a3390b4ce988d95c5"
+   "sha256": "751cebd3b105bf25fd2a9af39224424dbeb0012756babd887958fc242c0a1167"
   },
   {
-   "file": "parts/8637-01.bin",
+   "file": "parts/8640-01.bin",
    "size": 41943040,
-   "sha256": "ef771ec590fd611567519fdf859608ff7b299aee2f8c281c9165fe056895ca9b"
+   "sha256": "aaf2fba5e293efce0b3915124c1bde6b3ae72700a3f6585ba2216031a1ce5e5b"
   },
   {
-   "file": "parts/8637-02.bin",
+   "file": "parts/8640-02.bin",
    "size": 41943040,
-   "sha256": "666fe125575e5562329e3128b01c0c36029bcb0736971c65199ece8a75e8b375"
+   "sha256": "5102adced6e435f0fd0cd021b7e852fab7c7215d71638235261008622495e2c5"
   },
   {
-   "file": "parts/8637-03.bin",
+   "file": "parts/8640-03.bin",
    "size": 41943040,
-   "sha256": "0b080c6f13be77e16f13d726df944f2679378e94ef515512c036d0544626e831"
+   "sha256": "373cbbd208bc801646f2e41258a9ce8d26d901d5abfb888ac35e155ca3bc545f"
   },
   {
-   "file": "parts/8637-04.bin",
+   "file": "parts/8640-04.bin",
    "size": 41943040,
-   "sha256": "e4180c6a6e69aaad71dabb174a0d280bfb9cf19d365934df37a2399f5acb3006"
+   "sha256": "e2d18e5ecce7d368c094baa1572a7a7210e54f30c425274a7874e55e48a37421"
   },
   {
-   "file": "parts/8637-05.bin",
-   "size": 14964272,
-   "sha256": "6d70a3210620fd2dea3b6be7bb2aa6ce1371ef777e4eb124b470d56ee4767e3e"
+   "file": "parts/8640-05.bin",
+   "size": 15067278,
+   "sha256": "2dbaddd5f9b3b449c70e6c4b139ba3dc102439a5b0a9742df0d06b2f7541353c"
   }
  ],
  "new": [
-  "College kickoffs: games, second halves and every score start with a real kickoff. When they kick to you, stand in the gold ring, squeeze grip to catch it and run it back",
-  "College punts and punt returns. Trigger = fair catch",
-  "After a touchdown in college you pick: kick it for 1, or go for 2 from the 3",
-  "Blue line where the ball is, yellow line for the first down, \"2ND & 7\" on the grass, and markers on both sidelines",
-  "You can spin the ball between plays in college: tap B or Y, flick your wrist, let go of grip"
+  "Beef in college games: hit somebody hard, run him over or score on him and he gets mad. He walks over and gets in your face. Pull the trigger to talk back, or shove him. The refs break it up",
+  "Get him again later and you got even: extra coins after the game",
+  "Conference title games, 12 bowl games and a bigger championship. The teams meet around the trophy before kickoff. Win it and you grab the trophy and lift it, with gold paper and fireworks",
+  "Way bigger prizes: 200 coins for a conference title, 150 for a bowl, 600 for the championship, plus XP, and 75 more if you're the MVP",
+  "32 plays in the huddle: your team's own, short throws, long throws and runs",
+  "Corners and safeties are a lot harder to pancake",
+  "The refs aren't giants any more, and the paper after a touchdown has its real colors"
  ]
 }
