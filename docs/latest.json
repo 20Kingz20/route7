@@ -1,40 +1,43 @@
 {
- "build": "8617",
- "size": 221371754,
- "sha256": "d78bb022549be22accee6a7ab2aa07d268d462d2a351408d12f6bf577faa00e4",
+ "build": "8618",
+ "size": 221420774,
+ "sha256": "6ee4a070341995a08dc3f36ece93268b5aabed3d1cf750eed8416f1dae8e144e",
  "parts": [
   {
-   "file": "parts/8617-00.bin",
+   "file": "parts/8618-00.bin",
    "size": 41943040,
-   "sha256": "d152786d159924c36a179f6bdc4da4c2dd73a1305c19b28ea031a764229f766b"
+   "sha256": "b6c554ae815da1aac8a6161362ad5f05a39b8a82ce84463d7708856eb6045808"
   },
   {
-   "file": "parts/8617-01.bin",
+   "file": "parts/8618-01.bin",
    "size": 41943040,
-   "sha256": "d9068ee713d0abc5bc5ae079bf3c563c51c3f9b9ef602cfad16b1e22bcef87e3"
+   "sha256": "97e77cca9bd80ad75d4b523f3eb95ae6b62e983a23ae3d57f4676ab3e7cb281e"
   },
   {
-   "file": "parts/8617-02.bin",
+   "file": "parts/8618-02.bin",
    "size": 41943040,
-   "sha256": "aa42a9d8117b9398036a1ad1ca91e469e871e626e45b4854d55eb8af27ce1760"
+   "sha256": "5e90082b8cb003b5c92f30886f969e1f2c5963bdf75a21fa7d8cd63ae23be13d"
   },
   {
-   "file": "parts/8617-03.bin",
+   "file": "parts/8618-03.bin",
    "size": 41943040,
-   "sha256": "32274ca0683796583d2bde50b2397fdc9e171eae4b4bb028b4c9172f46a9680d"
+   "sha256": "77a82e2dce31e54c515d57bad0e3a548f5ba3f603125b8e079ff842184b58d6f"
   },
   {
-   "file": "parts/8617-04.bin",
+   "file": "parts/8618-04.bin",
    "size": 41943040,
-   "sha256": "96413f0acad3a1c33202aca83e0b43bdd1a3664db319d11c35cbff9ecdddf0cf"
+   "sha256": "d8157e9424341f86764410b2237f0216506b97fc3ecaddf0c1c3206cc7f24484"
   },
   {
-   "file": "parts/8617-05.bin",
-   "size": 11656554,
-   "sha256": "01b27307afb022735cad467e78898ebd2ab9d7ee1c9c1e750612a7effea9e448"
+   "file": "parts/8618-05.bin",
+   "size": 11705574,
+   "sha256": "f87fe1f32ec19cf5ac30926df8922f43b2d89fd5565178550cee2602a4945c2a"
   }
  ],
  "new": [
+  "TUTORIAL: learn to run, turn, hold, throw and catch by doing it, with the button to press lit up. Then how scoring, offense, defense and college work. About 3 minutes, and you get 250 coins the first time",
+  "New players get asked if they want it. Everybody else: press TUTORIAL in PRACTICE",
+  "Lost? Press the ? at the top of any menu page. It tells you what that page is for",
   "No college offer? WALK ON. Go to MY CAREER, pick any D3 school and play one half for them. Get a C+ or better and you're on the team. If not, try again right away",
   "Walk-ons get XP but no NIL money. Three good games and the coach gives you a real offer, then you get paid",
   "College stadiums rebuilt: D1 is huge (three decks and a roof), D2 is medium, D3 is small with trees around it",

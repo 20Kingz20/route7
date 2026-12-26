@@ -406,3 +406,12 @@ What Claude did:
 
 Checks: a game played as you, NIL money and WALK ON 153 passed, 0 failed; MY CAREER 134, 0 failed; recruiting 165, 0 failed. In the WALK ON check the scores and numbers were set by the test, nobody played a whole tryout by hand. The full game check was not run. Build: 0 errors, all 40 shaders in the app. Not tried on a real headset by Claude; the speed on a Quest was not measured.
 App: 221,371,754 bytes. No server change needed.
+
+## Build 8618 (Dec 25, 2026)
+What Claude did:
+- TUTORIAL: learn to run, turn, hold, throw and catch by doing it, with the button to press lit up. Then how scoring, offense, defense and college work. About 3 minutes, and you get 250 coins the first time
+- New players get asked if they want it. Everybody else: press TUTORIAL in PRACTICE
+- Lost? Press the ? at the top of any menu page. It tells you what that page is for
+
+Checks: the tutorial played with simulated hands, every step, and all the ? pages 166 passed, 0 failed; the whole menu 538 passed, 4 failed (four older checks that are out of date: two look for shop items in places that moved, one pressed during the unlock animation, one starts with the menu already open). The question for new players was tested by itself, not on a brand new account. The full game check was not run. Build: 0 errors, all 40 shaders in the app. Not tried on a real headset by Claude; the speed on a Quest was not measured.
+App: 221,420,774 bytes. No server change needed.

@@ -8,6 +8,11 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8618
+- TUTORIAL: learn to run, turn, hold, throw and catch by doing it, with the button to press lit up. Then how scoring, offense, defense and college work. About 3 minutes, and you get 250 coins the first time
+- New players get asked if they want it. Everybody else: press TUTORIAL in PRACTICE
+- Lost? Press the ? at the top of any menu page. It tells you what that page is for
+
 ### What's new in 8617
 - No college offer? WALK ON. Go to MY CAREER, pick any D3 school and play one half for them. Get a C+ or better and you're on the team. If not, try again right away
 - Walk-ons get XP but no NIL money. Three good games and the coach gives you a real offer, then you get paid
