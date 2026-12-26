@@ -8,6 +8,19 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8616
+- College stadiums rebuilt: D1 is huge (three decks and a roof), D2 is medium, D3 is small with trees around it
+- New scoreboards with a live camera, fan cam, moving signs, flags and fireworks, and the crowd goes crazy on big plays
+- Pick your play in the huddle: 8 plays on a board in front of you
+- QBs throw better: they step up, lead you, and throw it away when nobody is open
+- Block and press with your hands: jam a receiver at the line, or put a man on the ground
+- Everyone in a college game is your height
+- NIL money for every career game, with no limit. Play better, get paid more
+- Career games give XP too, so your level and OVR go up
+- Coaches from better schools send you DMs and offers when you play well
+- Name tags redone: cleaner plates and sharper letters
+- BLACK CROW set is out of the shop
+
 ### What's new in 8610
 - New set: BLACK CROW. A jersey, cap, gloves and towel with a red-eyed crow and wings made of blades. In the shop for coins
 - 10 more name tags, and all of them move: BLACK CROW, HIGH VOLTAGE, SLIME TIME, GLITCHED, RAINY NIGHT, BIG WAVE, LED BOARD, LASER SHOW, SMOKE SHOW, CAMO SHIFT

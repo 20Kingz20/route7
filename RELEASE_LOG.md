@@ -381,3 +381,20 @@ What Claude did:
 
 Checks: name tags, EXTRAS and BLACK CROW 149 passed, 0 failed; the older sets 121, 0 failed. After those checks the edge of the SMOKE SHOW tag was made softer and only looked at outside the game. The full game check was not run. Build: 0 errors, all 38 shaders in the app. Not tried on a real headset by Claude; the speed on a Quest was not measured.
 App: 220,846,940 bytes. Players on an older build see the CLASSIC tag and other gear in place of the new things. No server change needed.
+
+## Build 8616 (Dec 25, 2026)
+What Claude did:
+- College stadiums rebuilt: D1 is huge (three decks and a roof), D2 is medium, D3 is small with trees around it
+- New scoreboards with a live camera, fan cam, moving signs, flags and fireworks, and the crowd goes crazy on big plays
+- Pick your play in the huddle: 8 plays on a board in front of you
+- QBs throw better: they step up, lead you, and throw it away when nobody is open
+- Block and press with your hands: jam a receiver at the line, or put a man on the ground
+- Everyone in a college game is your height
+- NIL money for every career game, with no limit. Play better, get paid more
+- Career games give XP too, so your level and OVR go up
+- Coaches from better schools send you DMs and offers when you play well
+- Name tags redone: cleaner plates and sharper letters
+- BLACK CROW set is out of the shop
+
+Checks: a game played as you, with NIL money, XP and coaches, 136 passed, 0 failed; all 22 positions 118, 0 failed; MY CAREER 134, 0 failed; name tags 147, 0 failed; the big stadiums, huddle, throwing and pushing 124, 0 failed, and a full bot game 121, 0 failed (those two ran before the NIL money was added). The full game check was not run. Build: 0 errors, all 40 shaders in the app. Not tried on a real headset by Claude; the speed on a Quest was not measured, and the stadiums are much bigger than in 8610.
+App: 221,350,870 bytes. Same height is only for college games, not 7v7. Players on an older build see the CLASSIC tag in place of the new ones. No server change needed.

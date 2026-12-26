@@ -1,41 +1,50 @@
 {
- "build": "8610",
- "size": 220846940,
- "sha256": "10eef8638e43324b35162f957aaf4db3720d96d509e8ab5cf78f56da827cff55",
+ "build": "8616",
+ "size": 221350870,
+ "sha256": "bb4a545616bd897ad045f91269cdb3ac31dfc2fb40ce1bcdd8087a74f1aa8a59",
  "parts": [
   {
-   "file": "parts/8610-00.bin",
+   "file": "parts/8616-00.bin",
    "size": 41943040,
-   "sha256": "94fbede2635c2cb8f85800531185fb61a024372814fcd5a95cae15b619f335f3"
+   "sha256": "83c3a91466fb1cf0a8d9f90a477a41ff981e078605ce7d02389f62f8d9dba107"
   },
   {
-   "file": "parts/8610-01.bin",
+   "file": "parts/8616-01.bin",
    "size": 41943040,
-   "sha256": "1949308a0fa5207d576243babb32830fa61cd996bd8a7b6a98afee263a30d29b"
+   "sha256": "1af097acfbe92325836987c4702c914776554df0b5ddd1c158373811f5c5afd2"
   },
   {
-   "file": "parts/8610-02.bin",
+   "file": "parts/8616-02.bin",
    "size": 41943040,
-   "sha256": "6697f6a29c781658c2d797198b895a125b8c56b3a124a3863c64021ea6f054b8"
+   "sha256": "6890741f0631837188b240930cacfd9f69103ebe63664503964ac0930fd2b31d"
   },
   {
-   "file": "parts/8610-03.bin",
+   "file": "parts/8616-03.bin",
    "size": 41943040,
-   "sha256": "7844dfadf9369dffb7f038db91456dece91775814e4a7413430a7ab2eeb139d8"
+   "sha256": "4478dce2e8b8811a75b68e68242b833a5d1aa15cc6f2d3132ecc0b7f692d1caf"
   },
   {
-   "file": "parts/8610-04.bin",
+   "file": "parts/8616-04.bin",
    "size": 41943040,
-   "sha256": "5339ceae41fdd4487a6749bcdd455e2fcb11a26df39d50bffac7ac60cf77b1f4"
+   "sha256": "1a143c2a63c102a3ac66f4e5ec15c0805df3ee06bf2ed9c2e11da4ef5773e408"
   },
   {
-   "file": "parts/8610-05.bin",
-   "size": 11131740,
-   "sha256": "ddc125e09168c0f0df704060b72c06cc445de5cd454e7614f491f316f89bd8b2"
+   "file": "parts/8616-05.bin",
+   "size": 11635670,
+   "sha256": "e2b21bc2d8a78f898a24c406f58ffad1175559fa4fa07151811e302ab9604bf3"
   }
  ],
  "new": [
-  "New set: BLACK CROW. A jersey, cap, gloves and towel with a red-eyed crow and wings made of blades. In the shop for coins",
-  "10 more name tags, and all of them move: BLACK CROW, HIGH VOLTAGE, SLIME TIME, GLITCHED, RAINY NIGHT, BIG WAVE, LED BOARD, LASER SHOW, SMOKE SHOW, CAMO SHIFT"
+  "College stadiums rebuilt: D1 is huge (three decks and a roof), D2 is medium, D3 is small with trees around it",
+  "New scoreboards with a live camera, fan cam, moving signs, flags and fireworks, and the crowd goes crazy on big plays",
+  "Pick your play in the huddle: 8 plays on a board in front of you",
+  "QBs throw better: they step up, lead you, and throw it away when nobody is open",
+  "Block and press with your hands: jam a receiver at the line, or put a man on the ground",
+  "Everyone in a college game is your height",
+  "NIL money for every career game, with no limit. Play better, get paid more",
+  "Career games give XP too, so your level and OVR go up",
+  "Coaches from better schools send you DMs and offers when you play well",
+  "Name tags redone: cleaner plates and sharper letters",
+  "BLACK CROW set is out of the shop"
  ]
 }
