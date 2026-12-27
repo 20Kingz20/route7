@@ -8,6 +8,12 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8645
+- Fixed: the crowd got super loud in fights and at the trophy party. The cheer was starting over and over on top of itself. Now it's one cheer at a time
+- College fights: drop somebody and you can keep punching him on the ground until the refs pull you off
+- Fixed: after a game was started again in the middle of a play, a bot could get stuck offside
+- SplatterVault voice is ready in the game: everybody hears each other in the locker room, and in a match you talk to your team (hold X). It turns on when the new server is up. Until then the normal ROUTE7 voice keeps working
+
 ### What's new in 8644
 - 7v7: hand fighting at the line. Cornerbacks sometimes come up and get their hands on you for a moment. Swat their hands away and you get free
 - Playing DB? Shove your man near the line to slow him down. One good jam a play

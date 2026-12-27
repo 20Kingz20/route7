@@ -531,3 +531,13 @@ What Claude did:
 
 Checks: against bots in Unity, a bot corner pressing you and you swatting him off passed.
 Not checked: you jamming a receiver (that test did not pass yet), real players online, and nothing was played on a headset. This build was put up early for a play test.
+
+## Build 8645 (Dec 26, 2026)
+What Claude did:
+- Fixed: the crowd got super loud in fights and at the trophy party. The cheer was starting over and over on top of itself. Now it's one cheer at a time
+- College fights: drop somebody and you can keep punching him on the ground until the refs pull you off
+- Fixed: after a game was started again in the middle of a play, a bot could get stuck offside
+- SplatterVault voice is ready in the game: everybody hears each other in the locker room, and in a match you talk to your team (hold X). It turns on when the new server is up. Until then the normal ROUTE7 voice keeps working
+
+Checks (in Unity on the PC): hand fighting and press 129 of 129 (you, bots and real players online), fights, ground punches and crowd sound 131 of 131, server and voice 191 of 191 (against a pretend SplatterVault).
+Not checked: voice with the real SplatterVault and real headsets, and nothing was played on a headset yet.

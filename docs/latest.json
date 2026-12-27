@@ -1,42 +1,43 @@
 {
- "build": "8644",
- "size": 224928010,
- "sha256": "c8de8a1c38e66d4205db3117875025b92b9c2cdcdc65c1b9e92f2f891d9edc0d",
+ "build": "8645",
+ "size": 224941778,
+ "sha256": "3e4bcd43a762d1f97b57f8f76c616b81947b3cf7c673923a261f641d7664f1df",
  "parts": [
   {
-   "file": "parts/8644-00.bin",
+   "file": "parts/8645-00.bin",
    "size": 41943040,
-   "sha256": "2c21931e9daf63f9d2e60e2aaaba3fc600037e98429eede0d272bcfd74da832c"
+   "sha256": "f152d04a179b308876c47255f1593a5d5ba1d912a4980b756614423af7965d62"
   },
   {
-   "file": "parts/8644-01.bin",
+   "file": "parts/8645-01.bin",
    "size": 41943040,
-   "sha256": "ea8bc2645bc3fe28ddea2be101bcd5c9e05a6d4f6fb7a43c5bb88faa8f712abd"
+   "sha256": "a9c2aadcabd98c9b0a510eb78ffd07dd85b34c00eed0f0e6ae06e092951995e6"
   },
   {
-   "file": "parts/8644-02.bin",
+   "file": "parts/8645-02.bin",
    "size": 41943040,
-   "sha256": "045093045d7c3e8eafd2e60db7fe5132fa3821130d20b86cfa84680542528fa4"
+   "sha256": "822ffcad0808ae86b8c170d756e5a704b813b955aade041468aff6ef5e564593"
   },
   {
-   "file": "parts/8644-03.bin",
+   "file": "parts/8645-03.bin",
    "size": 41943040,
-   "sha256": "19d13788962c64354ae5fd04557b29bad42cb0a397ac64ce66bb1e447d873c46"
+   "sha256": "7fe6e839c4b7c7353e289379cf5a05daacf008d3ea2aabb1b43a5af2302e934a"
   },
   {
-   "file": "parts/8644-04.bin",
+   "file": "parts/8645-04.bin",
    "size": 41943040,
-   "sha256": "66f1ff1a484195eced42904ec608db656f464f50eac9d0f77443f867950cebb8"
+   "sha256": "fe81e518fb9ce15cb9f4428a85277a3f8168daa8576cd0af3815ee1e66e39c22"
   },
   {
-   "file": "parts/8644-05.bin",
-   "size": 15212810,
-   "sha256": "a6c2ed1380788a0f1e9c31460eed35849bbe776170e23214edee744b8672e514"
+   "file": "parts/8645-05.bin",
+   "size": 15226578,
+   "sha256": "db2eebdae98db74b6ab640c1f4402f1ed9018075d68f95e2c84636e8b53d1bd5"
   }
  ],
  "new": [
-  "7v7: hand fighting at the line. Cornerbacks sometimes come up and get their hands on you for a moment. Swat their hands away and you get free",
-  "Playing DB? Shove your man near the line to slow him down. One good jam a play",
-  "It is made to work with real players online too, and it stops once the ball is in the air"
+  "Fixed: the crowd got super loud in fights and at the trophy party. The cheer was starting over and over on top of itself. Now it's one cheer at a time",
+  "College fights: drop somebody and you can keep punching him on the ground until the refs pull you off",
+  "Fixed: after a game was started again in the middle of a play, a bot could get stuck offside",
+  "SplatterVault voice is ready in the game: everybody hears each other in the locker room, and in a match you talk to your team (hold X). It turns on when the new server is up. Until then the normal ROUTE7 voice keeps working"
  ]
 }
