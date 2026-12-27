@@ -8,6 +8,11 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8661
+- 1v1 WAGERS: bet your coins on a 1v1. PRACTICE, CHALLENGE, then press WAGER at the top: 25, 50 or 100. He sees how much and has to say yes. You both put in the same and the winner gets it all
+- A draw or a called off 1v1: you both get your coins back. Leave after 3 reps and you lose them
+- You can bet up to 300 coins a day. A rematch is just for fun: challenge him again to bet again
+
 ### What's new in 8647
 - Fixed: jamming a real player didn't slow him down. Now his speed is gone for a bit and he gets pushed back a step
 - Your headset now tells his headset that you jammed him, so it counts even if his game saw you a moment late

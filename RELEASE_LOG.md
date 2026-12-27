@@ -553,3 +553,12 @@ What Claude did:
 Checks (in Unity on the PC): the jam with a pretend second headset: a player at full speed (5.5 m/s) is stopped, and keeps running without it. 7v7 rules 63 of 63.
 In the press run one check out of 133 looked too early (a bot was still pressing). The check was changed, not run again.
 Not checked: two real headsets over the internet.
+
+## Build 8661 (Dec 26, 2026)
+What Claude did:
+- 1v1 WAGERS: bet your coins on a 1v1. PRACTICE, CHALLENGE, then press WAGER at the top: 25, 50 or 100. He sees how much and has to say yes. You both put in the same and the winner gets it all
+- A draw or a called off 1v1: you both get your coins back. Leave after 3 reps and you lose them
+- You can bet up to 300 coins a day. A rematch is just for fun: challenge him again to bet again
+
+Checks (in Unity on the PC, with a pretend second headset): the whole 1v1 test with wagers: asking, saying yes, winning, losing, leaving, not enough coins, both asking at once, the game closed in the middle.
+Not checked: two real headsets over the internet.

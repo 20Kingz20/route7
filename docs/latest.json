@@ -1,44 +1,42 @@
 {
- "build": "8647",
- "size": 224953946,
- "sha256": "10844335d951c2eded82af9284942bb9ae3585a3a664cf81fe5dc52126ed20f8",
+ "build": "8661",
+ "size": 224962058,
+ "sha256": "f1fb3614140717c4ad9e91d4cbf8f208def6c4d1334f3b4be9dcfc3671c0b0c0",
  "parts": [
   {
-   "file": "parts/8647-00.bin",
+   "file": "parts/8661-00.bin",
    "size": 41943040,
-   "sha256": "d5d97299e77a855829abaf80581a2cc5fe93c39957c87ed87b64a1c11972664c"
+   "sha256": "7e6aef674cedf482bc63bbf4241fa229eaed470b5a67545228916e76768b58c9"
   },
   {
-   "file": "parts/8647-01.bin",
+   "file": "parts/8661-01.bin",
    "size": 41943040,
-   "sha256": "bcd42cb96608c1cd37cc0d000a9dcaa3568d821dca68f31fb99c0e3e408f1856"
+   "sha256": "fc5a7ac533c775aae47aa17420711cbc7180b5e4feb455578307657984405c45"
   },
   {
-   "file": "parts/8647-02.bin",
+   "file": "parts/8661-02.bin",
    "size": 41943040,
-   "sha256": "189d8330d0ade95eb27a5dfef7562f897d87b7b34ead4084676f0b370e7a642f"
+   "sha256": "962a4fe481f065b8095f56ccf3b37af1e4fd96a3e0983fbbfe11564f56c485ee"
   },
   {
-   "file": "parts/8647-03.bin",
+   "file": "parts/8661-03.bin",
    "size": 41943040,
-   "sha256": "5af40b56029436af53da7f3598ff6a30b9aff2e6da131030aaa94ab1b147dd47"
+   "sha256": "a360a4f1ab9496243b738198846ddd8a964b82d78aa16209d232214493dd03d8"
   },
   {
-   "file": "parts/8647-04.bin",
+   "file": "parts/8661-04.bin",
    "size": 41943040,
-   "sha256": "e0d15f5997cebff62f036f5e430f9965a5dcfd9db625803fd052be09fb306b2d"
+   "sha256": "5bfc22d23d045de20a4b7385487b5bead56cd20771480faae1b0c3c9db5ccf75"
   },
   {
-   "file": "parts/8647-05.bin",
-   "size": 15238746,
-   "sha256": "b579dc97b83ff19380219d5f5e3e113a3f4733e7b9842b77c47382e6985d8d33"
+   "file": "parts/8661-05.bin",
+   "size": 15246858,
+   "sha256": "2f614b8135bbd9f6e82cb894a5fe5a4df0f3655d97d8eae8d69b846101f514e4"
   }
  ],
  "new": [
-  "Fixed: jamming a real player didn't slow him down. Now his speed is gone for a bit and he gets pushed back a step",
-  "Your headset now tells his headset that you jammed him, so it counts even if his game saw you a moment late",
-  "Running arms don't count as a swat by accident any more. You have to swat up high at his hands",
-  "You can jam a little further down the field (up to 10 yards)",
-  "Fixed: 7v7 receivers sometimes missed easy low passes because they tried to go up for them. Now they only go up when the ball is high"
+  "1v1 WAGERS: bet your coins on a 1v1. PRACTICE, CHALLENGE, then press WAGER at the top: 25, 50 or 100. He sees how much and has to say yes. You both put in the same and the winner gets it all",
+  "A draw or a called off 1v1: you both get your coins back. Leave after 3 reps and you lose them",
+  "You can bet up to 300 coins a day. A rematch is just for fun: challenge him again to bet again"
  ]
 }
