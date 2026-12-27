@@ -493,3 +493,13 @@ What Claude did:
 
 Checks (in Unity on the PC): plays and pancakes 118 of 118, beef 118 of 118, title games 135 of 135, career 134 of 134, kicks 135 of 135, hits 137 of 137, a game played by you 153 of 153, a full bot game 121 of 121. Corners and safeties went down in about 8 of 100 hard hits, linemen in 37.
 Not checked: not played on a headset yet, and Quest speed was not measured.
+
+## Build 8641 (Dec 26, 2026)
+What Claude did:
+- Throw hands in college games: after the whistle, make a fist (grip) and swing. He puts his guard up and swings back. Hands in front of your face = block, or move your head
+- Both teams run over and shove each other. The refs sprint in, break it up and throw flags on both teams
+- Land enough and he goes down. His helmet can come off
+- Slams: grab somebody with both hands (both grips), lift him up and throw him down. Do it to the man with the ball and that's the tackle
+
+Checks (in Unity on the PC): fights and slams 125 of 125, a game played by you 153 of 153, hits 137 of 137.
+Not checked: not played on a headset yet, and Quest speed was not measured.

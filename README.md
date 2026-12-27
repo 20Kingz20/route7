@@ -8,6 +8,12 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8641
+- Throw hands in college games: after the whistle, make a fist (grip) and swing. He puts his guard up and swings back. Hands in front of your face = block, or move your head
+- Both teams run over and shove each other. The refs sprint in, break it up and throw flags on both teams
+- Land enough and he goes down. His helmet can come off
+- Slams: grab somebody with both hands (both grips), lift him up and throw him down. Do it to the man with the ball and that's the tackle
+
 ### What's new in 8640
 - Beef in college games: hit somebody hard, run him over or score on him and he gets mad. He walks over and gets in your face. Pull the trigger to talk back, or shove him. The refs break it up
 - Get him again later and you got even: extra coins after the game

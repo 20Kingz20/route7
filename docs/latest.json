@@ -1,46 +1,43 @@
 {
- "build": "8640",
- "size": 224782478,
- "sha256": "14c04e911b93060152c8d1b3e524fc5fe8007d8d656c5cf1c3d5696891b21286",
+ "build": "8641",
+ "size": 224810430,
+ "sha256": "b26536c21227296884fdf213abe0c8edd93eeedcc308ed99b385a2cc7913b3b2",
  "parts": [
   {
-   "file": "parts/8640-00.bin",
+   "file": "parts/8641-00.bin",
    "size": 41943040,
-   "sha256": "751cebd3b105bf25fd2a9af39224424dbeb0012756babd887958fc242c0a1167"
+   "sha256": "1f6b6b835bd5c03a6b69361f12919a25d8e25045b29a6b181894aa7c297735f5"
   },
   {
-   "file": "parts/8640-01.bin",
+   "file": "parts/8641-01.bin",
    "size": 41943040,
-   "sha256": "aaf2fba5e293efce0b3915124c1bde6b3ae72700a3f6585ba2216031a1ce5e5b"
+   "sha256": "8eac957f4c78aef791bae4e7b57c851ad119277412647f0295b973e6107571aa"
   },
   {
-   "file": "parts/8640-02.bin",
+   "file": "parts/8641-02.bin",
    "size": 41943040,
-   "sha256": "5102adced6e435f0fd0cd021b7e852fab7c7215d71638235261008622495e2c5"
+   "sha256": "2825223f2a9eddd1afc3ff144c1171352a8c86dea499c0ea9045e895c5b796c9"
   },
   {
-   "file": "parts/8640-03.bin",
+   "file": "parts/8641-03.bin",
    "size": 41943040,
-   "sha256": "373cbbd208bc801646f2e41258a9ce8d26d901d5abfb888ac35e155ca3bc545f"
+   "sha256": "99514f90e2245171736b950894d7835c8e33ec6b8478f5875c023b7601d49092"
   },
   {
-   "file": "parts/8640-04.bin",
+   "file": "parts/8641-04.bin",
    "size": 41943040,
-   "sha256": "e2d18e5ecce7d368c094baa1572a7a7210e54f30c425274a7874e55e48a37421"
+   "sha256": "a24449087f2d0dc424b8c228595418c1103a10da7d1b01e161b77199e9e13481"
   },
   {
-   "file": "parts/8640-05.bin",
-   "size": 15067278,
-   "sha256": "2dbaddd5f9b3b449c70e6c4b139ba3dc102439a5b0a9742df0d06b2f7541353c"
+   "file": "parts/8641-05.bin",
+   "size": 15095230,
+   "sha256": "ef0e3a838b798a7ec328ad13e7f208e5c1da37036c3fa9c2b0a1902bbb902f0d"
   }
  ],
  "new": [
-  "Beef in college games: hit somebody hard, run him over or score on him and he gets mad. He walks over and gets in your face. Pull the trigger to talk back, or shove him. The refs break it up",
-  "Get him again later and you got even: extra coins after the game",
-  "Conference title games, 12 bowl games and a bigger championship. The teams meet around the trophy before kickoff. Win it and you grab the trophy and lift it, with gold paper and fireworks",
-  "Way bigger prizes: 200 coins for a conference title, 150 for a bowl, 600 for the championship, plus XP, and 75 more if you're the MVP",
-  "32 plays in the huddle: your team's own, short throws, long throws and runs",
-  "Corners and safeties are a lot harder to pancake",
-  "The refs aren't giants any more, and the paper after a touchdown has its real colors"
+  "Throw hands in college games: after the whistle, make a fist (grip) and swing. He puts his guard up and swings back. Hands in front of your face = block, or move your head",
+  "Both teams run over and shove each other. The refs sprint in, break it up and throw flags on both teams",
+  "Land enough and he goes down. His helmet can come off",
+  "Slams: grab somebody with both hands (both grips), lift him up and throw him down. Do it to the man with the ball and that's the tackle"
  ]
 }
