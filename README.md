@@ -8,6 +8,13 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8662
+- COLLEGE FIGHTS: he really feels it now. His head whips the way you punch, a body shot folds him over, his hands fly open, he gets wobbly, and he drops the way you hit him. Hit him on the ground and he covers his face
+- SLAMS rebuilt: he lies flat across your two hands while you hold him, then hits the ground with real weight
+- Everybody in college falls with weight now: tackles, trucks, fights
+- BLACK FLASH: run over or knocked out, everything goes black and comes back slowly
+- INJURIES: beat a man up badly and an ambulance drives out of the tunnel. Medics roll him in, he gives a thumbs up, and a backup plays for him. It can also happen on a big hit in a play, but that's rare. Trigger = skip it
+
 ### What's new in 8661
 - 1v1 WAGERS: bet your coins on a 1v1. PRACTICE, CHALLENGE, then press WAGER at the top: 25, 50 or 100. He sees how much and has to say yes. You both put in the same and the winner gets it all
 - A draw or a called off 1v1: you both get your coins back. Leave after 3 reps and you lose them

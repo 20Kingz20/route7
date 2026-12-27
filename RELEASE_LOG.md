@@ -562,3 +562,14 @@ What Claude did:
 
 Checks (in Unity on the PC, with a pretend second headset): the whole 1v1 test with wagers: asking, saying yes, winning, losing, leaving, not enough coins, both asking at once, the game closed in the middle.
 Not checked: two real headsets over the internet.
+
+## Build 8662 (Dec 27, 2026)
+What Claude did:
+- COLLEGE FIGHTS: he really feels it now. His head whips the way you punch, a body shot folds him over, his hands fly open, he gets wobbly, and he drops the way you hit him. Hit him on the ground and he covers his face
+- SLAMS rebuilt: he lies flat across your two hands while you hold him, then hits the ground with real weight
+- Everybody in college falls with weight now: tackles, trucks, fights
+- BLACK FLASH: run over or knocked out, everything goes black and comes back slowly
+- INJURIES: beat a man up badly and an ambulance drives out of the tunnel. Medics roll him in, he gives a thumbs up, and a backup plays for him. It can also happen on a big hit in a play, but that's rare. Trigger = skip it
+
+Checks (in Unity on the PC, with a pretend headset): the fight, slam, blackout and ambulance test (140), the hits, blocks and tackles test (137), and a whole college game played (153). All passed.
+Not checked: a real headset. The rare injury on a big hit in a play was started by hand in the test, not waited for.

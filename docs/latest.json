@@ -1,42 +1,44 @@
 {
- "build": "8661",
- "size": 224962058,
- "sha256": "f1fb3614140717c4ad9e91d4cbf8f208def6c4d1334f3b4be9dcfc3671c0b0c0",
+ "build": "8662",
+ "size": 225025042,
+ "sha256": "32a835d3c4dffc17bccd0b4f1b1c6cd771b9642b2f752121c7e22ddba654e7d9",
  "parts": [
   {
-   "file": "parts/8661-00.bin",
+   "file": "parts/8662-00.bin",
    "size": 41943040,
-   "sha256": "7e6aef674cedf482bc63bbf4241fa229eaed470b5a67545228916e76768b58c9"
+   "sha256": "f494b625e482fe3aec3f04e818447a4f00b698cb3fcf5e1ede67599a86af32f5"
   },
   {
-   "file": "parts/8661-01.bin",
+   "file": "parts/8662-01.bin",
    "size": 41943040,
-   "sha256": "fc5a7ac533c775aae47aa17420711cbc7180b5e4feb455578307657984405c45"
+   "sha256": "60961875eb2ff29edb18d91eae4f685bfde13a427f0cdcebf8328f02af6a8fe3"
   },
   {
-   "file": "parts/8661-02.bin",
+   "file": "parts/8662-02.bin",
    "size": 41943040,
-   "sha256": "962a4fe481f065b8095f56ccf3b37af1e4fd96a3e0983fbbfe11564f56c485ee"
+   "sha256": "13880e2587a1580cd5e75f1ab93186f7ad7133b9bb21a3ff830eeb5859069605"
   },
   {
-   "file": "parts/8661-03.bin",
+   "file": "parts/8662-03.bin",
    "size": 41943040,
-   "sha256": "a360a4f1ab9496243b738198846ddd8a964b82d78aa16209d232214493dd03d8"
+   "sha256": "175d8e00ea83df10dcdbcd8fa990ae4ef28a999e47d81605c51458ec7b62e75f"
   },
   {
-   "file": "parts/8661-04.bin",
+   "file": "parts/8662-04.bin",
    "size": 41943040,
-   "sha256": "5bfc22d23d045de20a4b7385487b5bead56cd20771480faae1b0c3c9db5ccf75"
+   "sha256": "b4ae324737d28537898a44fe123b6b9c7ff3d8819bab2945ed57421a43bf45c0"
   },
   {
-   "file": "parts/8661-05.bin",
-   "size": 15246858,
-   "sha256": "2f614b8135bbd9f6e82cb894a5fe5a4df0f3655d97d8eae8d69b846101f514e4"
+   "file": "parts/8662-05.bin",
+   "size": 15309842,
+   "sha256": "8dadbbcc0dcd1e78dd7bfad2bc82c63c589a163a818a867e5e4fda1e51e2a7c1"
   }
  ],
  "new": [
-  "1v1 WAGERS: bet your coins on a 1v1. PRACTICE, CHALLENGE, then press WAGER at the top: 25, 50 or 100. He sees how much and has to say yes. You both put in the same and the winner gets it all",
-  "A draw or a called off 1v1: you both get your coins back. Leave after 3 reps and you lose them",
-  "You can bet up to 300 coins a day. A rematch is just for fun: challenge him again to bet again"
+  "COLLEGE FIGHTS: he really feels it now. His head whips the way you punch, a body shot folds him over, his hands fly open, he gets wobbly, and he drops the way you hit him. Hit him on the ground and he covers his face",
+  "SLAMS rebuilt: he lies flat across your two hands while you hold him, then hits the ground with real weight",
+  "Everybody in college falls with weight now: tackles, trucks, fights",
+  "BLACK FLASH: run over or knocked out, everything goes black and comes back slowly",
+  "INJURIES: beat a man up badly and an ambulance drives out of the tunnel. Medics roll him in, he gives a thumbs up, and a backup plays for him. It can also happen on a big hit in a play, but that's rare. Trigger = skip it"
  ]
 }
