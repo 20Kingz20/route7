@@ -503,3 +503,15 @@ What Claude did:
 
 Checks (in Unity on the PC): fights and slams 125 of 125, a game played by you 153 of 153, hits 137 of 137.
 Not checked: not played on a headset yet, and Quest speed was not measured.
+
+## Build 8642 (Dec 26, 2026)
+What Claude did:
+- NIL money: RECRUITING and MY CAREER now show the same number, and how much more you can make by playing well. After a game it shows both parts
+- College players have the body of their position. Linemen are huge with big bellies, corners and receivers are lean, runners are short and thick, linebackers and tight ends are strong. It changes when they go from offense to defense, and your own chest too
+- All new college helmets: a modern shape with ridges, vents, temple plates, long jaws and thicker face masks. Linemen get a full cage
+- Fights: when one starts, everybody on the field runs in and pairs up. Some throw punches, some wrestle, helmets fly. All five refs run in and pull them apart
+- Now and then two other players start a fight by themselves
+- It's easier to grab somebody for a slam
+
+Checks (in Unity on the PC): bodies and NIL 119 of 119, fights and slams 127 of 127, hits 137 of 137, a full bot game 121 of 121.
+Not checked: not played on a headset yet, and Quest speed was not measured. The new helmets have more detail up close.

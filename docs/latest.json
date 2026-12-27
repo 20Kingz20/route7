@@ -1,43 +1,45 @@
 {
- "build": "8641",
- "size": 224810430,
- "sha256": "b26536c21227296884fdf213abe0c8edd93eeedcc308ed99b385a2cc7913b3b2",
+ "build": "8642",
+ "size": 224886482,
+ "sha256": "fd617adace31dfcb261c9483da1fd65e94c7f92ebd2633f15e1603b082373880",
  "parts": [
   {
-   "file": "parts/8641-00.bin",
+   "file": "parts/8642-00.bin",
    "size": 41943040,
-   "sha256": "1f6b6b835bd5c03a6b69361f12919a25d8e25045b29a6b181894aa7c297735f5"
+   "sha256": "e33e302f89916a1e37993866392d34647420b3600159066f2f05bd9d98a0ffe7"
   },
   {
-   "file": "parts/8641-01.bin",
+   "file": "parts/8642-01.bin",
    "size": 41943040,
-   "sha256": "8eac957f4c78aef791bae4e7b57c851ad119277412647f0295b973e6107571aa"
+   "sha256": "6265d1a5d5e36907ec3007325405382acac6ba200fb7b1899f9cb14da6bec392"
   },
   {
-   "file": "parts/8641-02.bin",
+   "file": "parts/8642-02.bin",
    "size": 41943040,
-   "sha256": "2825223f2a9eddd1afc3ff144c1171352a8c86dea499c0ea9045e895c5b796c9"
+   "sha256": "c2411017974405e80ef78e915b63a94aee4e21691352d9a4376d82c5f8f62066"
   },
   {
-   "file": "parts/8641-03.bin",
+   "file": "parts/8642-03.bin",
    "size": 41943040,
-   "sha256": "99514f90e2245171736b950894d7835c8e33ec6b8478f5875c023b7601d49092"
+   "sha256": "080f315866f6984647be003efc41a5cb7835237761be009a2ae713d00578be47"
   },
   {
-   "file": "parts/8641-04.bin",
+   "file": "parts/8642-04.bin",
    "size": 41943040,
-   "sha256": "a24449087f2d0dc424b8c228595418c1103a10da7d1b01e161b77199e9e13481"
+   "sha256": "5f06effaa619e298ffc0f9d5d151babec391fd27ff761a1553e01ac20f250d3f"
   },
   {
-   "file": "parts/8641-05.bin",
-   "size": 15095230,
-   "sha256": "ef0e3a838b798a7ec328ad13e7f208e5c1da37036c3fa9c2b0a1902bbb902f0d"
+   "file": "parts/8642-05.bin",
+   "size": 15171282,
+   "sha256": "bc45cf29835c1db170e1a40c30c5595e3a4c5e23dd6a69d6a5fc3eee11425258"
   }
  ],
  "new": [
-  "Throw hands in college games: after the whistle, make a fist (grip) and swing. He puts his guard up and swings back. Hands in front of your face = block, or move your head",
-  "Both teams run over and shove each other. The refs sprint in, break it up and throw flags on both teams",
-  "Land enough and he goes down. His helmet can come off",
-  "Slams: grab somebody with both hands (both grips), lift him up and throw him down. Do it to the man with the ball and that's the tackle"
+  "NIL money: RECRUITING and MY CAREER now show the same number, and how much more you can make by playing well. After a game it shows both parts",
+  "College players have the body of their position. Linemen are huge with big bellies, corners and receivers are lean, runners are short and thick, linebackers and tight ends are strong. It changes when they go from offense to defense, and your own chest too",
+  "All new college helmets: a modern shape with ridges, vents, temple plates, long jaws and thicker face masks. Linemen get a full cage",
+  "Fights: when one starts, everybody on the field runs in and pairs up. Some throw punches, some wrestle, helmets fly. All five refs run in and pull them apart",
+  "Now and then two other players start a fight by themselves",
+  "It's easier to grab somebody for a slam"
  ]
 }

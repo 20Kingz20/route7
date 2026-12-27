@@ -8,6 +8,14 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8642
+- NIL money: RECRUITING and MY CAREER now show the same number, and how much more you can make by playing well. After a game it shows both parts
+- College players have the body of their position. Linemen are huge with big bellies, corners and receivers are lean, runners are short and thick, linebackers and tight ends are strong. It changes when they go from offense to defense, and your own chest too
+- All new college helmets: a modern shape with ridges, vents, temple plates, long jaws and thicker face masks. Linemen get a full cage
+- Fights: when one starts, everybody on the field runs in and pairs up. Some throw punches, some wrestle, helmets fly. All five refs run in and pull them apart
+- Now and then two other players start a fight by themselves
+- It's easier to grab somebody for a slam
+
 ### What's new in 8641
 - Throw hands in college games: after the whistle, make a fist (grip) and swing. He puts his guard up and swings back. Hands in front of your face = block, or move your head
 - Both teams run over and shove each other. The refs sprint in, break it up and throw flags on both teams
