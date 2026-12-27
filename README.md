@@ -8,6 +8,9 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8643
+- The turf beads are gone from 7v7. They still fly up in college games
+
 ### What's new in 8642
 - NIL money: RECRUITING and MY CAREER now show the same number, and how much more you can make by playing well. After a game it shows both parts
 - College players have the body of their position. Linemen are huge with big bellies, corners and receivers are lean, runners are short and thick, linebackers and tight ends are strong. It changes when they go from offense to defense, and your own chest too

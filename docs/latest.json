@@ -1,45 +1,40 @@
 {
- "build": "8642",
- "size": 224886482,
- "sha256": "fd617adace31dfcb261c9483da1fd65e94c7f92ebd2633f15e1603b082373880",
+ "build": "8643",
+ "size": 224885786,
+ "sha256": "b29d749c33b1d34928d812f91a6d16a3373a3790fa819b18596c9d2c2a4f8ed6",
  "parts": [
   {
-   "file": "parts/8642-00.bin",
+   "file": "parts/8643-00.bin",
    "size": 41943040,
-   "sha256": "e33e302f89916a1e37993866392d34647420b3600159066f2f05bd9d98a0ffe7"
+   "sha256": "b544a0835071b309ee394386c925772f31aa01ab58b1e63f6943fb332eb46f4c"
   },
   {
-   "file": "parts/8642-01.bin",
+   "file": "parts/8643-01.bin",
    "size": 41943040,
-   "sha256": "6265d1a5d5e36907ec3007325405382acac6ba200fb7b1899f9cb14da6bec392"
+   "sha256": "c3adfb2c048095b8b30c099418697c11215aae6530428f8d8ec50474ecf62eb8"
   },
   {
-   "file": "parts/8642-02.bin",
+   "file": "parts/8643-02.bin",
    "size": 41943040,
-   "sha256": "c2411017974405e80ef78e915b63a94aee4e21691352d9a4376d82c5f8f62066"
+   "sha256": "70ddc9b381fd55aaea911951b5dfbe28b7dc1fe9684f8d48c7b6338ef0145fff"
   },
   {
-   "file": "parts/8642-03.bin",
+   "file": "parts/8643-03.bin",
    "size": 41943040,
-   "sha256": "080f315866f6984647be003efc41a5cb7835237761be009a2ae713d00578be47"
+   "sha256": "b54fbdb51433b8a67d70fe72723929d62bee5fbf84d81e0c40adfadde5622390"
   },
   {
-   "file": "parts/8642-04.bin",
+   "file": "parts/8643-04.bin",
    "size": 41943040,
-   "sha256": "5f06effaa619e298ffc0f9d5d151babec391fd27ff761a1553e01ac20f250d3f"
+   "sha256": "7ade454d736095d04139cc4f8e1f5dbdde9c2ac7ce2229b5f19e598666302b96"
   },
   {
-   "file": "parts/8642-05.bin",
-   "size": 15171282,
-   "sha256": "bc45cf29835c1db170e1a40c30c5595e3a4c5e23dd6a69d6a5fc3eee11425258"
+   "file": "parts/8643-05.bin",
+   "size": 15170586,
+   "sha256": "921618f08da24463b9defd784b2c0e68888d7d85b0d887403eda1ebdb5ee01a6"
   }
  ],
  "new": [
-  "NIL money: RECRUITING and MY CAREER now show the same number, and how much more you can make by playing well. After a game it shows both parts",
-  "College players have the body of their position. Linemen are huge with big bellies, corners and receivers are lean, runners are short and thick, linebackers and tight ends are strong. It changes when they go from offense to defense, and your own chest too",
-  "All new college helmets: a modern shape with ridges, vents, temple plates, long jaws and thicker face masks. Linemen get a full cage",
-  "Fights: when one starts, everybody on the field runs in and pairs up. Some throw punches, some wrestle, helmets fly. All five refs run in and pull them apart",
-  "Now and then two other players start a fight by themselves",
-  "It's easier to grab somebody for a slam"
+  "The turf beads are gone from 7v7. They still fly up in college games"
  ]
 }

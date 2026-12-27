@@ -515,3 +515,10 @@ What Claude did:
 
 Checks (in Unity on the PC): bodies and NIL 119 of 119, fights and slams 127 of 127, hits 137 of 137, a full bot game 121 of 121.
 Not checked: not played on a headset yet, and Quest speed was not measured. The new helmets have more detail up close.
+
+## Build 8643 (Dec 26, 2026)
+What Claude did:
+- The turf beads are gone from 7v7. They still fly up in college games
+
+Checks (in Unity on the PC): turf 118 of 118 (nothing flies up on the 7v7 fields, it still does in college), fights and slams 127 of 127.
+Not checked: not played on a headset yet.
