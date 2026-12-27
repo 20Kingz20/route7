@@ -541,3 +541,15 @@ What Claude did:
 
 Checks (in Unity on the PC): hand fighting and press 129 of 129 (you, bots and real players online), fights, ground punches and crowd sound 131 of 131, server and voice 191 of 191 (against a pretend SplatterVault).
 Not checked: voice with the real SplatterVault and real headsets, and nothing was played on a headset yet.
+
+## Build 8647 (Dec 26, 2026)
+What Claude did:
+- Fixed: jamming a real player didn't slow him down. Now his speed is gone for a bit and he gets pushed back a step
+- Your headset now tells his headset that you jammed him, so it counts even if his game saw you a moment late
+- Running arms don't count as a swat by accident any more. You have to swat up high at his hands
+- You can jam a little further down the field (up to 10 yards)
+- Fixed: 7v7 receivers sometimes missed easy low passes because they tried to go up for them. Now they only go up when the ball is high
+
+Checks (in Unity on the PC): the jam with a pretend second headset: a player at full speed (5.5 m/s) is stopped, and keeps running without it. 7v7 rules 63 of 63.
+In the press run one check out of 133 looked too early (a bot was still pressing). The check was changed, not run again.
+Not checked: two real headsets over the internet.

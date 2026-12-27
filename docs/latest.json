@@ -1,43 +1,44 @@
 {
- "build": "8645",
- "size": 224941778,
- "sha256": "3e4bcd43a762d1f97b57f8f76c616b81947b3cf7c673923a261f641d7664f1df",
+ "build": "8647",
+ "size": 224953946,
+ "sha256": "10844335d951c2eded82af9284942bb9ae3585a3a664cf81fe5dc52126ed20f8",
  "parts": [
   {
-   "file": "parts/8645-00.bin",
+   "file": "parts/8647-00.bin",
    "size": 41943040,
-   "sha256": "f152d04a179b308876c47255f1593a5d5ba1d912a4980b756614423af7965d62"
+   "sha256": "d5d97299e77a855829abaf80581a2cc5fe93c39957c87ed87b64a1c11972664c"
   },
   {
-   "file": "parts/8645-01.bin",
+   "file": "parts/8647-01.bin",
    "size": 41943040,
-   "sha256": "a9c2aadcabd98c9b0a510eb78ffd07dd85b34c00eed0f0e6ae06e092951995e6"
+   "sha256": "bcd42cb96608c1cd37cc0d000a9dcaa3568d821dca68f31fb99c0e3e408f1856"
   },
   {
-   "file": "parts/8645-02.bin",
+   "file": "parts/8647-02.bin",
    "size": 41943040,
-   "sha256": "822ffcad0808ae86b8c170d756e5a704b813b955aade041468aff6ef5e564593"
+   "sha256": "189d8330d0ade95eb27a5dfef7562f897d87b7b34ead4084676f0b370e7a642f"
   },
   {
-   "file": "parts/8645-03.bin",
+   "file": "parts/8647-03.bin",
    "size": 41943040,
-   "sha256": "7fe6e839c4b7c7353e289379cf5a05daacf008d3ea2aabb1b43a5af2302e934a"
+   "sha256": "5af40b56029436af53da7f3598ff6a30b9aff2e6da131030aaa94ab1b147dd47"
   },
   {
-   "file": "parts/8645-04.bin",
+   "file": "parts/8647-04.bin",
    "size": 41943040,
-   "sha256": "fe81e518fb9ce15cb9f4428a85277a3f8168daa8576cd0af3815ee1e66e39c22"
+   "sha256": "e0d15f5997cebff62f036f5e430f9965a5dcfd9db625803fd052be09fb306b2d"
   },
   {
-   "file": "parts/8645-05.bin",
-   "size": 15226578,
-   "sha256": "db2eebdae98db74b6ab640c1f4402f1ed9018075d68f95e2c84636e8b53d1bd5"
+   "file": "parts/8647-05.bin",
+   "size": 15238746,
+   "sha256": "b579dc97b83ff19380219d5f5e3e113a3f4733e7b9842b77c47382e6985d8d33"
   }
  ],
  "new": [
-  "Fixed: the crowd got super loud in fights and at the trophy party. The cheer was starting over and over on top of itself. Now it's one cheer at a time",
-  "College fights: drop somebody and you can keep punching him on the ground until the refs pull you off",
-  "Fixed: after a game was started again in the middle of a play, a bot could get stuck offside",
-  "SplatterVault voice is ready in the game: everybody hears each other in the locker room, and in a match you talk to your team (hold X). It turns on when the new server is up. Until then the normal ROUTE7 voice keeps working"
+  "Fixed: jamming a real player didn't slow him down. Now his speed is gone for a bit and he gets pushed back a step",
+  "Your headset now tells his headset that you jammed him, so it counts even if his game saw you a moment late",
+  "Running arms don't count as a swat by accident any more. You have to swat up high at his hands",
+  "You can jam a little further down the field (up to 10 yards)",
+  "Fixed: 7v7 receivers sometimes missed easy low passes because they tried to go up for them. Now they only go up when the ball is high"
  ]
 }

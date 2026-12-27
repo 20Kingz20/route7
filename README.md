@@ -8,6 +8,13 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8647
+- Fixed: jamming a real player didn't slow him down. Now his speed is gone for a bit and he gets pushed back a step
+- Your headset now tells his headset that you jammed him, so it counts even if his game saw you a moment late
+- Running arms don't count as a swat by accident any more. You have to swat up high at his hands
+- You can jam a little further down the field (up to 10 yards)
+- Fixed: 7v7 receivers sometimes missed easy low passes because they tried to go up for them. Now they only go up when the ball is high
+
 ### What's new in 8645
 - Fixed: the crowd got super loud in fights and at the trophy party. The cheer was starting over and over on top of itself. Now it's one cheer at a time
 - College fights: drop somebody and you can keep punching him on the ground until the refs pull you off
