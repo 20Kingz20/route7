@@ -1,40 +1,42 @@
 {
- "build": "8643",
- "size": 224885786,
- "sha256": "b29d749c33b1d34928d812f91a6d16a3373a3790fa819b18596c9d2c2a4f8ed6",
+ "build": "8644",
+ "size": 224928010,
+ "sha256": "c8de8a1c38e66d4205db3117875025b92b9c2cdcdc65c1b9e92f2f891d9edc0d",
  "parts": [
   {
-   "file": "parts/8643-00.bin",
+   "file": "parts/8644-00.bin",
    "size": 41943040,
-   "sha256": "b544a0835071b309ee394386c925772f31aa01ab58b1e63f6943fb332eb46f4c"
+   "sha256": "2c21931e9daf63f9d2e60e2aaaba3fc600037e98429eede0d272bcfd74da832c"
   },
   {
-   "file": "parts/8643-01.bin",
+   "file": "parts/8644-01.bin",
    "size": 41943040,
-   "sha256": "c3adfb2c048095b8b30c099418697c11215aae6530428f8d8ec50474ecf62eb8"
+   "sha256": "ea8bc2645bc3fe28ddea2be101bcd5c9e05a6d4f6fb7a43c5bb88faa8f712abd"
   },
   {
-   "file": "parts/8643-02.bin",
+   "file": "parts/8644-02.bin",
    "size": 41943040,
-   "sha256": "70ddc9b381fd55aaea911951b5dfbe28b7dc1fe9684f8d48c7b6338ef0145fff"
+   "sha256": "045093045d7c3e8eafd2e60db7fe5132fa3821130d20b86cfa84680542528fa4"
   },
   {
-   "file": "parts/8643-03.bin",
+   "file": "parts/8644-03.bin",
    "size": 41943040,
-   "sha256": "b54fbdb51433b8a67d70fe72723929d62bee5fbf84d81e0c40adfadde5622390"
+   "sha256": "19d13788962c64354ae5fd04557b29bad42cb0a397ac64ce66bb1e447d873c46"
   },
   {
-   "file": "parts/8643-04.bin",
+   "file": "parts/8644-04.bin",
    "size": 41943040,
-   "sha256": "7ade454d736095d04139cc4f8e1f5dbdde9c2ac7ce2229b5f19e598666302b96"
+   "sha256": "66f1ff1a484195eced42904ec608db656f464f50eac9d0f77443f867950cebb8"
   },
   {
-   "file": "parts/8643-05.bin",
-   "size": 15170586,
-   "sha256": "921618f08da24463b9defd784b2c0e68888d7d85b0d887403eda1ebdb5ee01a6"
+   "file": "parts/8644-05.bin",
+   "size": 15212810,
+   "sha256": "a6c2ed1380788a0f1e9c31460eed35849bbe776170e23214edee744b8672e514"
   }
  ],
  "new": [
-  "The turf beads are gone from 7v7. They still fly up in college games"
+  "7v7: hand fighting at the line. Cornerbacks sometimes come up and get their hands on you for a moment. Swat their hands away and you get free",
+  "Playing DB? Shove your man near the line to slow him down. One good jam a play",
+  "It is made to work with real players online too, and it stops once the ball is in the air"
  ]
 }

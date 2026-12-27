@@ -8,6 +8,11 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8644
+- 7v7: hand fighting at the line. Cornerbacks sometimes come up and get their hands on you for a moment. Swat their hands away and you get free
+- Playing DB? Shove your man near the line to slow him down. One good jam a play
+- It is made to work with real players online too, and it stops once the ball is in the air
+
 ### What's new in 8643
 - The turf beads are gone from 7v7. They still fly up in college games
 

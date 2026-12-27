@@ -522,3 +522,12 @@ What Claude did:
 
 Checks (in Unity on the PC): turf 118 of 118 (nothing flies up on the 7v7 fields, it still does in college), fights and slams 127 of 127.
 Not checked: not played on a headset yet.
+
+## Build 8644 (Dec 26, 2026)
+What Claude did:
+- 7v7: hand fighting at the line. Cornerbacks sometimes come up and get their hands on you for a moment. Swat their hands away and you get free
+- Playing DB? Shove your man near the line to slow him down. One good jam a play
+- It is made to work with real players online too, and it stops once the ball is in the air
+
+Checks: against bots in Unity, a bot corner pressing you and you swatting him off passed.
+Not checked: you jamming a receiver (that test did not pass yet), real players online, and nothing was played on a headset. This build was put up early for a play test.
