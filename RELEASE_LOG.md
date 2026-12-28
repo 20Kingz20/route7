@@ -646,3 +646,15 @@ What Claude did:
 
 Checks: party lab 150 checks, 0 failed (both basketball games played to the end by a pretend player, dunk and hang, steal, block, talking, what trouble costs, cup toss, ping pong, dancing, pool, leaving again), all 135 voice lines are there, the pictures were looked at.
 NOT tested: nobody has worn it on a headset (how smooth the party runs with 43 people, how a real throw feels), nobody has listened to the voices or the music, LIV's camera has not been started.
+
+## Build 8686 (Dec 28, 2026)
+What Claude did:
+- THE PARTY, REDONE: the music is way quieter and gets softer as you walk away from the speakers. There's a MUSIC button under LEAVE: off, low, normal or loud
+- All the party stuff is new: DJ booth, food bar, couches, fire pit chairs, cup table, ping pong table, pool chairs and more
+- The people are alive: they walk around, sit, eat, dance, take pictures, jump in the pool and talk to each other out loud when you're near. Hold your hand up and somebody gives you a high five
+- Marcus, TJ and Ace shoot around on the court, and they pass to you if you step on it. Two people play each table until you walk up, then they make room for you
+- Fixed: the party could freeze, and your hands with it
+- TEST, joystick running: SETTINGS > CONTROLS > "Joystick running (test)". The left stick picks where you go, pumping your arms makes you faster, and throwing both hands up makes you jump. Flip the stick to plant and cut. It's off until you turn it on, and it never works in a match with real people
+
+Checks: party lab 168 of 169 (the one miss was a joystick jump a little too low, made higher since and measured again: 0.53 m small, 0.82 m big, 6.3 m far on the run), 48 shaders OK, pictures looked at. The lab now also listens for errors: none were thrown.
+NOT tested: nobody has worn it on a headset (how smooth the party runs with 49 people, how loud it feels, how the joystick feels and whether it makes you dizzy), nobody has listened to the new voices. The arms and legs are not in: a new body is being made.

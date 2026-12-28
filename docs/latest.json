@@ -1,51 +1,50 @@
 {
- "build": "8684",
- "size": 268481858,
- "sha256": "7c6b363d0d91222dcb7d02925885755264bacad0b1121b12831ad6ee1498688f",
+ "build": "8686",
+ "size": 267795028,
+ "sha256": "fe01a3b54b6b38702f7ae0a3e489048451a089f575b8b6114cefb85c1df89f6c",
  "parts": [
   {
-   "file": "parts/8684-00.bin",
+   "file": "parts/8686-00.bin",
    "size": 41943040,
-   "sha256": "f676c73fa3090a1ba53d8ac64a2d05b55c70da2bc6e5535699a492569c04d7f0"
+   "sha256": "5a3969ed2969d90360edc147e9a238c492d6ffc91af6d46fd3eaca027140d5ba"
   },
   {
-   "file": "parts/8684-01.bin",
+   "file": "parts/8686-01.bin",
    "size": 41943040,
-   "sha256": "11b91215aa7039540cd806b0605dbcdc9608393cf55eedc0a364ef3ea011bcc2"
+   "sha256": "b9ff52f650069dffb82d4e56e6d4c9591c21d57911d33ed653fe35bb2e5cb157"
   },
   {
-   "file": "parts/8684-02.bin",
+   "file": "parts/8686-02.bin",
    "size": 41943040,
-   "sha256": "4e39ffafce3a9cdea66f7a2f2b81e4fac1f7b6bfa60fdb82fdb26d02b1735ff2"
+   "sha256": "586a53fc676b215cffd9c44be24220a0fe04d4553b79aa0d6a96cb04100f9a29"
   },
   {
-   "file": "parts/8684-03.bin",
+   "file": "parts/8686-03.bin",
    "size": 41943040,
-   "sha256": "96a39d7b406157d9f6866d257a86d4e6b9e11ee18213d2de5c1411b6341c5b8a"
+   "sha256": "75fec1531d8fe81b4510b90e991561967fe4f5ebda58dd6da27c120b1c2a7b22"
   },
   {
-   "file": "parts/8684-04.bin",
+   "file": "parts/8686-04.bin",
    "size": 41943040,
-   "sha256": "5ccdbc43bf9f0c80a6ba2efafeeda6369571d06f756ee4ff9593b6ce89403896"
+   "sha256": "4e5cc2c4ec1e88960e82dd467fbeef19150f9974f880548bf7e0e0c691210f62"
   },
   {
-   "file": "parts/8684-05.bin",
+   "file": "parts/8686-05.bin",
    "size": 41943040,
-   "sha256": "c16090db7100aa1979ed520b328f7051441f219cce767994dae5887313d74a73"
+   "sha256": "440165bafc9275872c7427ab761d728764e540255ac00d991ad61b0721ee8200"
   },
   {
-   "file": "parts/8684-06.bin",
-   "size": 16823618,
-   "sha256": "29bd006e812ea1727a7ae0c27d7fc61144a716b3ebc4f7eec42fa2a9c321013b"
+   "file": "parts/8686-06.bin",
+   "size": 16136788,
+   "sha256": "c19a6556b350e0a50ada6a9d924067beb8950a2b596df3c594f8bb7b9aacfa1e"
   }
  ],
  "new": [
-  "COLLEGE PARTIES: go to MY CAREER > MY SEASON > PARTY. A packed backyard with a DJ, a light-up dance floor, a pool, string lights and a fire pit. You don't have to go, and you can leave any time",
-  "BACKYARD BASKETBALL: 1 on 1, 2 on 2, or just shoot around. Grab the ball with GRIP, dribble with an open hand, push it at the hoop to shoot. Hold it up high and jump at the rim to dunk, and keep squeezing to hang on it",
-  "The other guys drive, dunk, pass, block and strip you. Steal it out of their dribble or slap a shot away. They get better the more you win",
-  "Ping pong, cup toss, water, pizza, dancing with the beat, and swimming in the pool",
-  "Talk to anybody: look at them and pull the trigger. Everybody has a voice, louder when you're close, and you pick what you say. Nobody bothers you if you don't",
-  "Somebody might have a dumb idea. Say no and that's fine. Say yes and get caught: you sit out a game, then you lose your NIL money, then you're off the team",
-  "The floating LIV camera stays by the shop or on the side of the field now, not in your face"
+  "THE PARTY, REDONE: the music is way quieter and gets softer as you walk away from the speakers. There's a MUSIC button under LEAVE: off, low, normal or loud",
+  "All the party stuff is new: DJ booth, food bar, couches, fire pit chairs, cup table, ping pong table, pool chairs and more",
+  "The people are alive: they walk around, sit, eat, dance, take pictures, jump in the pool and talk to each other out loud when you're near. Hold your hand up and somebody gives you a high five",
+  "Marcus, TJ and Ace shoot around on the court, and they pass to you if you step on it. Two people play each table until you walk up, then they make room for you",
+  "Fixed: the party could freeze, and your hands with it",
+  "TEST, joystick running: SETTINGS > CONTROLS > \"Joystick running (test)\". The left stick picks where you go, pumping your arms makes you faster, and throwing both hands up makes you jump. Flip the stick to plant and cut. It's off until you turn it on, and it never works in a match with real people"
  ]
 }

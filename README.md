@@ -8,6 +8,14 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8686
+- THE PARTY, REDONE: the music is way quieter and gets softer as you walk away from the speakers. There's a MUSIC button under LEAVE: off, low, normal or loud
+- All the party stuff is new: DJ booth, food bar, couches, fire pit chairs, cup table, ping pong table, pool chairs and more
+- The people are alive: they walk around, sit, eat, dance, take pictures, jump in the pool and talk to each other out loud when you're near. Hold your hand up and somebody gives you a high five
+- Marcus, TJ and Ace shoot around on the court, and they pass to you if you step on it. Two people play each table until you walk up, then they make room for you
+- Fixed: the party could freeze, and your hands with it
+- TEST, joystick running: SETTINGS > CONTROLS > "Joystick running (test)". The left stick picks where you go, pumping your arms makes you faster, and throwing both hands up makes you jump. Flip the stick to plant and cut. It's off until you turn it on, and it never works in a match with real people
+
 ### What's new in 8684
 - COLLEGE PARTIES: go to MY CAREER > MY SEASON > PARTY. A packed backyard with a DJ, a light-up dance floor, a pool, string lights and a fire pit. You don't have to go, and you can leave any time
 - BACKYARD BASKETBALL: 1 on 1, 2 on 2, or just shoot around. Grab the ball with GRIP, dribble with an open hand, push it at the hoop to shoot. Hold it up high and jump at the rim to dunk, and keep squeezing to hang on it
