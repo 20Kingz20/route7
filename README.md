@@ -8,6 +8,14 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8666
+- ONLINE CATCHING: passes from real players used to come down behind you when you were running, because of internet lag. Now the ball gets to you when you get there, on the same throw
+- You get help aiming at real teammates now. Before, it only helped with bots
+- Your hands are a bit more forgiving online, and squeezing a hair late still counts
+- When a friend catches it, the ball flies into his hands instead of jumping there
+- Throws and catches get there faster on bad Wi-Fi
+- Everybody should update: the lag fix needs this build on the passer's and the catcher's headset
+
 ### What's new in 8662
 - COLLEGE FIGHTS: he really feels it now. His head whips the way you punch, a body shot folds him over, his hands fly open, he gets wobbly, and he drops the way you hit him. Hit him on the ground and he covers his face
 - SLAMS rebuilt: he lies flat across your two hands while you hold him, then hits the ground with real weight

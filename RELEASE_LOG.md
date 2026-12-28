@@ -573,3 +573,15 @@ What Claude did:
 
 Checks (in Unity on the PC, with a pretend headset): the fight, slam, blackout and ambulance test (140), the hits, blocks and tackles test (137), and a whole college game played (153). All passed.
 Not checked: a real headset. The rare injury on a big hit in a play was started by hand in the test, not waited for.
+
+## Build 8666 (Dec 27, 2026)
+What Claude did:
+- ONLINE CATCHING: passes from real players used to come down behind you when you were running, because of internet lag. Now the ball gets to you when you get there, on the same throw
+- You get help aiming at real teammates now. Before, it only helped with bots
+- Your hands are a bit more forgiving online, and squeezing a hair late still counts
+- When a friend catches it, the ball flies into his hands instead of jumping there
+- Throws and catches get there faster on bad Wi-Fi
+- Everybody should update: the lag fix needs this build on the passer's and the catcher's headset
+
+Checks (in Unity on the PC, with pretend headsets and lag): catching online (130), the multiplayer connection and one shared game (208), 7v7 rules (63; the first run had one dropped bot pass that failed 3 checks, the second run passed them all). For a runner the pass was 1.06 m off on average before and 0.13 m now. With 1 of 10 packets lost, 98 of 100 messages arrive within 58 ms on one machine.
+Not checked: real headsets over the internet.

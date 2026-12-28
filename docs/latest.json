@@ -1,44 +1,45 @@
 {
- "build": "8662",
- "size": 225025042,
- "sha256": "32a835d3c4dffc17bccd0b4f1b1c6cd771b9642b2f752121c7e22ddba654e7d9",
+ "build": "8666",
+ "size": 225050102,
+ "sha256": "ebab30f9841c48cbb631569dbc29aa4a52e1bc40af7325849c0e4fc5c99067c0",
  "parts": [
   {
-   "file": "parts/8662-00.bin",
+   "file": "parts/8666-00.bin",
    "size": 41943040,
-   "sha256": "f494b625e482fe3aec3f04e818447a4f00b698cb3fcf5e1ede67599a86af32f5"
+   "sha256": "192355979f43844102d42683cb35e12c8858407a335b48f65a0c2b71a1c95827"
   },
   {
-   "file": "parts/8662-01.bin",
+   "file": "parts/8666-01.bin",
    "size": 41943040,
-   "sha256": "60961875eb2ff29edb18d91eae4f685bfde13a427f0cdcebf8328f02af6a8fe3"
+   "sha256": "33f3181480245895caa6f8070fdcaef3c5bc2950aa6ef22d2e655b8bafa84ebc"
   },
   {
-   "file": "parts/8662-02.bin",
+   "file": "parts/8666-02.bin",
    "size": 41943040,
-   "sha256": "13880e2587a1580cd5e75f1ab93186f7ad7133b9bb21a3ff830eeb5859069605"
+   "sha256": "20edc6d2b699492b1f6cf39c206f4cda2da909ae20f217a27ca62348a4a5ef89"
   },
   {
-   "file": "parts/8662-03.bin",
+   "file": "parts/8666-03.bin",
    "size": 41943040,
-   "sha256": "175d8e00ea83df10dcdbcd8fa990ae4ef28a999e47d81605c51458ec7b62e75f"
+   "sha256": "a4f7bf3aec7f5fb6ab9d084521fe8066980fd005c04906acaa1ac369f73ea232"
   },
   {
-   "file": "parts/8662-04.bin",
+   "file": "parts/8666-04.bin",
    "size": 41943040,
-   "sha256": "b4ae324737d28537898a44fe123b6b9c7ff3d8819bab2945ed57421a43bf45c0"
+   "sha256": "1a6e48d6fb9ee1740242cdc11dd1ce070a034f39feb9bbd6f15d034ba22bf42c"
   },
   {
-   "file": "parts/8662-05.bin",
-   "size": 15309842,
-   "sha256": "8dadbbcc0dcd1e78dd7bfad2bc82c63c589a163a818a867e5e4fda1e51e2a7c1"
+   "file": "parts/8666-05.bin",
+   "size": 15334902,
+   "sha256": "fc3d6175d23768716aba392ff33f0e8fba18c85e51b9c5e772f5bf5df957a846"
   }
  ],
  "new": [
-  "COLLEGE FIGHTS: he really feels it now. His head whips the way you punch, a body shot folds him over, his hands fly open, he gets wobbly, and he drops the way you hit him. Hit him on the ground and he covers his face",
-  "SLAMS rebuilt: he lies flat across your two hands while you hold him, then hits the ground with real weight",
-  "Everybody in college falls with weight now: tackles, trucks, fights",
-  "BLACK FLASH: run over or knocked out, everything goes black and comes back slowly",
-  "INJURIES: beat a man up badly and an ambulance drives out of the tunnel. Medics roll him in, he gives a thumbs up, and a backup plays for him. It can also happen on a big hit in a play, but that's rare. Trigger = skip it"
+  "ONLINE CATCHING: passes from real players used to come down behind you when you were running, because of internet lag. Now the ball gets to you when you get there, on the same throw",
+  "You get help aiming at real teammates now. Before, it only helped with bots",
+  "Your hands are a bit more forgiving online, and squeezing a hair late still counts",
+  "When a friend catches it, the ball flies into his hands instead of jumping there",
+  "Throws and catches get there faster on bad Wi-Fi",
+  "Everybody should update: the lag fix needs this build on the passer's and the catcher's headset"
  ]
 }
