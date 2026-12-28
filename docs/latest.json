@@ -1,51 +1,51 @@
 {
- "build": "8673",
- "size": 233124087,
- "sha256": "790dce5b6d8dfa5146dc562fc6df92db79466e703ea9285514a4495df66680a4",
+ "build": "8684",
+ "size": 268481858,
+ "sha256": "7c6b363d0d91222dcb7d02925885755264bacad0b1121b12831ad6ee1498688f",
  "parts": [
   {
-   "file": "parts/8673-00.bin",
+   "file": "parts/8684-00.bin",
    "size": 41943040,
-   "sha256": "c8a122d804d8f4470ffb818a229ef1b280833ff531f8e91cf603c06b17ed2d43"
+   "sha256": "f676c73fa3090a1ba53d8ac64a2d05b55c70da2bc6e5535699a492569c04d7f0"
   },
   {
-   "file": "parts/8673-01.bin",
+   "file": "parts/8684-01.bin",
    "size": 41943040,
-   "sha256": "1103b3ea8d7fcd979354e2d3f1ac7b893515504f699100f391b2a120fc6c2ebd"
+   "sha256": "11b91215aa7039540cd806b0605dbcdc9608393cf55eedc0a364ef3ea011bcc2"
   },
   {
-   "file": "parts/8673-02.bin",
+   "file": "parts/8684-02.bin",
    "size": 41943040,
-   "sha256": "612dd1722cd9999c9aedf8fd60e8d6b96940a2fedf46e351145700ee56c54130"
+   "sha256": "4e39ffafce3a9cdea66f7a2f2b81e4fac1f7b6bfa60fdb82fdb26d02b1735ff2"
   },
   {
-   "file": "parts/8673-03.bin",
+   "file": "parts/8684-03.bin",
    "size": 41943040,
-   "sha256": "47113013112b4a2233018ed77abd5de75f28426782c9ee1a7c59be12ac39093a"
+   "sha256": "96a39d7b406157d9f6866d257a86d4e6b9e11ee18213d2de5c1411b6341c5b8a"
   },
   {
-   "file": "parts/8673-04.bin",
+   "file": "parts/8684-04.bin",
    "size": 41943040,
-   "sha256": "08085764c5e7521bf943f64f89e8552839870c12a456c78f6939606232182222"
+   "sha256": "5ccdbc43bf9f0c80a6ba2efafeeda6369571d06f756ee4ff9593b6ce89403896"
   },
   {
-   "file": "parts/8673-05.bin",
-   "size": 23408887,
-   "sha256": "9e1a4d8c44e37b85d272c6e63d79a59c8c79330f03267eba6029dc951b139711"
+   "file": "parts/8684-05.bin",
+   "size": 41943040,
+   "sha256": "c16090db7100aa1979ed520b328f7051441f219cce767994dae5887313d74a73"
+  },
+  {
+   "file": "parts/8684-06.bin",
+   "size": 16823618,
+   "sha256": "29bd006e812ea1727a7ae0c27d7fc61144a716b3ebc4f7eec42fa2a9c321013b"
   }
  ],
  "new": [
-  "You really go down now: get tackled and your view falls with you. Wrap somebody up with both arms and you land face to face. Turn it off in Settings > VR if it makes you feel sick",
-  "Big hits feel like big hits: you stay on your feet most of the time, but a low hit or a hit from the side can take you down too",
-  "Stiff arm: put your free hand on him and keep shoving until he drops. Big guys are harder, and he can knock your arm away",
-  "College is harder, D1 most of all. One man holding you slows you a little, two slow you a lot",
-  "Weight matters: a receiver can't push a lineman around",
-  "Rush the QB and you can tip the pass, but it never lands in your hands",
-  "Players talk trash out loud, each with his own voice. Louder when he's close",
-  "Scuffles are one tight pile, and nobody's helmet ends up in your face",
-  "The little popups are gone. First downs, catches, scores and turnovers stay",
-  "Doctors have the right hands, and you can't see through refs and doctors anymore",
-  "A small floating LIV camera in the lounge and in practice",
-  "Gifts: you can't send somebody what they already have, and for a set you only pay for what they're missing (needs the new server)"
+  "COLLEGE PARTIES: go to MY CAREER > MY SEASON > PARTY. A packed backyard with a DJ, a light-up dance floor, a pool, string lights and a fire pit. You don't have to go, and you can leave any time",
+  "BACKYARD BASKETBALL: 1 on 1, 2 on 2, or just shoot around. Grab the ball with GRIP, dribble with an open hand, push it at the hoop to shoot. Hold it up high and jump at the rim to dunk, and keep squeezing to hang on it",
+  "The other guys drive, dunk, pass, block and strip you. Steal it out of their dribble or slap a shot away. They get better the more you win",
+  "Ping pong, cup toss, water, pizza, dancing with the beat, and swimming in the pool",
+  "Talk to anybody: look at them and pull the trigger. Everybody has a voice, louder when you're close, and you pick what you say. Nobody bothers you if you don't",
+  "Somebody might have a dumb idea. Say no and that's fine. Say yes and get caught: you sit out a game, then you lose your NIL money, then you're off the team",
+  "The floating LIV camera stays by the shop or on the side of the field now, not in your face"
  ]
 }

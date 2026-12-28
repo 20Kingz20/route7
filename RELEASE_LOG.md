@@ -633,3 +633,16 @@ What Claude did:
 
 Checks: tackling lab all green in the last runs (the view falls and comes back, wrapped man lands in front of you, stiff arm 7 of 12 one on one, no fights by accident), fights and the ambulance, gifts 41 checks with a test server, APK 0 errors, all 42 shaders OK.
 NOT tested: nobody has worn it on a headset, nobody has listened to the voices, LIV's camera has not been started. The new gift rules start working when the new server is up. If it won't start, go back to build 8669.
+
+## Build 8684 (Dec 28, 2026)
+What Claude did:
+- COLLEGE PARTIES: go to MY CAREER > MY SEASON > PARTY. A packed backyard with a DJ, a light-up dance floor, a pool, string lights and a fire pit. You don't have to go, and you can leave any time
+- BACKYARD BASKETBALL: 1 on 1, 2 on 2, or just shoot around. Grab the ball with GRIP, dribble with an open hand, push it at the hoop to shoot. Hold it up high and jump at the rim to dunk, and keep squeezing to hang on it
+- The other guys drive, dunk, pass, block and strip you. Steal it out of their dribble or slap a shot away. They get better the more you win
+- Ping pong, cup toss, water, pizza, dancing with the beat, and swimming in the pool
+- Talk to anybody: look at them and pull the trigger. Everybody has a voice, louder when you're close, and you pick what you say. Nobody bothers you if you don't
+- Somebody might have a dumb idea. Say no and that's fine. Say yes and get caught: you sit out a game, then you lose your NIL money, then you're off the team
+- The floating LIV camera stays by the shop or on the side of the field now, not in your face
+
+Checks: party lab 150 checks, 0 failed (both basketball games played to the end by a pretend player, dunk and hang, steal, block, talking, what trouble costs, cup toss, ping pong, dancing, pool, leaving again), all 135 voice lines are there, the pictures were looked at.
+NOT tested: nobody has worn it on a headset (how smooth the party runs with 43 people, how a real throw feels), nobody has listened to the voices or the music, LIV's camera has not been started.
