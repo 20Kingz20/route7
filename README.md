@@ -8,6 +8,20 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8669
+- COLLEGE TACKLING: guys grab you and hang on now. Push them off with your free hand, or drag them for extra yards. Every next one is harder to shake
+- STIFF ARM: hold your free hand out at somebody while you run with the ball
+- BOOM: run into the guy with the ball hard and he goes flying, or grab him and drag him down
+- The other players wrap each other up, fall together and pile on
+- WAY fewer fights. Running past people after the play never starts one, and one shove is only a shove
+- HUGE SCUFFLES: when a fight breaks out, both benches run in: about 70 people out there. Coaches run in too and pull them off
+- They remember what you did (you ran him over, stiff armed him, scored on him) and talk about it. When they get you back, they tell you why
+- Some of them get scared of you: they back up with their hands up, give you more room and slow down before they hit you
+- New refs, chain crew and medics: whole people with legs and feet, same size as the players
+- Coaches on both sidelines, and a lot more players
+- New ambulance, stretcher and medics who really look like medics
+- After you get knocked out you're dizzy for a bit: stars, dark edges, quiet sound, slow legs
+
 ### What's new in 8666
 - ONLINE CATCHING: passes from real players used to come down behind you when you were running, because of internet lag. Now the ball gets to you when you get there, on the same throw
 - You get help aiming at real teammates now. Before, it only helped with bots

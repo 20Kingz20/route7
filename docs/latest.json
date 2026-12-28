@@ -1,45 +1,51 @@
 {
- "build": "8666",
- "size": 225050102,
- "sha256": "ebab30f9841c48cbb631569dbc29aa4a52e1bc40af7325849c0e4fc5c99067c0",
+ "build": "8669",
+ "size": 225467272,
+ "sha256": "4d379339dc42d5f3ab8117d00cc80772999315a2e3e7833a6ec477d7d80b4f68",
  "parts": [
   {
-   "file": "parts/8666-00.bin",
+   "file": "parts/8669-00.bin",
    "size": 41943040,
-   "sha256": "192355979f43844102d42683cb35e12c8858407a335b48f65a0c2b71a1c95827"
+   "sha256": "eacc98c6f3932cc08b6acc10cb1c3c284acdf969d0f6bfc550789381f46c2e25"
   },
   {
-   "file": "parts/8666-01.bin",
+   "file": "parts/8669-01.bin",
    "size": 41943040,
-   "sha256": "33f3181480245895caa6f8070fdcaef3c5bc2950aa6ef22d2e655b8bafa84ebc"
+   "sha256": "d132a9a0ac4226f325bc14a156c8edc25f329fb9a3a2c8f64e09ca955f88a838"
   },
   {
-   "file": "parts/8666-02.bin",
+   "file": "parts/8669-02.bin",
    "size": 41943040,
-   "sha256": "20edc6d2b699492b1f6cf39c206f4cda2da909ae20f217a27ca62348a4a5ef89"
+   "sha256": "cbe86eae825b00ff019818d1279cc920c12cb900ee05ff0c056a2a9347b449b7"
   },
   {
-   "file": "parts/8666-03.bin",
+   "file": "parts/8669-03.bin",
    "size": 41943040,
-   "sha256": "a4f7bf3aec7f5fb6ab9d084521fe8066980fd005c04906acaa1ac369f73ea232"
+   "sha256": "3a85e42fb1edbd31d2beeabdb7974abab7981672b55e21e30ced8a6d1e562a6a"
   },
   {
-   "file": "parts/8666-04.bin",
+   "file": "parts/8669-04.bin",
    "size": 41943040,
-   "sha256": "1a6e48d6fb9ee1740242cdc11dd1ce070a034f39feb9bbd6f15d034ba22bf42c"
+   "sha256": "798152354535f30091155e21c6e7aae75c2972e03a977f0b494b5f5404350edb"
   },
   {
-   "file": "parts/8666-05.bin",
-   "size": 15334902,
-   "sha256": "fc3d6175d23768716aba392ff33f0e8fba18c85e51b9c5e772f5bf5df957a846"
+   "file": "parts/8669-05.bin",
+   "size": 15752072,
+   "sha256": "73473544cc726dffb2654156d67ced627dd65afa9cb70f9f3917d582aa25a548"
   }
  ],
  "new": [
-  "ONLINE CATCHING: passes from real players used to come down behind you when you were running, because of internet lag. Now the ball gets to you when you get there, on the same throw",
-  "You get help aiming at real teammates now. Before, it only helped with bots",
-  "Your hands are a bit more forgiving online, and squeezing a hair late still counts",
-  "When a friend catches it, the ball flies into his hands instead of jumping there",
-  "Throws and catches get there faster on bad Wi-Fi",
-  "Everybody should update: the lag fix needs this build on the passer's and the catcher's headset"
+  "COLLEGE TACKLING: guys grab you and hang on now. Push them off with your free hand, or drag them for extra yards. Every next one is harder to shake",
+  "STIFF ARM: hold your free hand out at somebody while you run with the ball",
+  "BOOM: run into the guy with the ball hard and he goes flying, or grab him and drag him down",
+  "The other players wrap each other up, fall together and pile on",
+  "WAY fewer fights. Running past people after the play never starts one, and one shove is only a shove",
+  "HUGE SCUFFLES: when a fight breaks out, both benches run in: about 70 people out there. Coaches run in too and pull them off",
+  "They remember what you did (you ran him over, stiff armed him, scored on him) and talk about it. When they get you back, they tell you why",
+  "Some of them get scared of you: they back up with their hands up, give you more room and slow down before they hit you",
+  "New refs, chain crew and medics: whole people with legs and feet, same size as the players",
+  "Coaches on both sidelines, and a lot more players",
+  "New ambulance, stretcher and medics who really look like medics",
+  "After you get knocked out you're dizzy for a bit: stars, dark edges, quiet sound, slow legs"
  ]
 }
