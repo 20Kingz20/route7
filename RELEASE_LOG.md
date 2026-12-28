@@ -615,3 +615,21 @@ What Claude did:
 
 Checks: compiles, the kit's setup finished without errors, the APK has the camera's files in it.
 NOT tested: nobody has run this build, not in Unity and not on a headset. The owner knew that and chose to put it out. If it won't start, go back to build 8669.
+
+## Build 8673 (Dec 28, 2026)
+What Claude did:
+- You really go down now: get tackled and your view falls with you. Wrap somebody up with both arms and you land face to face. Turn it off in Settings > VR if it makes you feel sick
+- Big hits feel like big hits: you stay on your feet most of the time, but a low hit or a hit from the side can take you down too
+- Stiff arm: put your free hand on him and keep shoving until he drops. Big guys are harder, and he can knock your arm away
+- College is harder, D1 most of all. One man holding you slows you a little, two slow you a lot
+- Weight matters: a receiver can't push a lineman around
+- Rush the QB and you can tip the pass, but it never lands in your hands
+- Players talk trash out loud, each with his own voice. Louder when he's close
+- Scuffles are one tight pile, and nobody's helmet ends up in your face
+- The little popups are gone. First downs, catches, scores and turnovers stay
+- Doctors have the right hands, and you can't see through refs and doctors anymore
+- A small floating LIV camera in the lounge and in practice
+- Gifts: you can't send somebody what they already have, and for a set you only pay for what they're missing (needs the new server)
+
+Checks: tackling lab all green in the last runs (the view falls and comes back, wrapped man lands in front of you, stiff arm 7 of 12 one on one, no fights by accident), fights and the ambulance, gifts 41 checks with a test server, APK 0 errors, all 42 shaders OK.
+NOT tested: nobody has worn it on a headset, nobody has listened to the voices, LIV's camera has not been started. The new gift rules start working when the new server is up. If it won't start, go back to build 8669.

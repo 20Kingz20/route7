@@ -8,6 +8,20 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8673
+- You really go down now: get tackled and your view falls with you. Wrap somebody up with both arms and you land face to face. Turn it off in Settings > VR if it makes you feel sick
+- Big hits feel like big hits: you stay on your feet most of the time, but a low hit or a hit from the side can take you down too
+- Stiff arm: put your free hand on him and keep shoving until he drops. Big guys are harder, and he can knock your arm away
+- College is harder, D1 most of all. One man holding you slows you a little, two slow you a lot
+- Weight matters: a receiver can't push a lineman around
+- Rush the QB and you can tip the pass, but it never lands in your hands
+- Players talk trash out loud, each with his own voice. Louder when he's close
+- Scuffles are one tight pile, and nobody's helmet ends up in your face
+- The little popups are gone. First downs, catches, scores and turnovers stay
+- Doctors have the right hands, and you can't see through refs and doctors anymore
+- A small floating LIV camera in the lounge and in practice
+- Gifts: you can't send somebody what they already have, and for a set you only pay for what they're missing (needs the new server)
+
 ### What's new in 8670
 - LIV CAMERA: film yourself in the game. Settings > Graphics > GET CAMERA. Grab it by the sides and press its buttons with your finger
 - Your videos are saved on your headset
