@@ -1,51 +1,44 @@
 {
- "build": "8669",
- "size": 225467272,
- "sha256": "4d379339dc42d5f3ab8117d00cc80772999315a2e3e7833a6ec477d7d80b4f68",
+ "build": "8670",
+ "size": 230438771,
+ "sha256": "87645743c9601163591b15a4efd340e9f8897589aa0add1eca7f1836ea74b590",
  "parts": [
   {
-   "file": "parts/8669-00.bin",
+   "file": "parts/8670-00.bin",
    "size": 41943040,
-   "sha256": "eacc98c6f3932cc08b6acc10cb1c3c284acdf969d0f6bfc550789381f46c2e25"
+   "sha256": "f8c2ba5315c60a0360f991334b6a45ff661d3e13b3d296c1a43d506e50aea5e6"
   },
   {
-   "file": "parts/8669-01.bin",
+   "file": "parts/8670-01.bin",
    "size": 41943040,
-   "sha256": "d132a9a0ac4226f325bc14a156c8edc25f329fb9a3a2c8f64e09ca955f88a838"
+   "sha256": "41f000ca67725dd30e4a6e8e96bae625044e5a56edc3392c644406257887ff3d"
   },
   {
-   "file": "parts/8669-02.bin",
+   "file": "parts/8670-02.bin",
    "size": 41943040,
-   "sha256": "cbe86eae825b00ff019818d1279cc920c12cb900ee05ff0c056a2a9347b449b7"
+   "sha256": "e81b04aae90d948a20c4964f2bfe0df4856643b7b2857e2ba8191bada1704114"
   },
   {
-   "file": "parts/8669-03.bin",
+   "file": "parts/8670-03.bin",
    "size": 41943040,
-   "sha256": "3a85e42fb1edbd31d2beeabdb7974abab7981672b55e21e30ced8a6d1e562a6a"
+   "sha256": "ef64f5ed6e6f55bde3b89fd22e12ad36f5574818322e2bf407cda368ce41bd1f"
   },
   {
-   "file": "parts/8669-04.bin",
+   "file": "parts/8670-04.bin",
    "size": 41943040,
-   "sha256": "798152354535f30091155e21c6e7aae75c2972e03a977f0b494b5f5404350edb"
+   "sha256": "ee946da946aa99ef6b9807ff68b709977009fe717fa29601398885af6f00c7e5"
   },
   {
-   "file": "parts/8669-05.bin",
-   "size": 15752072,
-   "sha256": "73473544cc726dffb2654156d67ced627dd65afa9cb70f9f3917d582aa25a548"
+   "file": "parts/8670-05.bin",
+   "size": 20723571,
+   "sha256": "536dff502c5eeb2aeec7b0b21762a6298f4195f60f9c3e2af2d9edafae34df1f"
   }
  ],
  "new": [
-  "COLLEGE TACKLING: guys grab you and hang on now. Push them off with your free hand, or drag them for extra yards. Every next one is harder to shake",
-  "STIFF ARM: hold your free hand out at somebody while you run with the ball",
-  "BOOM: run into the guy with the ball hard and he goes flying, or grab him and drag him down",
-  "The other players wrap each other up, fall together and pile on",
-  "WAY fewer fights. Running past people after the play never starts one, and one shove is only a shove",
-  "HUGE SCUFFLES: when a fight breaks out, both benches run in: about 70 people out there. Coaches run in too and pull them off",
-  "They remember what you did (you ran him over, stiff armed him, scored on him) and talk about it. When they get you back, they tell you why",
-  "Some of them get scared of you: they back up with their hands up, give you more room and slow down before they hit you",
-  "New refs, chain crew and medics: whole people with legs and feet, same size as the players",
-  "Coaches on both sidelines, and a lot more players",
-  "New ambulance, stretcher and medics who really look like medics",
-  "After you get knocked out you're dizzy for a bit: stars, dark edges, quiet sound, slow legs"
+  "LIV CAMERA: film yourself in the game. Settings > Graphics > GET CAMERA. Grab it by the sides and press its buttons with your finger",
+  "Your videos are saved on your headset",
+  "Heads up: voice chat from people in your game gets recorded in your videos too",
+  "This is the first version of the camera. If the game won't start or gets laggy, tell us",
+  "LIV collects some data about how the game is used"
  ]
 }

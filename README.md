@@ -8,6 +8,13 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8670
+- LIV CAMERA: film yourself in the game. Settings > Graphics > GET CAMERA. Grab it by the sides and press its buttons with your finger
+- Your videos are saved on your headset
+- Heads up: voice chat from people in your game gets recorded in your videos too
+- This is the first version of the camera. If the game won't start or gets laggy, tell us
+- LIV collects some data about how the game is used
+
 ### What's new in 8669
 - COLLEGE TACKLING: guys grab you and hang on now. Push them off with your free hand, or drag them for extra yards. Every next one is harder to shake
 - STIFF ARM: hold your free hand out at somebody while you run with the ball

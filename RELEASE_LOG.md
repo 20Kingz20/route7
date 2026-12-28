@@ -604,3 +604,14 @@ What Claude did:
 Checks (in Unity on the PC): fights and ambulance (140 of 141; the miss was the test not waiting long enough for the longer scuffle), then grabbing, stiff arm, boom, memory, fear, both benches, crew, a college game played by a test player, and hits (210 of 212; the misses: grabbing with one hand, and knocking it loose right at the catch, 1 of 8).
 Changed after the last test run and NOT tested: how hard it is to shake people off and stiff arm several in one play, one-hand grabs, the medics', refs' and coaches' hands and arms, leftovers of the ambulance on 4th down, memory cleaned up after a game. The server is not new.
 Not checked: a real headset.
+
+## Build 8670 (Dec 28, 2026)
+What Claude did:
+- LIV CAMERA: film yourself in the game. Settings > Graphics > GET CAMERA. Grab it by the sides and press its buttons with your finger
+- Your videos are saved on your headset
+- Heads up: voice chat from people in your game gets recorded in your videos too
+- This is the first version of the camera. If the game won't start or gets laggy, tell us
+- LIV collects some data about how the game is used
+
+Checks: compiles, the kit's setup finished without errors, the APK has the camera's files in it.
+NOT tested: nobody has run this build, not in Unity and not on a headset. The owner knew that and chose to put it out. If it won't start, go back to build 8669.
