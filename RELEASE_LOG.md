@@ -658,3 +658,15 @@ What Claude did:
 
 Checks: party lab 168 of 169 (the one miss was a joystick jump a little too low, made higher since and measured again: 0.53 m small, 0.82 m big, 6.3 m far on the run), 48 shaders OK, pictures looked at. The lab now also listens for errors: none were thrown.
 NOT tested: nobody has worn it on a headset (how smooth the party runs with 49 people, how loud it feels, how the joystick feels and whether it makes you dizzy), nobody has listened to the new voices. The arms and legs are not in: a new body is being made.
+
+## Build 8690 (Dec 28, 2026)
+What Claude did:
+- FULL BODY, TEST: arms, legs, shoes and a new face. SETTINGS > BODY > "Joystick + full body (test)". Everybody on this version sees your whole body online too. It's off until you turn it on
+- The joystick now works in games with real people: left stick to run, pump your arms to go faster, throw both hands up to jump (the harder you throw, the higher you go)
+- NEW in SETTINGS > BODY: compression shirt (short or long), arm sleeves (left, right or both), leggings (3/4 or full), patella bands, crew or low socks, and what color they are
+- Every hat, mask, shades, goggles, chain, towel and jersey now fits the new body, with shorts that match the jersey
+- Everybody needs this version to see the new body
+- Fixed: going straight from the party into a college game left the party in the middle of the field
+
+Checks: playtest lab (joystick, body, jam at the line alone and between two connected headsets), pictures of 324 things to wear on the new body looked at, 49 shaders OK.
+NOT tested: nobody has worn it on a headset (frame rate with a lot of whole bodies, how the joystick feels). The locker still shows the old body, computer players still have the old body, and the new face doesn't move its mouth when you talk.

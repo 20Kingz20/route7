@@ -8,6 +8,14 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8690
+- FULL BODY, TEST: arms, legs, shoes and a new face. SETTINGS > BODY > "Joystick + full body (test)". Everybody on this version sees your whole body online too. It's off until you turn it on
+- The joystick now works in games with real people: left stick to run, pump your arms to go faster, throw both hands up to jump (the harder you throw, the higher you go)
+- NEW in SETTINGS > BODY: compression shirt (short or long), arm sleeves (left, right or both), leggings (3/4 or full), patella bands, crew or low socks, and what color they are
+- Every hat, mask, shades, goggles, chain, towel and jersey now fits the new body, with shorts that match the jersey
+- Everybody needs this version to see the new body
+- Fixed: going straight from the party into a college game left the party in the middle of the field
+
 ### What's new in 8686
 - THE PARTY, REDONE: the music is way quieter and gets softer as you walk away from the speakers. There's a MUSIC button under LEAVE: off, low, normal or loud
 - All the party stuff is new: DJ booth, food bar, couches, fire pit chairs, cup table, ping pong table, pool chairs and more
