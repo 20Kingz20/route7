@@ -1,49 +1,48 @@
 {
- "build": "8691",
- "size": 268406576,
- "sha256": "c9ce4181ad8138cb24c8f0fc9b4ce64dd29aee1b745de050be0d24bafc9d9bdd",
+ "build": "8692",
+ "size": 268425236,
+ "sha256": "e594ec3ffb97ba3cd3f554bf4ca960bb80a9678bbdc5fd797faadc0483e130f6",
  "parts": [
   {
-   "file": "parts/8691-00.bin",
+   "file": "parts/8692-00.bin",
    "size": 41943040,
-   "sha256": "d14ea93a49005074f778ae253303160d6ee76723db36b7e06d0ba7a95c376eaf"
+   "sha256": "fd815007527640311ccb73eac2160970385261637bb92fcf6bd221408bfb85f8"
   },
   {
-   "file": "parts/8691-01.bin",
+   "file": "parts/8692-01.bin",
    "size": 41943040,
-   "sha256": "38ed38a9f4840186523e9564d4fa73436af4ecf2d1d41026a3599aa7d0cf9379"
+   "sha256": "00cab2fcfeb8b4ca6a96cb1c4090d2c277ce4faa5a17caa8bb7b26f46b889fea"
   },
   {
-   "file": "parts/8691-02.bin",
+   "file": "parts/8692-02.bin",
    "size": 41943040,
-   "sha256": "4ee233804545f83c8a5bb689b0ba6e374aa06e41d3bf2da51728a2e12e98ded6"
+   "sha256": "de42c9e126757876a05675dbc837308014a493c8cdda563508d005b306270e79"
   },
   {
-   "file": "parts/8691-03.bin",
+   "file": "parts/8692-03.bin",
    "size": 41943040,
-   "sha256": "c9d1579644083de31c035597a74d73951419ddb168e3739aa4ebbe9d8a738a6a"
+   "sha256": "b04966b6b5fea8bc57a8c3176f71799a8136d5b499f1a94ac0db8e8baf948865"
   },
   {
-   "file": "parts/8691-04.bin",
+   "file": "parts/8692-04.bin",
    "size": 41943040,
-   "sha256": "4deaccd7b6348f1bb35863c49e7cc80eaf5c1460ccaaa3061eeae74e26adfe74"
+   "sha256": "497da6ae71ceec67a67c90f4cdccdbc1d18313677499183cbcbaf15a0b9f62f7"
   },
   {
-   "file": "parts/8691-05.bin",
+   "file": "parts/8692-05.bin",
    "size": 41943040,
-   "sha256": "7ecdcf7ac9b48d8e105e69624da6a10ce69316b223d17bbd70e3029f339b6db5"
+   "sha256": "eb9e764e729ea72544c994d59269b1642679c659c227e5ab602f0bb8ae321fc5"
   },
   {
-   "file": "parts/8691-06.bin",
-   "size": 16748336,
-   "sha256": "c80298096e850b86086106e894d0c383774a6e17bd029a1813ad2c4ad71cd6b6"
+   "file": "parts/8692-06.bin",
+   "size": 16766996,
+   "sha256": "4828147a8ad6bd6d1ac6ece181f43c583036b821ecf51484008121e3bf831f92"
   }
  ],
  "new": [
-  "FULL BODY: you're as tall as you really are now, and the arms are as long as yours. Before, everybody was shrunk to the size of the computer players",
-  "Your head stays on your neck when you look up, look down, lean or crouch",
-  "The towel, chain and lights hang on the hips and chest now, so they move with you and don't float off",
-  "JUMP: hold A, then throw both hands up. The harder you throw, the higher you go, and it's higher than before. Without A you don't jump",
-  "At the party and in college games you're still as tall as the players there"
+  "FULL BODY, much better: your feet stay on the ground and step when you lean far, move or turn in real life, your knees bend when you crouch, and your arms go right into your gloves with no delay",
+  "Fixed: you floated a little above the ground, and your legs sank into the ground when you crouched",
+  "The locker, the shop and the statue in the lounge show your whole body",
+  "Long compression shirts go all the way to the glove"
  ]
 }

@@ -8,6 +8,12 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8692
+- FULL BODY, much better: your feet stay on the ground and step when you lean far, move or turn in real life, your knees bend when you crouch, and your arms go right into your gloves with no delay
+- Fixed: you floated a little above the ground, and your legs sank into the ground when you crouched
+- The locker, the shop and the statue in the lounge show your whole body
+- Long compression shirts go all the way to the glove
+
 ### What's new in 8691
 - FULL BODY: you're as tall as you really are now, and the arms are as long as yours. Before, everybody was shrunk to the size of the computer players
 - Your head stays on your neck when you look up, look down, lean or crouch

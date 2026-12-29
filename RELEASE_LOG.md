@@ -681,3 +681,13 @@ What Claude did:
 
 Checks: compiles for the headset and the server, shaders OK. The full lab (height, head, towel, jump) runs after the build, because this one was wanted the same evening.
 NOT tested: nobody has worn it on a headset yet. Computer players on the normal field are smaller than you now.
+
+## Build 8692 (Dec 28, 2026)
+What Claude did:
+- FULL BODY, much better: your feet stay on the ground and step when you lean far, move or turn in real life, your knees bend when you crouch, and your arms go right into your gloves with no delay
+- Fixed: you floated a little above the ground, and your legs sank into the ground when you crouched
+- The locker, the shop and the statue in the lounge show your whole body
+- Long compression shirts go all the way to the glove
+
+Checks: playtest lab 157 of 157 (feet on the ground, steps, crouching, arms in the gloves, jam at the line alone and between two connected headsets, no errors), every hat, mask, shades, chain, towel and the lights looked at from the front and the back, 49 shaders OK.
+NOT tested: this version on a real headset. Computer players still have the old body and are smaller than you on the normal field.
