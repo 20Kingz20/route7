@@ -8,6 +8,10 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8693
+- The camera comes out of the menu now, and nowhere else: press the little camera at the top of the menu. The floating camera by the pro shop is gone
+- Fixed: the BODY settings were drawn on top of the other settings pages, and their buttons could be pressed by accident
+
 ### What's new in 8692
 - FULL BODY, much better: your feet stay on the ground and step when you lean far, move or turn in real life, your knees bend when you crouch, and your arms go right into your gloves with no delay
 - Fixed: you floated a little above the ground, and your legs sank into the ground when you crouched

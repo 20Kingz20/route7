@@ -691,3 +691,11 @@ What Claude did:
 
 Checks: playtest lab 157 of 157 (feet on the ground, steps, crouching, arms in the gloves, jam at the line alone and between two connected headsets, no errors), every hat, mask, shades, chain, towel and the lights looked at from the front and the back, 49 shaders OK.
 NOT tested: this version on a real headset. Computer players still have the old body and are smaller than you on the normal field.
+
+## Build 8693 (Dec 28, 2026)
+What Claude did:
+- The camera comes out of the menu now, and nowhere else: press the little camera at the top of the menu. The floating camera by the pro shop is gone
+- Fixed: the BODY settings were drawn on top of the other settings pages, and their buttons could be pressed by accident
+
+Checks: every menu page looked at for overlaps (menu lab 540 passed; the 4 misses are old tests: three expect items where they used to be in the shop and the locker, one expects a closed menu), playtest lab 157 of 157 on the build before this one, 49 shaders OK.
+NOT tested: on a headset.
