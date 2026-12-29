@@ -670,3 +670,14 @@ What Claude did:
 
 Checks: playtest lab (joystick, body, jam at the line alone and between two connected headsets), pictures of 324 things to wear on the new body looked at, 49 shaders OK.
 NOT tested: nobody has worn it on a headset (frame rate with a lot of whole bodies, how the joystick feels). The locker still shows the old body, computer players still have the old body, and the new face doesn't move its mouth when you talk.
+
+## Build 8691 (Dec 28, 2026)
+What Claude did:
+- FULL BODY: you're as tall as you really are now, and the arms are as long as yours. Before, everybody was shrunk to the size of the computer players
+- Your head stays on your neck when you look up, look down, lean or crouch
+- The towel, chain and lights hang on the hips and chest now, so they move with you and don't float off
+- JUMP: hold A, then throw both hands up. The harder you throw, the higher you go, and it's higher than before. Without A you don't jump
+- At the party and in college games you're still as tall as the players there
+
+Checks: compiles for the headset and the server, shaders OK. The full lab (height, head, towel, jump) runs after the build, because this one was wanted the same evening.
+NOT tested: nobody has worn it on a headset yet. Computer players on the normal field are smaller than you now.

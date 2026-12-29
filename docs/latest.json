@@ -1,50 +1,49 @@
 {
- "build": "8690",
- "size": 268399940,
- "sha256": "f6893edf54ae9a80c86cfe354b307743d643c5e7ed21517f23cca316dc2b73a5",
+ "build": "8691",
+ "size": 268406576,
+ "sha256": "c9ce4181ad8138cb24c8f0fc9b4ce64dd29aee1b745de050be0d24bafc9d9bdd",
  "parts": [
   {
-   "file": "parts/8690-00.bin",
+   "file": "parts/8691-00.bin",
    "size": 41943040,
-   "sha256": "24691d0d7cba12d61c1ec8f036d3a923c72b341f76a5a3fdd266290b27dfcc49"
+   "sha256": "d14ea93a49005074f778ae253303160d6ee76723db36b7e06d0ba7a95c376eaf"
   },
   {
-   "file": "parts/8690-01.bin",
+   "file": "parts/8691-01.bin",
    "size": 41943040,
-   "sha256": "512abfca17c5f543d43ca59fd0c1dd52cc5b5e1e7dc06fdbc4265fb1d975a024"
+   "sha256": "38ed38a9f4840186523e9564d4fa73436af4ecf2d1d41026a3599aa7d0cf9379"
   },
   {
-   "file": "parts/8690-02.bin",
+   "file": "parts/8691-02.bin",
    "size": 41943040,
-   "sha256": "8a68bc260827efb88a5976d5de16ec8f83faa751b8451d165beb9d5c2182928e"
+   "sha256": "4ee233804545f83c8a5bb689b0ba6e374aa06e41d3bf2da51728a2e12e98ded6"
   },
   {
-   "file": "parts/8690-03.bin",
+   "file": "parts/8691-03.bin",
    "size": 41943040,
-   "sha256": "d9ca30ae601e493c5cc4c2130dac5b78f867d496a287e0ebf190dcf9002b6c5f"
+   "sha256": "c9d1579644083de31c035597a74d73951419ddb168e3739aa4ebbe9d8a738a6a"
   },
   {
-   "file": "parts/8690-04.bin",
+   "file": "parts/8691-04.bin",
    "size": 41943040,
-   "sha256": "438ee88bad11c8cc41b26de94cf77fe2e101ce42440d3c22bfcb01c24b61a2e8"
+   "sha256": "4deaccd7b6348f1bb35863c49e7cc80eaf5c1460ccaaa3061eeae74e26adfe74"
   },
   {
-   "file": "parts/8690-05.bin",
+   "file": "parts/8691-05.bin",
    "size": 41943040,
-   "sha256": "0fc13980ac8d9cc343a64331c1c8a4fafc03e01efdd6e7ee960f65400feaeabd"
+   "sha256": "7ecdcf7ac9b48d8e105e69624da6a10ce69316b223d17bbd70e3029f339b6db5"
   },
   {
-   "file": "parts/8690-06.bin",
-   "size": 16741700,
-   "sha256": "73b1c16199b69a894f696149594a7d11f22625217d2a8035cabc764b5c1c1d28"
+   "file": "parts/8691-06.bin",
+   "size": 16748336,
+   "sha256": "c80298096e850b86086106e894d0c383774a6e17bd029a1813ad2c4ad71cd6b6"
   }
  ],
  "new": [
-  "FULL BODY, TEST: arms, legs, shoes and a new face. SETTINGS > BODY > \"Joystick + full body (test)\". Everybody on this version sees your whole body online too. It's off until you turn it on",
-  "The joystick now works in games with real people: left stick to run, pump your arms to go faster, throw both hands up to jump (the harder you throw, the higher you go)",
-  "NEW in SETTINGS > BODY: compression shirt (short or long), arm sleeves (left, right or both), leggings (3/4 or full), patella bands, crew or low socks, and what color they are",
-  "Every hat, mask, shades, goggles, chain, towel and jersey now fits the new body, with shorts that match the jersey",
-  "Everybody needs this version to see the new body",
-  "Fixed: going straight from the party into a college game left the party in the middle of the field"
+  "FULL BODY: you're as tall as you really are now, and the arms are as long as yours. Before, everybody was shrunk to the size of the computer players",
+  "Your head stays on your neck when you look up, look down, lean or crouch",
+  "The towel, chain and lights hang on the hips and chest now, so they move with you and don't float off",
+  "JUMP: hold A, then throw both hands up. The harder you throw, the higher you go, and it's higher than before. Without A you don't jump",
+  "At the party and in college games you're still as tall as the players there"
  ]
 }

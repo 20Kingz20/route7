@@ -8,6 +8,13 @@
 
 This is always the newest build: each update replaces it.
 
+### What's new in 8691
+- FULL BODY: you're as tall as you really are now, and the arms are as long as yours. Before, everybody was shrunk to the size of the computer players
+- Your head stays on your neck when you look up, look down, lean or crouch
+- The towel, chain and lights hang on the hips and chest now, so they move with you and don't float off
+- JUMP: hold A, then throw both hands up. The harder you throw, the higher you go, and it's higher than before. Without A you don't jump
+- At the party and in college games you're still as tall as the players there
+
 ### What's new in 8690
 - FULL BODY, TEST: arms, legs, shoes and a new face. SETTINGS > BODY > "Joystick + full body (test)". Everybody on this version sees your whole body online too. It's off until you turn it on
 - The joystick now works in games with real people: left stick to run, pump your arms to go faster, throw both hands up to jump (the harder you throw, the higher you go)
