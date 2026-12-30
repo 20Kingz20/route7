@@ -8,6 +8,8 @@
 
 This is always the newest build: each update replaces it.
 
+**Meta store version (build 8706):** https://20kingz20.github.io/route7/docs/meta/ (only for uploading to Meta. To play, use the normal download)
+
 ### What's new in 8693
 - The camera comes out of the menu now, and nowhere else: press the little camera at the top of the menu. The floating camera by the pro shop is gone
 - Fixed: the BODY settings were drawn on top of the other settings pages, and their buttons could be pressed by accident

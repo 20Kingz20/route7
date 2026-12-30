@@ -1,0 +1,47 @@
+{
+ "build": "8706",
+ "size": 268425404,
+ "sha256": "f1e2a336f588831d076278798cee161cd3da720d6de0773bf6d1968b62408c30",
+ "parts": [
+  {
+   "file": "parts/8706-00.bin",
+   "size": 41943040,
+   "sha256": "ff02b6181ca8f2500423a58fc8048cc22d4de48268f5a6e9b93cabda0b5fb17d"
+  },
+  {
+   "file": "parts/8706-01.bin",
+   "size": 41943040,
+   "sha256": "53449144f2298aba69217da8cc7a9699c82de9342d6be1eb11e1e53b75961bea"
+  },
+  {
+   "file": "parts/8706-02.bin",
+   "size": 41943040,
+   "sha256": "cbce122220c9c077583e6ead88c5bb6f89edf9a0e15804ec64318f317e56d69a"
+  },
+  {
+   "file": "parts/8706-03.bin",
+   "size": 41943040,
+   "sha256": "ae86efe798b0450ffe4dbda615f566f01abb22094a9a7c0d0aa87916c8699477"
+  },
+  {
+   "file": "parts/8706-04.bin",
+   "size": 41943040,
+   "sha256": "2d5c330e72fc25ca5df223605367b17197b8a6f74fadf058f53704fa0ab32981"
+  },
+  {
+   "file": "parts/8706-05.bin",
+   "size": 41943040,
+   "sha256": "2d8f24757a1ee376a844132b34b19678c60e88ba1c4f7f182cc65d20109170df"
+  },
+  {
+   "file": "parts/8706-06.bin",
+   "size": 16767164,
+   "sha256": "08592216e48655923b0365ce3677307ffeea3f71f0b0465b52e50e89b8166f59"
+  }
+ ],
+ "new": [
+  "This is the version for the Meta store. Just want to play? Use the normal download instead: 20kingz20.github.io/route7",
+  "To put this on a headset that already has ROUTE7, you have to delete the old one first. That erases your coins, items and settings on that headset",
+  "Same game as build 8693"
+ ]
+}
