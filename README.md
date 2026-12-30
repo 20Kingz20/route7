@@ -10,6 +10,11 @@ This is always the newest build: each update replaces it.
 
 **Meta store version (build 8706):** https://20kingz20.github.io/route7/docs/meta/ (only for uploading to Meta. To play, use the normal download)
 
+### What's new in 8719
+- Camera videos: the game keeps its own copy of every video until one that really plays is in your gallery. If the first save went wrong, it puts the good one there itself
+- After you press stop it says SAVING YOUR VIDEO, then VIDEO SAVED. Stay in the game until you see VIDEO SAVED
+- If the game was closed while a video was saving, it finds that video the next time you play and puts it in your gallery
+
 ### What's new in 8693
 - The camera comes out of the menu now, and nowhere else: press the little camera at the top of the menu. The floating camera by the pro shop is gone
 - Fixed: the BODY settings were drawn on top of the other settings pages, and their buttons could be pressed by accident

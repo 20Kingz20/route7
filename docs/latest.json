@@ -1,46 +1,47 @@
 {
- "build": "8693",
- "size": 268425444,
- "sha256": "5a7cdd2d30fd080fe113239ffb55b6dba1358ef3129c4acd46fdfd52a5d8014f",
+ "build": "8719",
+ "size": 268474908,
+ "sha256": "9f5c454f07563f9c3407292700f44a703014973d414ab46fd4a9be39b1256f81",
  "parts": [
   {
-   "file": "parts/8693-00.bin",
+   "file": "parts/8719-00.bin",
    "size": 41943040,
-   "sha256": "37f460b0dc704514fb1543ba70bb8b486fa7a40bf4ecf38fd78856c7ec156183"
+   "sha256": "2f920b67c1592e638bb8c02e9797f978272ebd021b23393349b696a6b2c193e9"
   },
   {
-   "file": "parts/8693-01.bin",
+   "file": "parts/8719-01.bin",
    "size": 41943040,
-   "sha256": "53449144f2298aba69217da8cc7a9699c82de9342d6be1eb11e1e53b75961bea"
+   "sha256": "07ecf9d17230c7518ad734b666a9bc2bf9644b24f625fb862f98b0ca5d5aa95c"
   },
   {
-   "file": "parts/8693-02.bin",
+   "file": "parts/8719-02.bin",
    "size": 41943040,
-   "sha256": "51c4ab8dac90203245f6ab0401c05eea2769f687d40ca22e6e3cb41e5ec83c71"
+   "sha256": "e23eb2e3301b39c32e4a8916579251f31dd73179a9cf0179fac8fdb772058c12"
   },
   {
-   "file": "parts/8693-03.bin",
+   "file": "parts/8719-03.bin",
    "size": 41943040,
-   "sha256": "5c0919b5238c75c0cdc8e52129f11cc8fdfee7e1a54d45642c7947a8298d0167"
+   "sha256": "6588432896ddfe5c03819876984a00615f159d0200e472d359747b92b73fba2f"
   },
   {
-   "file": "parts/8693-04.bin",
+   "file": "parts/8719-04.bin",
    "size": 41943040,
-   "sha256": "52540e6169c423cc4bfd7920409b3662ce7d7252909e5970fa72481fe7ecc6fb"
+   "sha256": "9fc14092d05c23e5883b77c3caf7152d863e5cd93f0db011d425630265291442"
   },
   {
-   "file": "parts/8693-05.bin",
+   "file": "parts/8719-05.bin",
    "size": 41943040,
-   "sha256": "455c1d3a8124c7ee03a4b66f8b706f84719ff3dda0cbc8af3ac910a0f7163c27"
+   "sha256": "7f42ab8758c388758bb0243d8ec7393556db1414c77eeb0b68e82d8e34ab5bd1"
   },
   {
-   "file": "parts/8693-06.bin",
-   "size": 16767204,
-   "sha256": "e988e53e1529079fa2c9090d579e10219a05e2aea530aaf69713ebdedd2bcc66"
+   "file": "parts/8719-06.bin",
+   "size": 16816668,
+   "sha256": "750235ba5fa4c8e10b2b30fe9073e4e0e79e9a363f8b1df297f5a2730469f737"
   }
  ],
  "new": [
-  "The camera comes out of the menu now, and nowhere else: press the little camera at the top of the menu. The floating camera by the pro shop is gone",
-  "Fixed: the BODY settings were drawn on top of the other settings pages, and their buttons could be pressed by accident"
+  "Camera videos: the game keeps its own copy of every video until one that really plays is in your gallery. If the first save went wrong, it puts the good one there itself",
+  "After you press stop it says SAVING YOUR VIDEO, then VIDEO SAVED. Stay in the game until you see VIDEO SAVED",
+  "If the game was closed while a video was saving, it finds that video the next time you play and puts it in your gallery"
  ]
 }

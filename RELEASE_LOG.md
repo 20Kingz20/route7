@@ -699,3 +699,15 @@ What Claude did:
 
 Checks: every menu page looked at for overlaps (menu lab 540 passed; the 4 misses are old tests: three expect items where they used to be in the shop and the locker, one expects a closed menu), playtest lab 157 of 157 on the build before this one, 49 shaders OK.
 NOT tested: on a headset.
+
+## Build 8719 (Dec 30, 2026)
+What Claude did:
+- Camera videos: the game keeps its own copy of every video until one that really plays is in your gallery. If the first save went wrong, it puts the good one there itself
+- After you press stop it says SAVING YOUR VIDEO, then VIDEO SAVED. Stay in the game until you see VIDEO SAVED
+- If the game was closed while a video was saving, it finds that video the next time you play and puts it in your gallery
+
+Checks:
+- The video saver was tested on a computer with a pretend gallery: 10 of 10 (saved right, half saved, deleted while recording, game closed while saving, headset full, three in a row)
+- The game's own checks: 138 of 138
+- Not tested on a real headset yet
+- Also inside, but switched off until the game has its SplatterVault game id: saves online. Tested against a pretend SplatterVault: 136 of 136
