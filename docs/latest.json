@@ -1,47 +1,46 @@
 {
- "build": "8719",
- "size": 268474908,
- "sha256": "9f5c454f07563f9c3407292700f44a703014973d414ab46fd4a9be39b1256f81",
+ "build": "8722",
+ "size": 268482744,
+ "sha256": "6d8b95bf4dae648822228427e4cb530dba0a20f7e0ee02fba0b27c7c80c37df2",
  "parts": [
   {
-   "file": "parts/8719-00.bin",
+   "file": "parts/8722-00.bin",
    "size": 41943040,
-   "sha256": "2f920b67c1592e638bb8c02e9797f978272ebd021b23393349b696a6b2c193e9"
+   "sha256": "7a68931a30c733aa05b27498aed9eb1c975063e76781b40620996367c0aa4b4d"
   },
   {
-   "file": "parts/8719-01.bin",
+   "file": "parts/8722-01.bin",
    "size": 41943040,
-   "sha256": "07ecf9d17230c7518ad734b666a9bc2bf9644b24f625fb862f98b0ca5d5aa95c"
+   "sha256": "ea98b12a8e22014517a33292987f35ec9a2928d507abfc18c9b7eda178f9acfc"
   },
   {
-   "file": "parts/8719-02.bin",
+   "file": "parts/8722-02.bin",
    "size": 41943040,
-   "sha256": "e23eb2e3301b39c32e4a8916579251f31dd73179a9cf0179fac8fdb772058c12"
+   "sha256": "74d2e8edb62fe9d09ecf88d18897aa20a1e645f673462b90fc218e42badc2530"
   },
   {
-   "file": "parts/8719-03.bin",
+   "file": "parts/8722-03.bin",
    "size": 41943040,
-   "sha256": "6588432896ddfe5c03819876984a00615f159d0200e472d359747b92b73fba2f"
+   "sha256": "4732e89ec6fb59eb8fd0d1d662977550a92de95c40def81d8daec72fc2558fba"
   },
   {
-   "file": "parts/8719-04.bin",
+   "file": "parts/8722-04.bin",
    "size": 41943040,
-   "sha256": "9fc14092d05c23e5883b77c3caf7152d863e5cd93f0db011d425630265291442"
+   "sha256": "316ffe0440657e7e9a3519864bf37e45d85bd9f5ecc7abc5f6bb7c19b5b7b64a"
   },
   {
-   "file": "parts/8719-05.bin",
+   "file": "parts/8722-05.bin",
    "size": 41943040,
-   "sha256": "7f42ab8758c388758bb0243d8ec7393556db1414c77eeb0b68e82d8e34ab5bd1"
+   "sha256": "47dfe76e40f91161d446e091323c7c0233f33436b6cc8be8d8de25b2b209c059"
   },
   {
-   "file": "parts/8719-06.bin",
-   "size": 16816668,
-   "sha256": "750235ba5fa4c8e10b2b30fe9073e4e0e79e9a363f8b1df297f5a2730469f737"
+   "file": "parts/8722-06.bin",
+   "size": 16824504,
+   "sha256": "7c19b6548399e3149bbf9d7b7666edcb1974ed36d36e5442501f2cb5c2d4ab6a"
   }
  ],
  "new": [
-  "Camera videos: the game keeps its own copy of every video until one that really plays is in your gallery. If the first save went wrong, it puts the good one there itself",
-  "After you press stop it says SAVING YOUR VIDEO, then VIDEO SAVED. Stay in the game until you see VIDEO SAVED",
-  "If the game was closed while a video was saving, it finds that video the next time you play and puts it in your gallery"
+  "Camera videos: the game now waits until the video file is completely finished before it checks and saves it. Before, it could look too early and say \"didn't record right\" about a good video",
+  "If a video really is broken, the message shows a CODE that tells us why"
  ]
 }

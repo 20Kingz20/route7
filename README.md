@@ -10,6 +10,10 @@ This is always the newest build: each update replaces it.
 
 **Meta store version (build 8706):** https://20kingz20.github.io/route7/docs/meta/ (only for uploading to Meta. To play, use the normal download)
 
+### What's new in 8722
+- Camera videos: the game now waits until the video file is completely finished before it checks and saves it. Before, it could look too early and say "didn't record right" about a good video
+- If a video really is broken, the message shows a CODE that tells us why
+
 ### What's new in 8719
 - Camera videos: the game keeps its own copy of every video until one that really plays is in your gallery. If the first save went wrong, it puts the good one there itself
 - After you press stop it says SAVING YOUR VIDEO, then VIDEO SAVED. Stay in the game until you see VIDEO SAVED

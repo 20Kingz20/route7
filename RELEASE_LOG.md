@@ -711,3 +711,13 @@ Checks:
 - The game's own checks: 138 of 138
 - Not tested on a real headset yet
 - Also inside, but switched off until the game has its SplatterVault game id: saves online. Tested against a pretend SplatterVault: 136 of 136
+
+## Build 8722 (Dec 30, 2026)
+What Claude did:
+- Camera videos: the game now waits until the video file is completely finished before it checks and saves it. Before, it could look too early and say "didn't record right" about a good video
+- If a video really is broken, the message shows a CODE that tells us why
+
+Checks:
+- Three real videos recorded with the camera on the PC (6, 1 and 12 seconds): all of them play, with picture and sound
+- The video saver on a computer with a pretend gallery: 11 of 11
+- Not tested on a real headset yet
