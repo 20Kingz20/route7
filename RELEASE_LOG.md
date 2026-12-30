@@ -721,3 +721,12 @@ Checks:
 - Three real videos recorded with the camera on the PC (6, 1 and 12 seconds): all of them play, with picture and sound
 - The video saver on a computer with a pretend gallery: 11 of 11
 - Not tested on a real headset yet
+
+## Build 8737 (Dec 30, 2026)
+What Claude did:
+- Camera videos still don't record on the headset. This version finds out why: if a video comes out empty, a black board called CAMERA REPORT comes up in front of you. Take a photo of it and send it to the developer
+
+Checks:
+- The report board comes up and is easy to read (PC)
+- Three camera videos on the PC: all recorded
+- Known problem: on the headset the camera makes empty videos

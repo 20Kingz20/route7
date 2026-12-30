@@ -1,46 +1,45 @@
 {
- "build": "8722",
- "size": 268482744,
- "sha256": "6d8b95bf4dae648822228427e4cb530dba0a20f7e0ee02fba0b27c7c80c37df2",
+ "build": "8737",
+ "size": 268490960,
+ "sha256": "b81577ee455890ed0156c3b218d79ca2b9ec1cf7e561659466add2727bbc9de9",
  "parts": [
   {
-   "file": "parts/8722-00.bin",
+   "file": "parts/8737-00.bin",
    "size": 41943040,
-   "sha256": "7a68931a30c733aa05b27498aed9eb1c975063e76781b40620996367c0aa4b4d"
+   "sha256": "e000e4670348cd6cc840c0feebdbc5b926aa35bf7000d4253e457af82ac5194f"
   },
   {
-   "file": "parts/8722-01.bin",
+   "file": "parts/8737-01.bin",
    "size": 41943040,
-   "sha256": "ea98b12a8e22014517a33292987f35ec9a2928d507abfc18c9b7eda178f9acfc"
+   "sha256": "9d08b054f4e0e9aebbd1440c429ef7f1b9f5e3d663a7d2abd4daf400b3388924"
   },
   {
-   "file": "parts/8722-02.bin",
+   "file": "parts/8737-02.bin",
    "size": 41943040,
-   "sha256": "74d2e8edb62fe9d09ecf88d18897aa20a1e645f673462b90fc218e42badc2530"
+   "sha256": "35b1350d2bf835bc18c2e05570c9cd0decc725e598ac201404ba164918ee1451"
   },
   {
-   "file": "parts/8722-03.bin",
+   "file": "parts/8737-03.bin",
    "size": 41943040,
-   "sha256": "4732e89ec6fb59eb8fd0d1d662977550a92de95c40def81d8daec72fc2558fba"
+   "sha256": "d75bdeaa2a6fe5e086daba758e1d0fefc6b2d2e4d26ff1bab975f45c106a7a7f"
   },
   {
-   "file": "parts/8722-04.bin",
+   "file": "parts/8737-04.bin",
    "size": 41943040,
-   "sha256": "316ffe0440657e7e9a3519864bf37e45d85bd9f5ecc7abc5f6bb7c19b5b7b64a"
+   "sha256": "a52268e61e0f9568803e4f199e612935db06a0ea0fdc4819807a337ee80a0be3"
   },
   {
-   "file": "parts/8722-05.bin",
+   "file": "parts/8737-05.bin",
    "size": 41943040,
-   "sha256": "47dfe76e40f91161d446e091323c7c0233f33436b6cc8be8d8de25b2b209c059"
+   "sha256": "8b48d7612f11f0625220d0874e13c4dbcea58777c48844834d69ac78f11a3fc9"
   },
   {
-   "file": "parts/8722-06.bin",
-   "size": 16824504,
-   "sha256": "7c19b6548399e3149bbf9d7b7666edcb1974ed36d36e5442501f2cb5c2d4ab6a"
+   "file": "parts/8737-06.bin",
+   "size": 16832720,
+   "sha256": "a20caeee0c12fef53a187726aff89e7919d0dc82116c6c68d08ad1f65da9a72c"
   }
  ],
  "new": [
-  "Camera videos: the game now waits until the video file is completely finished before it checks and saves it. Before, it could look too early and say \"didn't record right\" about a good video",
-  "If a video really is broken, the message shows a CODE that tells us why"
+  "Camera videos still don't record on the headset. This version finds out why: if a video comes out empty, a black board called CAMERA REPORT comes up in front of you. Take a photo of it and send it to the developer"
  ]
 }

@@ -10,6 +10,9 @@ This is always the newest build: each update replaces it.
 
 **Meta store version (build 8706):** https://20kingz20.github.io/route7/docs/meta/ (only for uploading to Meta. To play, use the normal download)
 
+### What's new in 8737
+- Camera videos still don't record on the headset. This version finds out why: if a video comes out empty, a black board called CAMERA REPORT comes up in front of you. Take a photo of it and send it to the developer
+
 ### What's new in 8722
 - Camera videos: the game now waits until the video file is completely finished before it checks and saves it. Before, it could look too early and say "didn't record right" about a good video
 - If a video really is broken, the message shows a CODE that tells us why
