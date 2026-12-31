@@ -749,3 +749,13 @@ What Claude did:
 Checks:
 - A camera video with the new settings after a normal start on the PC: recorded, with picture and sound
 - Not tested on a real headset yet
+
+## Build 8740 (Dec 30, 2026)
+What Claude did:
+- The camera starts in HD (1080p) again, now with evenly spaced pictures
+- New: MAX. HD, and every single frame gets filmed (not on Quest 2). The smoothest there is, if the headset can keep up. Press the quality button on the camera to switch: HD, MAX, SD
+- If a video stutters, go one step down
+
+Checks:
+- A MAX video after a normal start on the PC: recorded
+- Not tested on a real headset yet: we don't know if MAX is too much for it

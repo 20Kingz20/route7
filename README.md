@@ -10,6 +10,11 @@ This is always the newest build: each update replaces it.
 
 **Meta store version (build 8706):** https://20kingz20.github.io/route7/docs/meta/ (only for uploading to Meta. To play, use the normal download)
 
+### What's new in 8740
+- The camera starts in HD (1080p) again, now with evenly spaced pictures
+- New: MAX. HD, and every single frame gets filmed (not on Quest 2). The smoothest there is, if the headset can keep up. Press the quality button on the camera to switch: HD, MAX, SD
+- If a video stutters, go one step down
+
 ### What's new in 8739
 - Smoother camera videos: the camera used to film in full HD at 60 pictures a second, which was too much for the headset, so videos stuttered. Now it starts in SD (720p) with evenly spaced pictures
 - Want it sharper? Press the SD button on the camera to switch to HD (1080p). It's more work for the headset

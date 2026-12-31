@@ -1,47 +1,47 @@
 {
- "build": "8739",
- "size": 268488132,
- "sha256": "f885b9c3fe864f86caa94df52019421d30f64bc0147fc51b512e492b97124752",
+ "build": "8740",
+ "size": 268488152,
+ "sha256": "535505e27c66ce7923c197012c24a2e351f24ff17f8b0874e81f34f4a625964a",
  "parts": [
   {
-   "file": "parts/8739-00.bin",
+   "file": "parts/8740-00.bin",
    "size": 41943040,
-   "sha256": "9aeacf2168fd46c11b9860fd0f9d2372aab73caf0cd2fef8507f9d7d79853b74"
+   "sha256": "35c19e194e3fb379b2f7d91360fb4a607c3a380f1296e97c03f0b569c1495984"
   },
   {
-   "file": "parts/8739-01.bin",
+   "file": "parts/8740-01.bin",
    "size": 41943040,
    "sha256": "c3597fb80e856b408f0dbec17b9fcd72934ccbb39dc2137bfa228cd1db471588"
   },
   {
-   "file": "parts/8739-02.bin",
+   "file": "parts/8740-02.bin",
    "size": 41943040,
-   "sha256": "90c390579ceffa7f7399e9005b2f3cdd8d7e416590acb10279a9152418e42478"
+   "sha256": "3f6b4fa6d507c9c81bf9299b9dddc4f008374a1633f6afecd46a9479b6367b71"
   },
   {
-   "file": "parts/8739-03.bin",
+   "file": "parts/8740-03.bin",
    "size": 41943040,
    "sha256": "418390905a554ad700900d6e5aea24bee25b52e02b7665dfbdbe03c5ede0bf1e"
   },
   {
-   "file": "parts/8739-04.bin",
+   "file": "parts/8740-04.bin",
    "size": 41943040,
-   "sha256": "bd87c2b5d642e452155e6e9dcd2e66662e8c68f2cc7ccfb4f34e1343ecb32333"
+   "sha256": "e3636321184ae43937c6bcf58fe384475671ad64db266de97a93128fbee59f23"
   },
   {
-   "file": "parts/8739-05.bin",
+   "file": "parts/8740-05.bin",
    "size": 41943040,
-   "sha256": "3948e22900f4bb8c805c2320917affefcb536d7ed0a7ca9d08b8eb2d67ee219b"
+   "sha256": "cf0ee8ef1d2f9d92bc3761c64ae2cc3f048f07b3618872d6dc0fdb9d39f8e64b"
   },
   {
-   "file": "parts/8739-06.bin",
-   "size": 16829892,
-   "sha256": "cf0721fe0f1e8731c8110337a077403499a9347b2b10a775b2fb1419aa15cf95"
+   "file": "parts/8740-06.bin",
+   "size": 16829912,
+   "sha256": "23bb9069bc1c28c3a2bb31140a4411c54dc9de15cbf044dc9307bac303eb6c0d"
   }
  ],
  "new": [
-  "Smoother camera videos: the camera used to film in full HD at 60 pictures a second, which was too much for the headset, so videos stuttered. Now it starts in SD (720p) with evenly spaced pictures",
-  "Want it sharper? Press the SD button on the camera to switch to HD (1080p). It's more work for the headset",
-  "VIDEO SAVED now also says how fast the game ran while you filmed"
+  "The camera starts in HD (1080p) again, now with evenly spaced pictures",
+  "New: MAX. HD, and every single frame gets filmed (not on Quest 2). The smoothest there is, if the headset can keep up. Press the quality button on the camera to switch: HD, MAX, SD",
+  "If a video stutters, go one step down"
  ]
 }
