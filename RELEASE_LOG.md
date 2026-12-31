@@ -759,3 +759,14 @@ What Claude did:
 Checks:
 - A MAX video after a normal start on the PC: recorded
 - Not tested on a real headset yet: we don't know if MAX is too much for it
+
+## Build 8741 (Dec 30, 2026)
+What Claude did:
+- New: SPEED TEST (menu, SETTINGS, GRAPHICS). It takes about 40 seconds, turns things off one at a time, and shows a board with numbers. Take a photo of the board: it tells us what makes the game and the camera videos lag on your headset
+- In the lounge, things you can't see behind the walls aren't drawn anymore, so the headset has less to do
+
+Checks:
+- Full play test on the PC: 157 passed, 0 failed. Camera test: 120 passed, 0 failed
+- The speed test ran to the end on the PC and put every setting back
+- 160 spots in the building compared with and without the new hiding: about 18% fewer things drawn. In 10 spots a tiny far-away detail was missing, like a yard dash
+- Not tested on a real headset yet. This may not be enough to make the videos smooth: the speed test is there to find out why

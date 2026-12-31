@@ -1,47 +1,46 @@
 {
- "build": "8740",
- "size": 268488152,
- "sha256": "535505e27c66ce7923c197012c24a2e351f24ff17f8b0874e81f34f4a625964a",
+ "build": "8741",
+ "size": 268571654,
+ "sha256": "cd6865179039b1cb8d7e4091df41520f0a6830f0d3c2e5972fc6cd518c0ae798",
  "parts": [
   {
-   "file": "parts/8740-00.bin",
+   "file": "parts/8741-00.bin",
    "size": 41943040,
-   "sha256": "35c19e194e3fb379b2f7d91360fb4a607c3a380f1296e97c03f0b569c1495984"
+   "sha256": "c401714211e53f2bae5826451967d515c669ea5bb877228bb34e2be39c05646a"
   },
   {
-   "file": "parts/8740-01.bin",
+   "file": "parts/8741-01.bin",
    "size": 41943040,
-   "sha256": "c3597fb80e856b408f0dbec17b9fcd72934ccbb39dc2137bfa228cd1db471588"
+   "sha256": "d791bc52bf638aa709758648103fb880a1010ebce1116f48280b17f9eefb3824"
   },
   {
-   "file": "parts/8740-02.bin",
+   "file": "parts/8741-02.bin",
    "size": 41943040,
-   "sha256": "3f6b4fa6d507c9c81bf9299b9dddc4f008374a1633f6afecd46a9479b6367b71"
+   "sha256": "1353ccf55d1ea96b0c4e3547bc88a2f614c922345db2b4db4958500e13e4f780"
   },
   {
-   "file": "parts/8740-03.bin",
+   "file": "parts/8741-03.bin",
    "size": 41943040,
-   "sha256": "418390905a554ad700900d6e5aea24bee25b52e02b7665dfbdbe03c5ede0bf1e"
+   "sha256": "ddeb1777282cc918fb6f1d3466a9a689247ac1191db52c0cdae9dbeac5cfc4f5"
   },
   {
-   "file": "parts/8740-04.bin",
+   "file": "parts/8741-04.bin",
    "size": 41943040,
-   "sha256": "e3636321184ae43937c6bcf58fe384475671ad64db266de97a93128fbee59f23"
+   "sha256": "f09c10c639687c144cad6040bc577ff33d4f8c5f493d1b442913ff715165ed7c"
   },
   {
-   "file": "parts/8740-05.bin",
+   "file": "parts/8741-05.bin",
    "size": 41943040,
-   "sha256": "cf0ee8ef1d2f9d92bc3761c64ae2cc3f048f07b3618872d6dc0fdb9d39f8e64b"
+   "sha256": "ebfbfe3985972656d699115b9fa335579ab1fef21c354fec346cf7f3fc95b929"
   },
   {
-   "file": "parts/8740-06.bin",
-   "size": 16829912,
-   "sha256": "23bb9069bc1c28c3a2bb31140a4411c54dc9de15cbf044dc9307bac303eb6c0d"
+   "file": "parts/8741-06.bin",
+   "size": 16913414,
+   "sha256": "cad2c77efe9f5c1d7412fa8e033e2dc56aa3d504af3db73aa2a39667acf263f2"
   }
  ],
  "new": [
-  "The camera starts in HD (1080p) again, now with evenly spaced pictures",
-  "New: MAX. HD, and every single frame gets filmed (not on Quest 2). The smoothest there is, if the headset can keep up. Press the quality button on the camera to switch: HD, MAX, SD",
-  "If a video stutters, go one step down"
+  "New: SPEED TEST (menu, SETTINGS, GRAPHICS). It takes about 40 seconds, turns things off one at a time, and shows a board with numbers. Take a photo of the board: it tells us what makes the game and the camera videos lag on your headset",
+  "In the lounge, things you can't see behind the walls aren't drawn anymore, so the headset has less to do"
  ]
 }

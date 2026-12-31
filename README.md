@@ -10,6 +10,10 @@ This is always the newest build: each update replaces it.
 
 **Meta store version (build 8706):** https://20kingz20.github.io/route7/docs/meta/ (only for uploading to Meta. To play, use the normal download)
 
+### What's new in 8741
+- New: SPEED TEST (menu, SETTINGS, GRAPHICS). It takes about 40 seconds, turns things off one at a time, and shows a board with numbers. Take a photo of the board: it tells us what makes the game and the camera videos lag on your headset
+- In the lounge, things you can't see behind the walls aren't drawn anymore, so the headset has less to do
+
 ### What's new in 8740
 - The camera starts in HD (1080p) again, now with evenly spaced pictures
 - New: MAX. HD, and every single frame gets filmed (not on Quest 2). The smoothest there is, if the headset can keep up. Press the quality button on the camera to switch: HD, MAX, SD
