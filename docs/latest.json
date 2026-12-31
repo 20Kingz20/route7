@@ -1,46 +1,48 @@
 {
- "build": "8741",
+ "build": "8743",
  "size": 268571654,
  "sha256": "cd6865179039b1cb8d7e4091df41520f0a6830f0d3c2e5972fc6cd518c0ae798",
  "parts": [
   {
-   "file": "parts/8741-00.bin",
+   "file": "parts/8743-00.bin",
    "size": 41943040,
    "sha256": "c401714211e53f2bae5826451967d515c669ea5bb877228bb34e2be39c05646a"
   },
   {
-   "file": "parts/8741-01.bin",
+   "file": "parts/8743-01.bin",
    "size": 41943040,
    "sha256": "d791bc52bf638aa709758648103fb880a1010ebce1116f48280b17f9eefb3824"
   },
   {
-   "file": "parts/8741-02.bin",
+   "file": "parts/8743-02.bin",
    "size": 41943040,
    "sha256": "1353ccf55d1ea96b0c4e3547bc88a2f614c922345db2b4db4958500e13e4f780"
   },
   {
-   "file": "parts/8741-03.bin",
+   "file": "parts/8743-03.bin",
    "size": 41943040,
    "sha256": "ddeb1777282cc918fb6f1d3466a9a689247ac1191db52c0cdae9dbeac5cfc4f5"
   },
   {
-   "file": "parts/8741-04.bin",
+   "file": "parts/8743-04.bin",
    "size": 41943040,
    "sha256": "f09c10c639687c144cad6040bc577ff33d4f8c5f493d1b442913ff715165ed7c"
   },
   {
-   "file": "parts/8741-05.bin",
+   "file": "parts/8743-05.bin",
    "size": 41943040,
    "sha256": "ebfbfe3985972656d699115b9fa335579ab1fef21c354fec346cf7f3fc95b929"
   },
   {
-   "file": "parts/8741-06.bin",
+   "file": "parts/8743-06.bin",
    "size": 16913414,
    "sha256": "cad2c77efe9f5c1d7412fa8e033e2dc56aa3d504af3db73aa2a39667acf263f2"
   }
  ],
  "new": [
-  "New: SPEED TEST (menu, SETTINGS, GRAPHICS). It takes about 40 seconds, turns things off one at a time, and shows a board with numbers. Take a photo of the board: it tells us what makes the game and the camera videos lag on your headset",
-  "In the lounge, things you can't see behind the walls aren't drawn anymore, so the headset has less to do"
+  "New: 8 CHEETAH sets in the shop (jersey, cap, gloves and towel): Cheetah, Ice, Pink, Volt, Red, Royal, Black and Sunset. The spots light up as a wave goes over them",
+  "New loading screen: big ROUTE7 letters drop onto a football field at sundown",
+  "Speed: the gear round the field is packed together (about 200 pieces are now 20), the game asks the headset for its full speed, and things too small or hidden to see aren't drawn",
+  "While the camera is out, your own view is a little less sharp so the video has more room to be smooth"
  ]
 }

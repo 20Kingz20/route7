@@ -10,6 +10,12 @@ This is always the newest build: each update replaces it.
 
 **Meta store version (build 8706):** https://20kingz20.github.io/route7/docs/meta/ (only for uploading to Meta. To play, use the normal download)
 
+### What's new in 8743
+- New: 8 CHEETAH sets in the shop (jersey, cap, gloves and towel): Cheetah, Ice, Pink, Volt, Red, Royal, Black and Sunset. The spots light up as a wave goes over them
+- New loading screen: big ROUTE7 letters drop onto a football field at sundown
+- Speed: the gear round the field is packed together (about 200 pieces are now 20), the game asks the headset for its full speed, and things too small or hidden to see aren't drawn
+- While the camera is out, your own view is a little less sharp so the video has more room to be smooth
+
 ### What's new in 8741
 - New: SPEED TEST (menu, SETTINGS, GRAPHICS). It takes about 40 seconds, turns things off one at a time, and shows a board with numbers. Take a photo of the board: it tells us what makes the game and the camera videos lag on your headset
 - In the lounge, things you can't see behind the walls aren't drawn anymore, so the headset has less to do
