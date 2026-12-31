@@ -10,6 +10,10 @@ This is always the newest build: each update replaces it.
 
 **Meta store version (build 8706):** https://20kingz20.github.io/route7/docs/meta/ (only for uploading to Meta. To play, use the normal download)
 
+### What's new in 8738
+- FIXED: camera videos came out empty. Our own loading screen was switching off the part of the camera that makes the video. It never happened in our tests on the PC, because those skip the loading screen
+- After you press stop, wait for VIDEO SAVED
+
 ### What's new in 8737
 - Camera videos still don't record on the headset. This version finds out why: if a video comes out empty, a black board called CAMERA REPORT comes up in front of you. Take a photo of it and send it to the developer
 

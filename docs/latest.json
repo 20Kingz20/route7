@@ -1,45 +1,46 @@
 {
- "build": "8737",
- "size": 268490960,
- "sha256": "b81577ee455890ed0156c3b218d79ca2b9ec1cf7e561659466add2727bbc9de9",
+ "build": "8738",
+ "size": 268488692,
+ "sha256": "66ce9471baf3dd7258e3e47ff045d9257b511ccbc3b849a6a00632b13c401a81",
  "parts": [
   {
-   "file": "parts/8737-00.bin",
+   "file": "parts/8738-00.bin",
    "size": 41943040,
-   "sha256": "e000e4670348cd6cc840c0feebdbc5b926aa35bf7000d4253e457af82ac5194f"
+   "sha256": "bbb3d2b29e5f91c056b9f992f23db38971316e822464e96fa0c05361ed130147"
   },
   {
-   "file": "parts/8737-01.bin",
+   "file": "parts/8738-01.bin",
    "size": 41943040,
-   "sha256": "9d08b054f4e0e9aebbd1440c429ef7f1b9f5e3d663a7d2abd4daf400b3388924"
+   "sha256": "f7a1a4d604155196fa78fe08378d53259586e5d0f75dd50ecff52e407995f250"
   },
   {
-   "file": "parts/8737-02.bin",
+   "file": "parts/8738-02.bin",
    "size": 41943040,
-   "sha256": "35b1350d2bf835bc18c2e05570c9cd0decc725e598ac201404ba164918ee1451"
+   "sha256": "fa147b1f74f2703f630094874fa0025a5e40558ab5c65ea51193b040ea5a795e"
   },
   {
-   "file": "parts/8737-03.bin",
+   "file": "parts/8738-03.bin",
    "size": 41943040,
-   "sha256": "d75bdeaa2a6fe5e086daba758e1d0fefc6b2d2e4d26ff1bab975f45c106a7a7f"
+   "sha256": "25f843c1ab7c7c36896693b72ff74a6f6182c727c9d014f56e9b998b300c6adb"
   },
   {
-   "file": "parts/8737-04.bin",
+   "file": "parts/8738-04.bin",
    "size": 41943040,
-   "sha256": "a52268e61e0f9568803e4f199e612935db06a0ea0fdc4819807a337ee80a0be3"
+   "sha256": "42a75cc2471989ad4d3bdf3f989c75b8021d9770615e48ab015a40b1eb3af3f0"
   },
   {
-   "file": "parts/8737-05.bin",
+   "file": "parts/8738-05.bin",
    "size": 41943040,
-   "sha256": "8b48d7612f11f0625220d0874e13c4dbcea58777c48844834d69ac78f11a3fc9"
+   "sha256": "e519ff5444b5019feeff346c1bd3ad468b1c468193ad498aa56faae716d783f0"
   },
   {
-   "file": "parts/8737-06.bin",
-   "size": 16832720,
-   "sha256": "a20caeee0c12fef53a187726aff89e7919d0dc82116c6c68d08ad1f65da9a72c"
+   "file": "parts/8738-06.bin",
+   "size": 16830452,
+   "sha256": "8a37d0a501e04b63714de7321d49ec599f1cda6273648006758084d126f6472d"
   }
  ],
  "new": [
-  "Camera videos still don't record on the headset. This version finds out why: if a video comes out empty, a black board called CAMERA REPORT comes up in front of you. Take a photo of it and send it to the developer"
+  "FIXED: camera videos came out empty. Our own loading screen was switching off the part of the camera that makes the video. It never happened in our tests on the PC, because those skip the loading screen",
+  "After you press stop, wait for VIDEO SAVED"
  ]
 }

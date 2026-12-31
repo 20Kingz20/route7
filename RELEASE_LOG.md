@@ -730,3 +730,12 @@ Checks:
 - The report board comes up and is easy to read (PC)
 - Three camera videos on the PC: all recorded
 - Known problem: on the headset the camera makes empty videos
+
+## Build 8738 (Dec 30, 2026)
+What Claude did:
+- FIXED: camera videos came out empty. Our own loading screen was switching off the part of the camera that makes the video. It never happened in our tests on the PC, because those skip the loading screen
+- After you press stop, wait for VIDEO SAVED
+
+Checks:
+- The game started the normal way on the PC with the loading screen, then a 6 second camera video: before the fix 0 bytes (the same as on the headset), after it 6 MB with picture and sound
+- Not tested on a real headset yet
