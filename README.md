@@ -10,6 +10,11 @@ This is always the newest build: each update replaces it.
 
 **Meta store version (build 8706):** https://20kingz20.github.io/route7/docs/meta/ (only for uploading to Meta. To play, use the normal download)
 
+### What's new in 8739
+- Smoother camera videos: the camera used to film in full HD at 60 pictures a second, which was too much for the headset, so videos stuttered. Now it starts in SD (720p) with evenly spaced pictures
+- Want it sharper? Press the SD button on the camera to switch to HD (1080p). It's more work for the headset
+- VIDEO SAVED now also says how fast the game ran while you filmed
+
 ### What's new in 8738
 - FIXED: camera videos came out empty. Our own loading screen was switching off the part of the camera that makes the video. It never happened in our tests on the PC, because those skip the loading screen
 - After you press stop, wait for VIDEO SAVED

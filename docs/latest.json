@@ -1,46 +1,47 @@
 {
- "build": "8738",
- "size": 268488692,
- "sha256": "66ce9471baf3dd7258e3e47ff045d9257b511ccbc3b849a6a00632b13c401a81",
+ "build": "8739",
+ "size": 268488132,
+ "sha256": "f885b9c3fe864f86caa94df52019421d30f64bc0147fc51b512e492b97124752",
  "parts": [
   {
-   "file": "parts/8738-00.bin",
+   "file": "parts/8739-00.bin",
    "size": 41943040,
-   "sha256": "bbb3d2b29e5f91c056b9f992f23db38971316e822464e96fa0c05361ed130147"
+   "sha256": "9aeacf2168fd46c11b9860fd0f9d2372aab73caf0cd2fef8507f9d7d79853b74"
   },
   {
-   "file": "parts/8738-01.bin",
+   "file": "parts/8739-01.bin",
    "size": 41943040,
-   "sha256": "f7a1a4d604155196fa78fe08378d53259586e5d0f75dd50ecff52e407995f250"
+   "sha256": "c3597fb80e856b408f0dbec17b9fcd72934ccbb39dc2137bfa228cd1db471588"
   },
   {
-   "file": "parts/8738-02.bin",
+   "file": "parts/8739-02.bin",
    "size": 41943040,
-   "sha256": "fa147b1f74f2703f630094874fa0025a5e40558ab5c65ea51193b040ea5a795e"
+   "sha256": "90c390579ceffa7f7399e9005b2f3cdd8d7e416590acb10279a9152418e42478"
   },
   {
-   "file": "parts/8738-03.bin",
+   "file": "parts/8739-03.bin",
    "size": 41943040,
-   "sha256": "25f843c1ab7c7c36896693b72ff74a6f6182c727c9d014f56e9b998b300c6adb"
+   "sha256": "418390905a554ad700900d6e5aea24bee25b52e02b7665dfbdbe03c5ede0bf1e"
   },
   {
-   "file": "parts/8738-04.bin",
+   "file": "parts/8739-04.bin",
    "size": 41943040,
-   "sha256": "42a75cc2471989ad4d3bdf3f989c75b8021d9770615e48ab015a40b1eb3af3f0"
+   "sha256": "bd87c2b5d642e452155e6e9dcd2e66662e8c68f2cc7ccfb4f34e1343ecb32333"
   },
   {
-   "file": "parts/8738-05.bin",
+   "file": "parts/8739-05.bin",
    "size": 41943040,
-   "sha256": "e519ff5444b5019feeff346c1bd3ad468b1c468193ad498aa56faae716d783f0"
+   "sha256": "3948e22900f4bb8c805c2320917affefcb536d7ed0a7ca9d08b8eb2d67ee219b"
   },
   {
-   "file": "parts/8738-06.bin",
-   "size": 16830452,
-   "sha256": "8a37d0a501e04b63714de7321d49ec599f1cda6273648006758084d126f6472d"
+   "file": "parts/8739-06.bin",
+   "size": 16829892,
+   "sha256": "cf0721fe0f1e8731c8110337a077403499a9347b2b10a775b2fb1419aa15cf95"
   }
  ],
  "new": [
-  "FIXED: camera videos came out empty. Our own loading screen was switching off the part of the camera that makes the video. It never happened in our tests on the PC, because those skip the loading screen",
-  "After you press stop, wait for VIDEO SAVED"
+  "Smoother camera videos: the camera used to film in full HD at 60 pictures a second, which was too much for the headset, so videos stuttered. Now it starts in SD (720p) with evenly spaced pictures",
+  "Want it sharper? Press the SD button on the camera to switch to HD (1080p). It's more work for the headset",
+  "VIDEO SAVED now also says how fast the game ran while you filmed"
  ]
 }
