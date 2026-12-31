@@ -10,6 +10,12 @@ This is always the newest build: each update replaces it.
 
 **Meta store version (build 8706):** https://20kingz20.github.io/route7/docs/meta/ (only for uploading to Meta. To play, use the normal download)
 
+### What's new in 8745
+- New sounds: running, catches, hits, punches, the crowd, fireworks, thunder, rain and menu clicks are now real recordings, with several takes of each so they don't repeat
+- Running sounds different on turf, on the hard lounge floor and in snow, and you can hear other players and bots run near you
+- The touchdown horn is a real train horn
+- Your height sets itself: everybody is the same height with the bottom of the jersey on the ground. Nothing to set by hand any more. It also notices when you sit down, stand up or give the headset to somebody else
+
 ### What's new in 8743
 - New: 8 CHEETAH sets in the shop (jersey, cap, gloves and towel): Cheetah, Ice, Pink, Volt, Red, Royal, Black and Sunset. The spots light up as a wave goes over them
 - New loading screen: big ROUTE7 letters drop onto a football field at sundown

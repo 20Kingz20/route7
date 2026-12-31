@@ -783,3 +783,15 @@ Checks:
 - A real start with the new loading screen, then a video: recorded, and it plays
 - Your view and the camera together: 1,041 drawn pieces before, 787 now
 - Not tested on a real headset yet. If videos still lag, run the SPEED TEST (menu, SETTINGS, GRAPHICS)
+
+## Build 8745 (Dec 31, 2026)
+What Claude did:
+- New sounds: running, catches, hits, punches, the crowd, fireworks, thunder, rain and menu clicks are now real recordings, with several takes of each so they don't repeat
+- Running sounds different on turf, on the hard lounge floor and in snow, and you can hear other players and bots run near you
+- The touchdown horn is a real train horn
+- Your height sets itself: everybody is the same height with the bottom of the jersey on the ground. Nothing to set by hand any more. It also notices when you sit down, stand up or give the headset to somebody else
+
+Checks:
+- Full play test on the PC: 157 passed, 0 failed. Sounds: 123 passed. Height (120 to 195 cm, and sitting): 138 passed. Stick 138, tutorial 166 and college 154 passed
+- Menu and house party: one check failed in each on the last run, a different one than the time before
+- Sounds not listened to on a headset yet, and the height not tried on a real headset yet. Whistles are still made in code

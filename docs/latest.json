@@ -1,53 +1,53 @@
 {
- "build": "8743",
- "size": 310839660,
- "sha256": "677a178cebbbafe4a2c9e02011fa0f2d6417ac9f95cfc522a686b56724e3e5a2",
+ "build": "8745",
+ "size": 311950995,
+ "sha256": "a6eb331bceb7e1f58d0a31c9dc9323c89debf2bccd417cc941e4dee4b6e7404c",
  "parts": [
   {
-   "file": "parts/8743b-00.bin",
+   "file": "parts/8745-00.bin",
    "size": 41943040,
-   "sha256": "3952717ad900a483633d078b8e9823a7753167add60afb4edcda0565944b6466"
+   "sha256": "f2ab44d13f9cb84f311266cde15e4fbbcbb7bcd8b642da0a62ebae1e308fd450"
   },
   {
-   "file": "parts/8743b-01.bin",
+   "file": "parts/8745-01.bin",
    "size": 41943040,
-   "sha256": "bc7140587c56943b2b86750ca251b05eed21815236caa22d4297c77211e68497"
+   "sha256": "498338cf9268058a77fd0ba3369444b7fb28d9691409ddf9ede42b70f0e3c2fa"
   },
   {
-   "file": "parts/8743b-02.bin",
+   "file": "parts/8745-02.bin",
    "size": 41943040,
-   "sha256": "96b627dc4195a369a0bcfbec57ebe23daf3c22c3b656017bbb74126f49c8bb1f"
+   "sha256": "bc9627bd37d69c10265e14b765e8de5857c62a2c3e20b7762307a4d1bbf5ab11"
   },
   {
-   "file": "parts/8743b-03.bin",
+   "file": "parts/8745-03.bin",
    "size": 41943040,
-   "sha256": "4da0842b60f24778d0da49f76b9f9d1bf26e96c7d4bc3c99c49b68d7a3eb9e6e"
+   "sha256": "69e1c6b863efa8b456a1344cae420fa67fb66369e05b16176fc390f3fd9dfe16"
   },
   {
-   "file": "parts/8743b-04.bin",
+   "file": "parts/8745-04.bin",
    "size": 41943040,
-   "sha256": "d78127d561b5d8582e0a6c7ba436cae676c6c4a1f4f125d111e28d83982f7a9b"
+   "sha256": "262b001401f0ac700dd8a7f5f9988d610116e046a5c3b518f1da099a922ea18e"
   },
   {
-   "file": "parts/8743b-05.bin",
+   "file": "parts/8745-05.bin",
    "size": 41943040,
-   "sha256": "7e12157e2609e3899531aa67a31e1ab586b1b0751f5a1f9481a97aea22c40757"
+   "sha256": "7fb00ba68027a1d9b79dbfc4ef38449bc707cd5e00b84b406a74b64275144c99"
   },
   {
-   "file": "parts/8743b-06.bin",
+   "file": "parts/8745-06.bin",
    "size": 41943040,
-   "sha256": "2781f44d3e70489d15c862ef006a6708aba438aa90fb018203a6cab221daf242"
+   "sha256": "59a7112526eacd1251f756b754e02d25245c271b4dee49849ea6197922bf253e"
   },
   {
-   "file": "parts/8743b-07.bin",
-   "size": 17238380,
-   "sha256": "e9f5fa9207d3524f7514d55675ba024569f74443002cdf53dce1d0962d615542"
+   "file": "parts/8745-07.bin",
+   "size": 18349715,
+   "sha256": "bc33f9f3c817803e01905996caf84b98e59ccb10c47a2d09d4dbe84a71dcdf6f"
   }
  ],
  "new": [
-  "New: 8 CHEETAH sets in the shop (jersey, cap, gloves and towel): Cheetah, Ice, Pink, Volt, Red, Royal, Black and Sunset. The spots light up as a wave goes over them",
-  "New loading screen: big ROUTE7 letters drop onto a football field at sundown",
-  "Speed: the gear round the field is packed together (about 200 pieces are now 20), the game asks the headset for its full speed, and things too small or hidden to see aren't drawn",
-  "While the camera is out, your own view is a little less sharp so the video has more room to be smooth"
+  "New sounds: running, catches, hits, punches, the crowd, fireworks, thunder, rain and menu clicks are now real recordings, with several takes of each so they don't repeat",
+  "Running sounds different on turf, on the hard lounge floor and in snow, and you can hear other players and bots run near you",
+  "The touchdown horn is a real train horn",
+  "Your height sets itself: everybody is the same height with the bottom of the jersey on the ground. Nothing to set by hand any more. It also notices when you sit down, stand up or give the headset to somebody else"
  ]
 }
