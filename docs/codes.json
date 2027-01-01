@@ -24,6 +24,12 @@
    "coins": 1500,
    "item": "Lights:XMAS LIGHTS",
    "until": "2027-01-01T05:00:00Z"
+  },
+  {
+   "h": "3e59bc1fffa722e949f6f01283aa49a8",
+   "coins": 0,
+   "item": "Jersey:CREATOR",
+   "until": ""
   }
  ]
 }
